@@ -1,4 +1,4 @@
 Welcome to the RFTools wiki!
 
-# [[RFTools Items]]
-# [[RFTools Blocks]]
+* [[RFTools Items]]
+* [[RFTools Blocks]]
