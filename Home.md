@@ -3,3 +3,7 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 * [[RFTools Items]]
 * [[RFTools Blocks]]
 * [[RFTools Modpack Policy]]
+
+Main forum post on Minecraft forums:
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2187210-rftools-basic-items-and-blocks-centered-around-rf
