@@ -1,0 +1,6 @@
+* Add redstone control to the crafter (ability to ignore redstone, always off, active on signal high, active on signal low)
+* Tiered crafter recipes (2 recipes, 4 recipes, 8 recipes, ...)
+* Animate front cover of crafter if it is busy crafting
+* More precision for the RF monitor in its display (i.e. more then just 5 steps)
+* Animate front cover of storage scanner if it is busy scanning
+* Add 'search' functionality to the storage scanner
