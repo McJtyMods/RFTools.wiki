@@ -4,3 +4,4 @@
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Animate front cover of storage scanner if it is busy scanning
 * Add 'search' functionality to the storage scanner
+* For both the RF Network Monitor as well as the storage scanner find a way to temporarily hilight the selected block in the world
