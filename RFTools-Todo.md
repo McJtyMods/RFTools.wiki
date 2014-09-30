@@ -1,4 +1,6 @@
 * Add redstone control to the crafter (ability to ignore redstone, always off, active on signal high, active on signal low)
+* Automatically skip empty recipes in the crafter
+* Add high-speed mode to the crafter
 * Tiered crafter recipes (2 recipes, 4 recipes, 8 recipes, ...)
 * Animate front cover of crafter if it is busy crafting
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
