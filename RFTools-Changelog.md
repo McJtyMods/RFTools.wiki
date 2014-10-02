@@ -1,0 +1,32 @@
+### 1.01:
+* Fixed a problem which caused RFTools 1.00 not to work in a server (single player was ok).
+* Disable the Apply, Keep, and Int buttons in the crafter when no recipe is selected. That should make it clearer that those buttons are only relevant for a given recipe.
+* Added chinese translation contributed by ViKaleidoscope.
+* Added a new Power Relay block. This block accepts RF and can send out a specific amount of RF per tick depending on a redstone signal. You can use this to turn off (or slow down) a bunch of machines in case power is low (in combination with the RF Monitor).
+
+### 1.00:
+* The Crafter is now a lot faster and more stable. Several bugs were fixed.
+* Implemented redstone control for the crafter (ignored, off, on).
+* Implemented a slow/fast mode for the crafter.
+* There are now three tiers for the scanner. Warning! This change makes the crafter incompatible with previous versions. So first remove all items from your crafter before updating to this version!
+* The Storage Scanner now implements a searching facility so that you can search for your items in all inventories that it knows.
+* Doubleclicking on an inventory in the Storage Scanner UI will close the window and hilight the inventory in the world. You can use this after searching for your diamond pickaxe and the scanner will guide you directly to the chest containing that.
+* Fixed several bugs in the scanner.
+* The RF network monitor item also implements the doubleclick feature in the list to hilight the block you clicked.
+
+### 0.04:
+* Fixed the Crafter machine so the items in it are no longer lost (they will now fall on the ground) when the crafter is broken.
+* New Storage Scanner block. This block will scan an area around it (uses RF to do that) and finds all inventories (chests, furnaces, and other devices). It will present the user with a list of those inventories and then the user can click on an inventory to get its contents.
+* Many smaller improvements.
+
+### 0.03:
+* Lots of fixes, cleanups and changes to the code
+* Many enhancements to the GUI library like tooltips and such
+* RF Monitor works much better now and synchronizes correctly between client/server
+* The RF Monitor can now also send out redstone signal in case the power goes below or above some thresshold
+* New Crafter block. This block allows you to setup up to eight crafting recipes which will be executed automatically once sufficient ingredients and power are available. It features a flexible user interface with which you can control in what order and how everything is crafted.
+
+### 0.02:
+* New RF Monitor block which gives a visual indication of the capacity of a selected RF supporting block or conduit.
+### 0.01:
+* First release. Only the RF Network monitor is implemented.
