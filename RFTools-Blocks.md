@@ -6,7 +6,7 @@ The basic block which is needed for all machines in this mod is the Machine Fram
 
 # RF Monitor
 
-The RF Monitor is a block that you place in the world and that can examine a nearby (currently 3x3x3 area around the monitor) block and give a visual indication of how much RF is left in that block. This block can also give out redstone signals in case the RF in the monitored block is too low or too high. You can craft this block with the following recipe:
+The RF Monitor is a block that you place in the world and that can examine a nearby (currently 3x3x3 area around the monitor) block and give a visual indication of how much RF is left in that block. This block can also give out redstone signals in case the RF in the monitored block is too low or too high. You can use this redstone signal with the Power Relay (see below) to control parts of your RF network. You can craft this block with the following recipe:
 
 ![](http://i.imgur.com/OQoKQIT.png)
 
@@ -56,4 +56,14 @@ With the text field below you can search for items in all inventories that it kn
 
 In addition to all this you can also doubleclick on an inventory in the list. That will close the window and the inventory block will be hilighted for 5 seconds (configurable) so you can find out where it is.
 
+# Power Relay
 
+The Power Relay allows you to control how much RF to output based on a redstone signal. In its GUI you can set the amount of RF/tick to give in case redstone signal is off and also in case redstone signal is on. Typically you would use 0 in case the redstone signal is off and some other value in case the redstone signal is on. You can use this in combination with the RF Monitor to turn off a portion of your RF network in case power is low. For example, to turn off ore processing machines.
+
+You can craft this block with the following recipe:
+
+![](http://i.imgur.com/mVlcAEN.png)
+
+Here is a screenshot of the user interface:
+
+![](http://i.imgur.com/lq6OKCq.png)
