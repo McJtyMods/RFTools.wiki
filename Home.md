@@ -7,6 +7,7 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 * [[Blocks|RFTools Blocks]]: all the blocks and machines
 * [[Todo|RFTools Todo]]: future plans
 * [[Modpack Policy|RFTools Modpack Policy]]
+* [[Changelog|RFTools Changelog]]
 
 
 Download link (V1.00): http://www.mediafire.com/download/ro5hb5dbc55koeq/rftools-1.00.jar
