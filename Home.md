@@ -9,8 +9,9 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 * [[Modpack Policy|RFTools Modpack Policy]]
 * [[Changelog|RFTools Changelog]]
 
-Download link (V1.00): http://www.mediafire.com/download/5kusc47rqa65hh2/rftools-1.01.jar
-Download link (V1.00): http://www.mediafire.com/download/ro5hb5dbc55koeq/rftools-1.00.jar
+### Downloads:
+* V1.01: http://www.mediafire.com/download/5kusc47rqa65hh2/rftools-1.01.jar
+* V1.00: http://www.mediafire.com/download/ro5hb5dbc55koeq/rftools-1.00.jar
 
-Main forum post on Minecraft forums:
+### Main forum post on Minecraft forums:
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools-storage-scanner-powerful-crafter-rf
