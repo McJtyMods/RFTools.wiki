@@ -4,6 +4,8 @@ The basic block which is needed for all machines in this mod is the Machine Fram
 
 ![](http://i.imgur.com/G519mWq.png)
 
+***
+
 # RF Monitor
 
 The RF Monitor is a block that you place in the world and that can examine a nearby (currently 3x3x3 area around the monitor) block and give a visual indication of how much RF is left in that block. This block can also give out redstone signals in case the RF in the monitored block is too low or too high. You can use this redstone signal with the Power Relay (see below) to control parts of your RF network. You can craft this block with the following recipe:
@@ -13,6 +15,8 @@ The RF Monitor is a block that you place in the world and that can examine a nea
 Here is how it looks in game:
 
 ![](http://i.imgur.com/6nfiHP8.png)
+
+***
 
 # Crafter
 
@@ -33,6 +37,8 @@ With the 'Keep' button you can toggle between two modes. With 'Keep' the crafter
 The crafter also has a redstone mode (button below which can be set to 'ignore', 'off', or 'on') and it also has a speed mode which is set to slow by default. In slow mode it does a cycle (all eight crafting recipes) every tick which is still rather fast. If you don't have sufficient energy then it is recommended to use slow mode as that consumes less energy.
 
 The crafter uses 100 RF per tick for every crafting cycle but this can be changed in the config.
+
+***
 
 # Storage Scanner
 
@@ -55,6 +61,8 @@ You can then select an inventory in the top list to get a list of items in the b
 With the text field below you can search for items in all inventories that it knows about. It will hilight all inventories containing an item that matches a part of that name with a yellow color. In the example above it hilights all inventories that contains something that has the word 'stone' in it.
 
 In addition to all this you can also doubleclick on an inventory in the list. That will close the window and the inventory block will be hilighted for 5 seconds (configurable) so you can find out where it is.
+
+***
 
 # Power Relay
 
