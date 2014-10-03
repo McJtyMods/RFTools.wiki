@@ -9,6 +9,7 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 * [[Todo|RFTools Todo]]: future plans
 * [[Modpack Policy|RFTools Modpack Policy]]
 * [[Changelog|RFTools Changelog]]
+* [[Known Bugs|RFTools Bugs]]
 * [[Support|Support Me]]
 
 ### Downloads:
