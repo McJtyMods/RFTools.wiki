@@ -1,3 +1,6 @@
+### 1.02:
+* Fixed an exploit bug in the new Power Relay block. As long as it had enough power in its internal buffer it would distribute that power without actually consuming it.
+
 ### 1.01:
 * Fixed a problem which caused RFTools 1.00 not to work in a server (single player was ok).
 * Disable the Apply, Keep, and Int buttons in the crafter when no recipe is selected. That should make it clearer that those buttons are only relevant for a given recipe.
