@@ -1,0 +1,3 @@
+My mod is not a big mod at this moment but even so I would like to give people the opportunity to support me. I have big plans for more involved mods in the near future and my current computer is just barely enough to do this modding.
+
+I hate ads on the download link so I will not go that route. Instead of forcing you to support me by adding an ad based download I will give the choice to you. If you want to support me should be your decision. If you want to do this you can do this either by visiting my Patreon page (http://www.patreon.com/McJty) or else you can contribute directly to my PayPal account (jorrit.tyberghein@pandora.be). Thanks!
