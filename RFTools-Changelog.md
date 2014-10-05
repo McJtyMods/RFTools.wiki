@@ -1,3 +1,8 @@
+### 1.03:
+* Fixed a bug with the RF Monitor where it wouldn't work properly in a server environment.
+* Fixed a bug with the RF Network Monitor preventing it too from working in a server environment.
+* Simplified the Storage Scanner recipe a bit to use only 2 enderpearls instead of 4.
+
 ### 1.02:
 * Fixed an exploit bug in the new Power Relay block. As long as it had enough power in its internal buffer it would distribute that power without actually consuming it.
 
