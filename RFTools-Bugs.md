@@ -2,5 +2,5 @@ Currently there are still a number of bugs in this mod. The bugs that I'm aware 
 
 * EnderIO energy conduits don't render correctly in the list of blocks
 * EnderIO energy conduits don't display a nice name
-* The RF Network monitor doesn't work in a server. Single player is fine. I will fix this for the next update.
-* The RF Monitor can also be unstable in a server environment. Again single player is fine and I know what to do to fix this. Will be ok in 1.03
+* **FIXED IN 1.03**: The RF Network monitor doesn't work in a server. Single player is fine. I will fix this for the next update.
+* **FIXED IN 1.03**: The RF Monitor can also be unstable in a server environment. Again single player is fine and I know what to do to fix this. Will be ok in 1.03
