@@ -46,7 +46,7 @@ The Storage Scanner is a block that can scan the surrounding area for inventorie
 
 To make this storage scanner you have to use the following recipe:
 
-![](http://i.imgur.com/PtgB9fV.png)
+![](http://i.imgur.com/eMAevuV.png)
 
 The Storage Scanner UI looks like this:
 
