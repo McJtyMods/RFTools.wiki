@@ -1,3 +1,7 @@
+### 1.04:
+* Bugfix for the RF Monitor which would sometimes crash if you opened/closed the GUI.
+* Several new WIP blocks for a future teleporting system. The recipes are disabled for now since it is not operational yet.
+
 ### 1.03:
 * Fixed a bug with the RF Monitor where it wouldn't work properly in a server environment.
 * Fixed a bug with the RF Network Monitor preventing it too from working in a server environment.
