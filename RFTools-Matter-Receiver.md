@@ -8,6 +8,6 @@ destination. So be careful!
 
 ![](http://i.imgur.com/Wlc4lHA.png)
 
-If you give a matter receiver a name (by using the GUI for the
+If you give the matter receiver a name (by using the GUI for the
 receiver) then that name  will be shown in the dialing device which
 makes it easier to recognize.
