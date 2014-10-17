@@ -6,6 +6,7 @@
 * Access control for the teleportation system
 * Allow the matter transmitter to also benefit from an adjacent destination analyzer by changing the color of the teleportation beam to red in case the receiver is not in good shape
 * Improve the visuals of the beam
+* Sounds for the teleporter (humming sound for an active transmitter and more intense sound during teleport)
 
 * DONE: Add 'search' functionality to the storage scanner
 * DONE: For both the RF Network Monitor as well as the storage scanner find a way to temporarily hilight the selected block in the world
