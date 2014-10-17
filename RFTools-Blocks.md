@@ -1,4 +1,4 @@
-# Items
+# Blocks
 
 * [[Machine Frame|RFTools Machine Frame]]: the basis for all machines in this mod
 * [[RF Monitor|RFTools RF Monitor]]: check if another machine has sufficient RF in it
@@ -6,28 +6,6 @@
 * [[Storage Scanner|RFTools Storage Scanner]]: find your items quickly
 * [[Power Relay|RFTools Power Relay]]: turn on/off parts of your RF network on demand
 
-
-
-
-# Machine Frame
-
-The basic block which is needed for all machines in this mod is the Machine Frame which is crafted as follows:
-
-![](http://i.imgur.com/G519mWq.png)
-
-***
-
-# RF Monitor
-
-The RF Monitor is a block that you place in the world and that can examine a nearby (currently 3x3x3 area around the monitor) block and give a visual indication of how much RF is left in that block. This block can also give out redstone signals in case the RF in the monitored block is too low or too high. You can use this redstone signal with the Power Relay (see below) to control parts of your RF network. You can craft this block with the following recipe:
-
-![](http://i.imgur.com/OQoKQIT.png)
-
-Here is how it looks in game:
-
-![](http://i.imgur.com/6nfiHP8.png)
-
-***
 
 # Crafter
 
