@@ -7,3 +7,7 @@ go on but bad things will happen as soon as the player arrives at this
 destination. So be careful!
 
 ![](http://i.imgur.com/Wlc4lHA.png)
+
+If you give a matter receiver a name (by using the GUI for the
+receiver) then that name  will be shown in the dialing device which
+makes it easier to recognize.
