@@ -1,3 +1,7 @@
+### 1.10:
+* Added a new in-game manual for all items and blocks in this mod.
+* The major new addition is the teleportation system. This is the very first release of this part of the mod so it is likely that it still contains bugs. Let me know if you find any things that you think are bugs and I'll see how I can fix them. The in-game book as well as the wiki contains information on how to use the new teleportation system. Also note that it is not 100% ready yet. The major thing that is currently still missing is a way to control access to the teleporters.
+
 ### 1.04:
 * Bugfix for the RF Monitor which would sometimes crash if you opened/closed the GUI.
 * Several new WIP blocks for a future teleporting system. The recipes are disabled for now since it is not operational yet.
