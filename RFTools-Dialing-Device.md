@@ -11,3 +11,7 @@ The 'Check' button is disabled by default unless you have a destination
 analyzer connected to this machine (see below).
 
 ![](http://i.imgur.com/cvbYvEC.png)
+
+The user interface looks like this:
+
+![](http://i.imgur.com/ZrxL2gS.png)
