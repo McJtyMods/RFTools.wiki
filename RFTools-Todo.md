@@ -3,7 +3,9 @@
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Animate front cover of storage scanner if it is busy scanning
 * Add a fast/slow option to the storage scanner to enable a 'fast' mode that uses more energy but goes a lot faster
-
+* Access control for the teleportation system
+* Allow the matter transmitter to also benefit from an adjacent destination analyzer by changing the color of the teleportation beam to red in case the receiver is not in good shape
+* Improve the visuals of the beam
 
 * DONE: Add 'search' functionality to the storage scanner
 * DONE: For both the RF Network Monitor as well as the storage scanner find a way to temporarily hilight the selected block in the world
