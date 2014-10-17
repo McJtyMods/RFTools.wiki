@@ -10,3 +10,6 @@ will simply not start. But if there is a power failure during transit
 then potentially very bad things can happen to the player.
 
 ![](http://i.imgur.com/X3FcTTG.png)
+
+If you give a matter transmitter a name then that name will be shown in
+the dialing device which makes it easier to recognize.
