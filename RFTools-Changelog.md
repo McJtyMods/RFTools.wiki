@@ -1,3 +1,7 @@
+### 1.11:
+* Implemented access control for both the transmitter and the receiver. See the manual for information on how it works.
+* When a destination analyzer block is placed next to a transmitter then the transmitter will also be able to check the status of the receiver and if there is a problem (like insufficient energy) the teleportation beam will be colored red. You can then use the dialing device to check the actual problem.
+
 ### 1.10:
 * Added a new in-game manual for all items and blocks in this mod.
 * The major new addition is the teleportation system. This is the very first release of this part of the mod so it is likely that it still contains bugs. Let me know if you find any things that you think are bugs and I'll see how I can fix them. The in-game book as well as the wiki contains information on how to use the new teleportation system. Also note that it is not 100% ready yet. The major thing that is currently still missing is a way to control access to the teleporters. Also my graphics/modelling skills are not that nice so I still would like to see a better teleportation beam.
