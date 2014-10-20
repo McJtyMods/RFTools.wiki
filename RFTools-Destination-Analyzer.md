@@ -5,8 +5,9 @@ It enables the dialing device to check the status of a receiver. This way
 you can be sure that a receiver has enough power or is not blocked
 before attempting to make a connection.
 
-In the future you will also be able to place destination analyzers next
-to matter transmitters allowing them to warn you before entering the
-teleportation beam.
+You can also place a destination analyzer next to a transmitter. In
+that case the transmitter will show a red colored teleportation beam
+if there is something wrong on the receiving end. You can check the
+actual problem in the dialing device.
 
 ![](http://i.imgur.com/haYXhbR.png)
