@@ -1,3 +1,7 @@
+### 1.12:
+* Bugfix with the in-game manual in case a mod adds custom recipes that have no recipe output. This caused opening the manual to cause an exception.
+* Endergenic Block (WIP) added. More on this later when it is out of WIP status.
+
 ### 1.11:
 * Implemented access control for both the transmitter and the receiver. See the manual for information on how it works.
 * When a destination analyzer block is placed next to a transmitter then the transmitter will also be able to check the status of the receiver and if there is a problem (like insufficient energy) the teleportation beam will be colored red. You can then use the dialing device to check the actual problem.
