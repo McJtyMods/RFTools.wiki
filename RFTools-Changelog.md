@@ -1,3 +1,6 @@
+### 1.21:
+* Fixed a crash in case the sequencer GUI was opened.
+
 ### 1.20:
 * Visual improvements of the teleportation beams.
 * Important bugfix that could cause the matter receiver and transmitter blocks to sometimes cause crashes when the GUI was opened.
