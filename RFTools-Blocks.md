@@ -14,3 +14,15 @@
 * [[Matter Receiver|RFTools Matter Receiver]]: the destination of a teleportation
 * [[Dialing Device|RFTools Dialing Device]]: you need this machine to connect a transmitter and a receiver
 * [[Destination Analyzer|RFTools Destination Analyzer]]: this block can help to make teleportation safer
+
+# Logic Blocks
+
+* [[Sequencer|RFTools Sequencer]]: sequencer for generating redstone signals in a specific pattern
+* [[Timer|RFTools Timer]]: generate a timed redstone pulse unless a pulse is recevied in the mean time
+* [[Ender Monitor|RFTools Endermon]]: use in combination with the Endergenic power generator in order to monitor the system.
+
+# Power Generator
+
+* [[General|RFTools Powergen]]: general information about the power generation system
+* [[Endergenic Generator|RFTools Endergenic]]: the Endergenic Generator block
+* [[Pearl Injector|RFTools PearlInjector]]: pearl injector
