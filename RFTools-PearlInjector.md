@@ -14,4 +14,4 @@ This injector has an internal buffer that can only store ender pearls.
 
 You can craft this block with the following recipe:
 
-![](http://http://i.imgur.com/HMCTyEb.png)
+![](http://i.imgur.com/HMCTyEb.png)
