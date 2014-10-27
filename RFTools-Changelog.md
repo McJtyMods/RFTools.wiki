@@ -1,3 +1,10 @@
+### 1.20:
+* Visual improvements of the teleportation beams.
+* Important bugfix that could cause the matter receiver and transmitter blocks to sometimes cause crashes when the GUI was opened.
+* The in-game manual recipes look a lot nicer now.
+* Many other small improvements and bugfixes.
+* The most important new feature of this release is a new (and rather involved) power generation system using enderpearls. Check out the wiki for more information on how it works and be prepared for a challenge.
+
 ### 1.12:
 * Bugfix with the in-game manual in case a mod adds custom recipes that have no recipe output. This caused opening the manual to cause an exception.
 * Endergenic Block (WIP) added. More on this later when it is out of WIP status.
