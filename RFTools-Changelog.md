@@ -1,3 +1,7 @@
+### 1.22:
+* Fixed a crash in the RFMonitor when you removed the block that the monitor was monitoring.
+* Fixed several server issues which prevented RFTools to be used on a server. Now it works fine.
+
 ### 1.21:
 * Fixed a crash in case the sequencer GUI was opened.
 
