@@ -1,0 +1,17 @@
+# Sequencer
+
+The sequencer is an advanced redstone based sequencer. It is
+capable of giving out a series of 64 different signals. You can
+edit the pattern of these signals in the gui of this block.
+
+The modes of this block are explained in the next page. You can
+also set the speed at which the cycles are played. Default is 1
+which means that the cycle will proceed every tick.
+
+You can craft this block with the following recipe:
+
+![](http://i.imgur.com/V6UPING.png)
+
+Here is a screenshot of the user interface:
+
+![](http://i.imgur.com/j6cmEf8.png)
