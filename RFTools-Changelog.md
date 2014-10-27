@@ -3,6 +3,7 @@
 * Important bugfix that could cause the matter receiver and transmitter blocks to sometimes cause crashes when the GUI was opened.
 * The in-game manual recipes look a lot nicer now.
 * Many other small improvements and bugfixes.
+* Three new logic blocks. Two of them are usable in general redstone situations but one is specific for the power generator. All three are added to help set up the power generator.
 * The most important new feature of this release is a new (and rather involved) power generation system using enderpearls. Check out the wiki for more information on how it works and be prepared for a challenge.
 
 ### 1.12:
