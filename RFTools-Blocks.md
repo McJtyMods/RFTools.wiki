@@ -32,3 +32,4 @@
 * [[General|RFTools Powergen]]: general information about the power generation system
 * [[Endergenic Generator|RFTools Endergenic]]: the Endergenic Generator block
 * [[Pearl Injector|RFTools PearlInjector]]: pearl injector
+* [[Tutorial|RFTools Powergen Tutorial]]: a tutorial for a relatively simple setup
