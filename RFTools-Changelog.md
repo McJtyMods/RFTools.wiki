@@ -1,3 +1,14 @@
+### 1.23:
+* The layout of the RF Monitor, Storage Scanner and Dialing Device is slightly improved so that it is less likely that the coordinates in the lists are cut-off.
+* Implemented general wrench-rotate functionality for all blocks where relevant.
+* Implemented general sneak-wrench functionality to pick up all blocks in RFTools while remembering their settings, energy, contents and so on.
+* Implemented tooltips in the inventory for the blocks that have these remembered so that you can easily see which block will do what when you place it back down again.
+* Some small manual fixes.
+* Added a creative tab for RFTools.
+* Fixed redstone handling for the Power Relay, Crafter, Endergenic Block and Pearl Injector so they no longer react on redstone power that is put into an adjacent block.
+* Implemented logging in the Endergenic Generator (can be enabled in config) to make it easier to debug Endergenic Powergenerator setups.
+* Tweaked the Endergenic Generator settings to make it produce slightly less power with a minimal setup: ideal pearl-hit moment is now set to 10 instead of 8 and in addition age benefits are halved. That means that a pearl that has managed to survive for 20 throws will give maximum bonus (200%).
+
 ### 1.22:
 * Fixed a crash in the RFMonitor when you removed the block that the monitor was monitoring.
 * Fixed several server issues which prevented RFTools to be used on a server. Now it works fine.
