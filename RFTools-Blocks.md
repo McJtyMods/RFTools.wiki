@@ -1,3 +1,8 @@
+General tips:
+
+* Almost all blocks in this mod can be rotated by using a wrench. Except for the Endergenic Generator which has another wrench functionality.
+* All blocks can be picked up without powerloss, inventory loss and loss of settings by using a wrench while sneaking. This way you can easily pick up a crafter and have it keep its recipes, contents and energy (for example). Only settings that are relevant are remembered. Picking up an RF Monitor for example will not remember which block it was monitoring as that depends on the actual location of the block.
+
 # Blocks
 
 * [[Machine Frame|RFTools Machine Frame]]: the basis for all machines in this mod
