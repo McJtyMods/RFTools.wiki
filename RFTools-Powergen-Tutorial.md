@@ -1,4 +1,4 @@
-In this tutorial I will show you a relatively simple setup that can produce on average 1500 RF/tick and uses an enderpearl every 7 seconds. This is not optimal. In theory you should be able to produce more then four times this amount with two generators but I leave that as an excercise to the reader of this tutorial :-)
+In this tutorial I will show you a relatively simple setup that can produce on average 1400 RF/tick and uses an enderpearl every 7 seconds. This is not optimal. In theory you should be able to produce more then four times this amount with two generators but I leave that as an excercise to the reader of this tutorial :-)
 
 Here is a top-down view of the setup:
 
