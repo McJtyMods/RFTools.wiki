@@ -33,3 +33,8 @@
 * [[Endergenic Generator|RFTools Endergenic]]: the Endergenic Generator block
 * [[Pearl Injector|RFTools PearlInjector]]: pearl injector
 * [[Tutorial|RFTools Powergen Tutorial]]: a tutorial for a relatively simple setup
+
+# Shield System
+
+* [[Shield Projector|RFTools Shield Projector]]: the shield projector block
+* [[Shield Template|RFTools Shield Template]]: shield template block for building your shield
