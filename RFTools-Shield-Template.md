@@ -6,4 +6,4 @@ will put back the shield template blocks so that you can modify the shape of the
 
 You can craft shield template blocks with the following recipe:
 
-![](http://http://i.imgur.com/i8G2mlE.png)
+![](http://i.imgur.com/i8G2mlE.png)
