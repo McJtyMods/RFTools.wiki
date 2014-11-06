@@ -1,3 +1,7 @@
+### 1.30:
+* Improved redstone handling of the logic blocks and other blocks so they work more consistently now.
+* New shield system. Make a shield projector, give it power and then enable the shield in any shape you want by using shield template blocks adjacent to the projector. Fully functional except for the damage system. That still has to be done.
+
 ### 1.23:
 * The layout of the RF Monitor, Storage Scanner and Dialing Device is slightly improved so that it is less likely that the coordinates in the lists are cut-off.
 * Implemented general wrench-rotate functionality for all blocks where relevant.
