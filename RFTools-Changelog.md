@@ -8,6 +8,7 @@
 * Fixed a bug where opening the GUI of the dialing device would cause the client to crash if used with a server. Single player was fine.
 * When a dialed matter transmitter is picked up with a wrench (sneak-right click) and placed down again it will now keep its dialed information. So this way you can charge up and dial a transmitter and bring it with you so you can return to the dialed location.
 * Started work on a new system. This is all work in progress. However you can now find Unknown Dimlets in chests and the Unknown Dimlet item is also a rare drop from killing an enderman. Keep these Unknown Dimlets. They will become useful later.
+* Fixed a typo in the RF monitor tooltip.
 
 ### 1.30:
 * Improved redstone handling of the logic blocks and other blocks so they work more consistently now.
