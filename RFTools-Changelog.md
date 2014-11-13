@@ -1,3 +1,14 @@
+### 1.31:
+* New Chinese Translation from ViKaleidoscope.
+* New Developers Delight item which is a creative-only item (no recipe) that can help developers inspect the tileentity and block information for any given block in the game. Just select the block and you can show various things related to the block on both the server and client side.
+* Added a sound effect when a teleportation succeeds (volume can be configured). Also added a sound effect when a teleportation fails.
+* Implemented damage in the shield system. You can now control per type of entity if it should get damage in case the entity hits or passes through the shield. This requires RF (the amount of damage and the needed RF can be configured in the config file).
+* Fixed a bug with the teleporting system where breaking a receiver that was part of a dialed connection would still allow the player to use that teleport. This is now avoided by applying a severe effect in case the player tries to teleport.
+* Fixed a bug with the GUI of all blocks showing the wrong energy amount. This was just a visual bug and only occured when using RFTools on a server.
+* Fixed a bug where opening the GUI of the dialing device would cause the client to crash if used with a server. Single player was fine.
+* When a dialed matter transmitter is picked up with a wrench (sneak-right click) and placed down again it will now keep its dialed information. So this way you can charge up and dial a transmitter and bring it with you so you can return to the dialed location.
+* Started work on a new system. This is all work in progress. However you can now find Unknown Dimlets in chests and the Unknown Dimlet item is also a rare drop from killing an enderman. Keep these Unknown Dimlets. They will become useful later.
+
 ### 1.30:
 * Improved redstone handling of the logic blocks and other blocks so they work more consistently now.
 * New shield system. Make a shield projector, give it power and then enable the shield in any shape you want by using shield template blocks adjacent to the projector. Fully functional except for the damage system. That still has to be done.
