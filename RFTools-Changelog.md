@@ -1,5 +1,5 @@
 ### 1.32:
-* Added WAILA API for future better integration.
+* Added WAILA and NEI API for future better integration.
 * Made the in-game manual safer so that it doesn't crash if it can't find a certain recipe.
 * Moved the rftools.cfg to a separate rftools config folder. You can delete the old 'rftools.cfg'. It will no longer be used.
 * Fixed debugging logger so that it is easier to find out what's wrong with machines that are sensitive to timing (i.e. the endergenic generator).
