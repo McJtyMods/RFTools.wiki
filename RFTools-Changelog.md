@@ -1,3 +1,6 @@
+### 1.33:
+* Fixed client-side dependencies on server. This prevented the mod from loading on a server.
+
 ### 1.32:
 * Added WAILA and NEI API's for future better integration.
 * Made the in-game manual safer so that it doesn't crash if it can't find a certain recipe.
