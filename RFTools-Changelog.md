@@ -1,3 +1,14 @@
+### 1.32:
+* Added WAILA API for future better integration.
+* Made the in-game manual safer so that it doesn't crash if it can't find a certain recipe.
+* Moved the rftools.cfg to a separate rftools config folder. You can delete the old 'rftools.cfg'. It will no longer be used.
+* Fixed debugging logger so that it is easier to find out what's wrong with machines that are sensitive to timing (i.e. the endergenic generator).
+* Fixed a potential problem in the endergenic generator where it would sometimes forget to remember the ender monitor blocks that were adjacent to it.
+* Made the endergenic generator a bit more forgiving. First it will now (by default) only use 500 RF per tick for holding a pearl (instead of 1000). Secondly it will now destroy pearls with a 0.5% chance instead of 1% chance (configurable) and finally it will no longer use RF if there is not enough RF to hold the pearl. In that case it will simply destroy the pearl but keep the RF.
+* The endergenic generator now also has a small (2000 RF by default) amount of RF that it will never send out to adjacent conduits or machines. This buffer is used to be able to hold pearls in case that's needed.
+* Many cleanups and various smaller fixes.
+* Many changes to the Dimension Builder system. However this is still not usable in any way so there are no crafting recipes yet. Additionally due to changes in the way known dimlets are stored you will get warnings when you load an older world from 1.31 with this version. This is ok. You can safely ignore those warnings (missing items).
+
 ### 1.31:
 * New Chinese Translation from ViKaleidoscope.
 * New Developers Delight item which is a creative-only item (no recipe) that can help developers inspect the tileentity and block information for any given block in the game. Just select the block and you can show various things related to the block on both the server and client side.
