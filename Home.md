@@ -18,6 +18,7 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 [Spotlight for 1.33 by Ryan Clayton](https://www.youtube.com/watch?v=Oh7EbcUTMK4&list=UUBNYQs6-AdAwRtD1kHrMeOA)
 
 ### Downloads:
+* V1.34: http://www.mediafire.com/download/m5yoyahoapp5dp9/rftools-1.34.jar
 * V1.33: http://www.mediafire.com/download/e706tf7c2tgh4ko/rftools-1.33.jar
 * V1.32: http://www.mediafire.com/download/nfxowt6cgcknb9g/rftools-1.32.jar
 * V1.31: http://www.mediafire.com/download/lrqbwi72ka7d1kk/rftools-1.31.jar
