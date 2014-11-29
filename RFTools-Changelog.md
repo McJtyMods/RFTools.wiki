@@ -1,3 +1,13 @@
+### 1.34:
+* A crash bug in the shield gui was fixed in case 'del' was pressed with an empty list of filters.
+* Fixed an important bug in the shield that could cause crashes when RFTools was used on a server.
+* New feature in the shield: you can now set the type of damage to 'Player' allowing XP and special loot. Uses more memory though.
+* Increased the damage radius of the shield (+1 block in the height and +.4 blocks in all other directions).
+* Fixed a few notes in the manual related to the shield system.
+* Reduced the default maximum teleportation speed to half the current value (remove the rftools config files to benefit from this or set the value manually).
+* Added 'rfttp' console command to allow checking all teleporter receivers and cleaning up dangling receivers (something that you should normally not have but which you can have if you are debugging a lot of teleportation related things).
+* Many (still hidden changes) to the dimension builder system. Not yet operational.
+
 ### 1.33:
 * Fixed client-side dependencies on server. This prevented the mod from loading on a server.
 
