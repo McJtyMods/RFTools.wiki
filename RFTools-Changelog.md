@@ -1,7 +1,7 @@
 ### 1.34:
 * A crash bug in the shield gui was fixed in case 'del' was pressed with an empty list of filters.
 * Fixed an important bug in the shield that could cause crashes when RFTools was used on a server.
-* New feature in the shield: you can now set the type of damage to 'Player' allowing XP and special loot. Uses more memory though.
+* New feature in the shield: you can now set the type of damage to 'Player' allowing XP and special loot. Uses more RF though.
 * Increased the damage radius of the shield (+1 block in the height and +.4 blocks in all other directions).
 * Fixed a few notes in the manual related to the shield system.
 * Reduced the default maximum teleportation speed to half the current value (remove the rftools config files to benefit from this or set the value manually).
