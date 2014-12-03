@@ -11,5 +11,4 @@
 * Device to recreate a dimension based on a realized dimension tab and create a new dimension and new realized dimension tab.
 * Item to show how much time/energy is left in the current dimension you're in so that you can go back in time.
 * Block and/or item to visualize a map of the dimension you just created.
-* When energy gets low in the dimension you're in various bad (instability like effects) can occur like poison, wither, explosions, ...
-
+* Make the dimension energy buffer size configurable.
