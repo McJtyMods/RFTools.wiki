@@ -14,3 +14,6 @@
 * Make the dimension energy buffer size configurable.
 * Add oregen to RFTools dimensions.
 * Add recipes to some of the dimlets.
+* Add recipes to the machines and tabs.
+* Improve texture of dimension builder in progress.
+* Carve out terrain and/or find a better spot for the spawn platform.
