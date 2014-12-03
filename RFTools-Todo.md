@@ -12,3 +12,5 @@
 * Item to show how much time/energy is left in the current dimension you're in so that you can go back in time.
 * Block and/or item to visualize a map of the dimension you just created.
 * Make the dimension energy buffer size configurable.
+* Add oregen to RFTools dimensions.
+* Add recipes to some of the dimlets.
