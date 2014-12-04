@@ -21,5 +21,6 @@ Console commands:
 
 * /rftdim list: list all RFTools dimensions
 * /rftdim deldim <id>: delete a dimension with this id. This will only work for RFTools dimensions and it will not actually remove the dimension data on disk. It just makes sure that RFTools forgets about this dimension and will not register it at world load time.
+* /rftdim tp <id> <x> <y> <z>: teleport to a dimension at the given coordinate.
 * /rfttp list: list all matter receiver locations as well as RfTools dimension teleport points (spawn platform).
 * /rfttp cleanup: cleanup all bad matter receivers. Those are matter receivers that no longer exist for some reason. Should never be needed but handy during debugging anyway.
