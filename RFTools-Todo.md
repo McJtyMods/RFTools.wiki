@@ -11,9 +11,8 @@
 * Device to recreate a dimension based on a realized dimension tab and create a new dimension and new realized dimension tab.
 * Item to show how much time/energy is left in the current dimension you're in so that you can go back in time.
 * Block and/or item to visualize a map of the dimension you just created.
-* Make the dimension energy buffer size configurable.
-* Add oregen to RFTools dimensions.
+* Add oregen to RFTools dimensions (star dust?).
+* Make a Machine Infuser that uses the star dust to infuse machines with better statistics.
 * Add recipes to some of the dimlets.
 * Add recipes to the machines and tabs.
-* Improve texture of dimension builder in progress.
 * Carve out terrain and/or find a better spot for the spawn platform.
