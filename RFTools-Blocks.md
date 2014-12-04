@@ -38,3 +38,7 @@
 
 * [[Shield Projector|RFTools Shield Projector]]: the shield projector block
 * [[Shield Template|RFTools Shield Template]]: shield template block for building your shield
+
+# Dimension Builder (only in 2.00beta1)
+
+* [[Dimension Builder|RFTools Dimension Builder]]: dimension builder information (not in public release yet)
