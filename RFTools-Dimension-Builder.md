@@ -1,5 +1,14 @@
 # Dimension Builder
 
+### Download
+
+WARNING! This is a beta version of RFTools which is not intended for regular usage. Use this only if you want to test or play with the dimension builder and don't expect your saves to work when I make a new beta release (although in practice it will usually work). It is also generally recommended to delete the rftools config files when updating the beta. Make backups in all cases!
+
+You have been warned!
+
+http://www.mediafire.com/download/2qclzbttcw3d53t/rftools-2.00beta2.jar
+
+### Information
 Note: the dimension builder is not yet in the public release. It is work in progress and only for testing.
 
 Blocks:
