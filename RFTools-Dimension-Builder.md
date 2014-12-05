@@ -25,8 +25,7 @@ Console commands:
 * /rfttp list: list all matter receiver locations as well as RfTools dimension teleport points (spawn platform).
 * /rfttp cleanup: cleanup all bad matter receivers. Those are matter receivers that no longer exist for some reason. Should never be needed but handy during debugging anyway.
 
-
-Changelog between 2.00beta1 and 2.00beta2:
+### Changelog between 2.00beta1 and 2.00beta2:
 
 * The dialing device 'check' button works also for dimensions that haven't been realized yet (i.e. nobody has been there yet).
 * Fixed a crash in the RFTools dimensions related to nether fortresses and hostile mob spawns. This would cause crashes as soon as a hostile mob spawned in a dimension that did *not* have a nether fortress in it.
