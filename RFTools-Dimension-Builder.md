@@ -24,3 +24,17 @@ Console commands:
 * /rftdim tp <id> <x> <y> <z>: teleport to a dimension at the given coordinate.
 * /rfttp list: list all matter receiver locations as well as RfTools dimension teleport points (spawn platform).
 * /rfttp cleanup: cleanup all bad matter receivers. Those are matter receivers that no longer exist for some reason. Should never be needed but handy during debugging anyway.
+
+
+Changelog between 2.00beta1 and 2.00beta2:
+
+* The dialing device 'check' button works also for dimensions that haven't been realized yet (i.e. nobody has been there yet).
+* Fixed a crash in the RFTools dimensions related to nether fortresses and hostile mob spawns. This would cause crashes as soon as a hostile mob spawned in a dimension that did *not* have a nether fortress in it.
+* Fixed a crash when trying to extract an empty realized item tab.
+* Fixed a hardcoded buildcraft depencency that would cause crashes when using a wrench on a RFTools machine.
+* Shift-right click on a realized dimension tab will show the internal description string that shows an internal representation of the dimlets that were used. It will also display the actual features that were selected for this dimension.
+* This same description string is also shown when shift-right clicking the dimension monitor.
+* Reduced the chance of specific structures and terrain features being selected when they were not specified in the dimlets.
+* Added dimensional shard ore and dimensional shards. Also added this block as oregen to RFTools dimensions. Currently the dimensional shards are not useful.
+* Fixed a bug when saving a world and then loading again without quitting Minecraft. This would crash minecraft.
+* Added crafting recipes for various things so that everything in the dimension builder system should now be possible to use in survival mode.
