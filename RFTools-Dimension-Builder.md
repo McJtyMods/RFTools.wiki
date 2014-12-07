@@ -34,6 +34,13 @@ Console commands:
 * /rfttp list: list all matter receiver locations as well as RfTools dimension teleport points (spawn platform).
 * /rfttp cleanup: cleanup all bad matter receivers. Those are matter receivers that no longer exist for some reason. Should never be needed but handy during debugging anyway.
 
+### Changelog between 2.00beta2 and 2.00beta3:
+* Fixed a client-side dependency in the storage scanner.
+* Fixed client/server side dependencies in two messages for the dimension builder system.
+* Fixed a problem with the teleportation system (all teleports done by RFTools) where teleporting would cause nether portals to be generated in the destination dimension.
+* Fixed a serious problem which would cuase RFTools dimensions to get unregistered as soon as one dimension (didn't matter what dimension) was unloaded. This could lead to all kinds of bad crashes
+* Thanks to planetguy32 I added support for almost all possible wrenches in existence without having hard dependencies to all these mods. This should also finally get rid of the buildcraft dependency.
+
 ### Changelog between 2.00beta1 and 2.00beta2:
 
 * The dialing device 'check' button works also for dimensions that haven't been realized yet (i.e. nobody has been there yet).
