@@ -34,6 +34,38 @@ Console commands:
 * /rfttp list: list all matter receiver locations as well as RfTools dimension teleport points (spawn platform).
 * /rfttp cleanup: cleanup all bad matter receivers. Those are matter receivers that no longer exist for some reason. Should never be needed but handy during debugging anyway.
 
+### Changelog between 2.00beta3 and 2.00beta4:
+
+* Completely changed the way known dimlet configuration is done (delete your dimlet configuration file!). There is now also an internal blacklist as well as a way to set defaults for known fluids from other mods. It is also possible to disable dimlets in the config file.
+* Implemented a better rarity system for dimlets. Also added a /rftdim dumprarity command that you can use to dump the rarity distribution of all dimlets.
+* Only create dimlets for fluids that can be placed in the world.
+* Made a dimlet scrambler device. This device is capable of taking three dimlets (of which at most one can be a craftable dimlet). It will transform the dimlets into a new random dimlet. Depending on the rarity of the input dimlets you will get a higher chance on a rarer output dimlet as well.
+* Added a new dimlet template item that can be crafted from dimensional shards and paper. That dimlet template will allow the player to craft more dimlet types (like flat terrain type for example).
+* New Machine infuser that allows improving all RFTools machines in some way by feeding it dimensional shards.
+* WAILA tooltip now also shows the infusion percentage.
+* Randomize the RFTools dimensions based on a combination of the general seed and the dimension id.
+* Spawn particles when a dimensional shard ore is harvested.
+* Fixed a problem in the handling of the dimlet configuration file. Apparently categories are supposed to be lowercase to make sure they work correctly.
+* Added dungeon generation to rftools dimensions where you can find nice dimlet related loot.
+* Added a configuration option for dungeon rarity and made them somewhat less common by default.
+* Also tried to sanitize the generation of the spawn platform and make it safer.
+* When a dimension is first created the spawn chunk (0,0) is now generated so that the matter receiver in it is properly registered. This greatly cleans up and simplifies some of my code.
+* Added craftable digit dimlets which can help to make unique dimensions.
+* Replaced confusion debuff when a dimension is failing with slowdown.
+* Removed a client-side dependency while reading the builtin dimlets.json file on the server.
+* Fixed a big server/client problem with registering dimensions.
+* Implemented first version of the island terrain generator.
+* Dimensions only consume power when a dimension is actually loaded (players present or chunks loaded).
+* Moved the terrain type 'spheres' to a feature type. Still not implemented but it is more a feature then a terrain.
+* Implemented support for modifiers in dimlet descriptors. Liquid and Material are now modifiers. Material modifier can be used with terrain and oregen dimlets.
+* Material modifier is now implemented for terrain and oregen.
+* Added a new 'oregen' dimlet with the ability to add specific oregens for materials. Material modifiers should come before that feature.
+* The WAILA tooltip for the matter receiver and transmitter now also shows the name and status of these blocks.
+* Added modifier specific multipliers. So for example, a material modifier combined with terrain might cost more then a material modifier combined with oregen.
+* Increased default RF/tick for the dimension builder to 50000.
+* Added some new material dimlets (redstone, lapis, iron, ...)
+* Initial balancing of the OP material blocks.
+
 ### Changelog between 2.00beta2 and 2.00beta3:
 * Fixed a client-side dependency in the storage scanner.
 * Fixed client/server side dependencies in two messages for the dimension builder system.
