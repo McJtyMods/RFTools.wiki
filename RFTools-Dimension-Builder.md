@@ -6,7 +6,7 @@ WARNING! This is a beta version of RFTools which is not intended for regular usa
 
 You have been warned!
 
-http://www.mediafire.com/download/xbssp1ctca6fsef/rftools-2.00beta3.jar
+http://www.mediafire.com/download/a87x49ocsp10q3i/rftools-2.00beta4.jar
 
 ### Information
 Note: the dimension builder is not yet in the public release. It is work in progress and only for testing.
