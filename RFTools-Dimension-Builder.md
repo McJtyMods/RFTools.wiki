@@ -6,7 +6,7 @@ WARNING! This is a beta version of RFTools which is not intended for regular usa
 
 You have been warned!
 
-http://www.mediafire.com/download/a87x49ocsp10q3i/rftools-2.00beta4.jar
+http://www.mediafire.com/download/ahqvxkcswt7bw8b/rftools-2.00beta5.jar
 
 ### Information
 Note: the dimension builder is not yet in the public release. It is work in progress and only for testing.
@@ -36,8 +36,53 @@ Console commands:
 * /rfttp list: list all matter receiver locations as well as RfTools dimension teleport points (spawn platform).
 * /rfttp cleanup: cleanup all bad matter receivers. Those are matter receivers that no longer exist for some reason. Should never be needed but handy during debugging anyway.
 
-### Changelog between 2.00beta3 and 2.00beta4:
+### Changelog between 2.00beta4 and 2.00beta5:
+* Fixed the teleportation system so that you now arrive in the middle of the receiver block.
+* Refactored the random system for returning dimlets completely. Remove your dimlet.cfg again.
+* Added some rarities and costs for common blocks and fluids in TE/EnderIO/extra utilities.
+* rftdim dumprarity will now dump sorted on rarity (rarest dimlets on top)
+* Added support for liquid modifiers for both terrain (for using in oceans and seas) as well as a modifier for the new 'lakes' feature in which case lakes will be generated from that fluid (multiple fluids are supported for lakes but not for the ocean/sea).
+* Added liquid glowstone to the blacklist. We don't want oceans that flow upwards. Really, we don't.
+* Implemented better random selection of modifiers in case no modifiers were specified.
+* Fixed a potential bug in biome selection where it would sometimes fail to select the right biome.
+* Added None material and liquid dimlets to force no special generation for these modifiers.
+* Shift-right clicking a realized dimension tab (for a created dimension) now shows more information about what features and stuff was selected for the dimension.
+* Fixed spawn platform generation so that they no longer generate in water.
+* Added several new material dimlets.
+* Fixed a problem with randomness of some information in the DimensionInformation structure to be non-deterministic (i.e. not based on a fixed seed). That could cause some randomized features to be different after reloading a world.
+* Added support for syncing more fields from server to client for the DimensionInformation
+* Sun brightness factor works
+* Added support for sky color dimlets
+* Implemented amplified worldtype.
+* Use hardened clay instead of stone for the spawn platform to prevent world generation from replacing the stone with things likes ores and such.
+* New feature tendrils (a bit like inverted caves). Works nicely but now I have to redefine the grammer a bit to support them better.
+* Refactored the way the grammer works. Order of dimlets *does* matter now and you have to specify the correct modifiers before the correct dimlet for things to work.
+* Increased default dimension buffer from 10000000 to 40000000 and increased the tick rate to consume power from dimensions from once a second to two times a second. That way it *is* actually possible to power heavy dimensions.
+* The forced teleport packet also adjusts location with .5
+* Reset movement speed after going through a teleporter
+* Added glass and stainedGlass materials but made them very rare because they are a bit heavy on worldgen
+* Improved tooltip for realized dimension tab
+* Allow to specify if a block is expensive for terrain modifier or not. Glass blocks are marked as expensive. This means you can still use them but they will never be selected randomly. For tendrils and oregen you can still get glass randomly.
+* The three warn levels for dimension power are now configurable
+* Implemented darkening of the sky and ground if power is failing.
+* Implemented a difficulty level for the dimension system. By default set to normal. In normal difficulty you immediatelly die when a dimension runs out of power. In easy difficulty you get kicked out of the dimension and teleported to a random location in the overworld.
+* Added a new 'canyons' feature.
+* All features (tendrils, canyons, ...) can now have their own material modifiers.
+* Temporarily blacklisted 'spheres' feature because it is not implemented yet.
+* Added a new dimlet type called 'Special'. This is reserved for special style (and usually very rare) dimlets that don't fit in any other category.Added a new and expensive 'peaceful' dimlet that disables hostile mob spawning (except for the mobs that you put in yourselves).
+* Implemented a very rare 'efficiency' dimlet that adds a 20% reduction to maintenance RF/tick.
+* Prevent RF/tick from going below 10.
+* Fixed the matter transmitter so that the dial beam shows if correctly after placing a dialed transmitter back.
+* Put Foliage.Oak and Terrain.Cave World dimlets on the blacklist as they are currently not implemented.
+* Increased rarity/cost of iron golem and enderman dimlets
+* Implemented fast/slow time dimlets
+* Added several configuration options for the random dimension generator
+* Improved hostile/animal spawn control.
+* The mob dimlet settings are now also in the config.
+* Implemented the activity probe to prevent energy drain when the dimension is not loaded.
+* Fixed some client/server sync issues.
 
+### Changelog between 2.00beta3 and 2.00beta4:
 * Completely changed the way known dimlet configuration is done (delete your dimlet configuration file!). There is now also an internal blacklist as well as a way to set defaults for known fluids from other mods. It is also possible to disable dimlets in the config file.
 * Implemented a better rarity system for dimlets. Also added a /rftdim dumprarity command that you can use to dump the rarity distribution of all dimlets.
 * Only create dimlets for fluids that can be placed in the world.
