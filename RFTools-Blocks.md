@@ -53,3 +53,9 @@
 * [[Unknown Dimlets|RFTools Dimlets]]: What are dimlets and where can you find them?
 * [[Dimensional Shards|RFTools Dimensional Shards]]: Ore generation in RFTools dimensions (dimensional shards)
 * [[Dimlet Researcher|RFTools Dimlet Researcher]]: Researching your dimlets
+* [[Dimlet Types|RFTools Dimlet Types]]: Various types of dimlets and what they do.
+* [[Dimlet Scrambler|RFTools Dimlet Scrambler]]: Recycling your useless dimlets into new ones.
+* [[Dimension Enscriber|RFTools Dimension Enscriber]]: Constructing your first dimension.
+* [[Dimension Builder|RFTools Dimension Builder]]: Building your first dimension.
+* [[Safety First|RFTools Safety First]]: Before entering your dimension! Take some precautions.
+* [[Activity Probe|RFTools Activity Probe]: Making things more efficient.
