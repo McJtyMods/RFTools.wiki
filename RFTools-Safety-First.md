@@ -23,6 +23,8 @@ To solve this problem you either have to make sure your dimension builder is chu
 * Put the matter transmitter in your main base, make it fully powered and dial it to a matter receiver also in your base. Then pick it up with a wrench. It will keep the settings and when you put it down in the other dimension it will have power and you will be able to get back with it. Keep in mind that power in that transmitter goes down a lot so you will have to be careful next time you go in the dimension. Best is to bring along a battery or generator as well.
 * Otherwise take some power, the matter transmitter and another dialing device with you and simply set up a teleportation hub in the dimension.
 
+If all fails you can simply go back by dieing. You will return at your spawn point (but without inventory of course).
+
 ***
 
 If you are in the dimension then there is one handy tool that you can bring with you to monitor the power status of the dimension and that's the Dimension Monitor that you can craft like this:
