@@ -58,4 +58,4 @@
 * [[Dimension Enscriber|RFTools Dimension Enscriber]]: Constructing your first dimension.
 * [[Dimension Builder|RFTools Dimension Builder]]: Building your first dimension.
 * [[Safety First|RFTools Safety First]]: Before entering your dimension! Take some precautions.
-* [[Activity Probe|RFTools Activity Probe]: Making things more efficient.
+* [[Activity Probe|RFTools Activity Probe]]: Making things more efficient.
