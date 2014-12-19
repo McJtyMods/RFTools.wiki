@@ -59,3 +59,4 @@
 * [[Dimension Builder|RFTools Dimension Builder]]: Building your first dimension.
 * [[Getting There and Safety|RFTools Safety First]]: How to enter your new dimension. But beware of safety measures!
 * [[Activity Probe|RFTools Activity Probe]]: Making things more efficient.
+* [[Configuration|RFTools Dimension Configuration]]: Configuration for dimension builder.
