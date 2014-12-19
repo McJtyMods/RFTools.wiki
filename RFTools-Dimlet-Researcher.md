@@ -8,5 +8,6 @@ Note that some dimlets are more rare then others so it may take a while for your
 
 Most dimlets can only be obtained this way as most dimlets cannot be crafted. There are some exceptions. Some very basic and simple dimlets can be crafted:
 
-* Terrain Void Dimlet: ![](http://i.imgur.com/j4ftrhb.png)
-* Terrain Flat Dimlet: ![](http://i.imgur.com/Ru1QeK9.png)
+* ![Terrain Void Dimlet](http://i.imgur.com/j4ftrhb.png)
+* ![Terrain Flat Dimlet](http://i.imgur.com/Ru1QeK9.png)
+* ![Digit 0 Dimlet](http://i.imgur.com/RQzVmeL.png)
