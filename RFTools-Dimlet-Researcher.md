@@ -19,3 +19,9 @@ Most dimlets can only be obtained this way as most dimlets cannot be crafted. Th
 * ![Sky Normal Day Dimlet](http://i.imgur.com/catbwI9.png)  Sky Normal Day Dimlet
 * ![Sky Normal Night Dimlet](http://i.imgur.com/zKEqxBp.png)  Sky Normal Night Dimlet
 * ![Time Normal Dimlet](http://i.imgur.com/expk59T.png)  Time Normal Dimlet
+
+You may notice that some of these craftable dimlets require a weird item. This is a Dimlet Template which can be crafted as follows:
+
+![](http://i.imgur.com/WRXXinW.png)
+
+To craft this you actually need dimensional shards. This is a material that can only be found in RFTools dimensions so you will have to go and mine the Dimensional Shard Ore. More on that in another section of this manual.
