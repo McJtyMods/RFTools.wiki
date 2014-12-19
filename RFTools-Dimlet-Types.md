@@ -14,3 +14,8 @@ These are the current types of dimlets that you can find:
 * Terrain dimlets: these are used to control the overall form of the terrain. Void and flat are craftable but you can also get island, normal or amplified.
 * Digit dimlets: use digit dimlets to make new unique worlds using exactly the same dimlets as another world you just created.
 * Special dimlets: these are special dimlets that are usually extremely rare.
+
+There are currently two special dimlets:
+
+* Peaceful Dimlet: this dimlet prevents hostile mobs from spawning in your dimension (except for mobs that you manually add using mob dimlets). It is an expensive dimlet though and it will also never be randomly generated in dimensions that you create.
+* Efficiency Dimlet: if you add this rare dimlet to your dimension tab then the dimension will consume 20% less energy per tick. This effect is cumulative.
