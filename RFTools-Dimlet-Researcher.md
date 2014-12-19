@@ -10,7 +10,7 @@ Most dimlets can only be obtained this way as most dimlets cannot be crafted. Th
 
 * ![Terrain Void Dimlet](http://i.imgur.com/j4ftrhb.png)  Terrain Void Dimlet
 * ![Terrain Flat Dimlet](http://i.imgur.com/Ru1QeK9.png)  Terrain Flat Dimlet
-* ![Digit 0 Dimlet](http://i.imgur.com/RQzVmeL.png)  Digit 0 Dimlet
+* ![Digit 0 Dimlet](http://i.imgur.com/RQzVmeL.png)  Digit 0 Dimlet (the other digit dimlets can be crafted from this digit 0 dimlet)
 * ![Feature None Dimlet](http://i.imgur.com/OHJ17Pv.png)  Feature None Dimlet
 * ![Structure None Dimlet](http://i.imgur.com/JC6OMz0.png)  Structure None Dimlet
 * ![Liquid None Dimlet](http://i.imgur.com/NGcQjJW.png)  Liquid None Dimlet
