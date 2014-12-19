@@ -43,4 +43,5 @@
 
 * [[Beta Information|RFTools Dimension Builder Beta]]: Beta information on dimension builder (old page)
 * [[Dimension Builder|RFTools Dimension Builder]]: Dimension builder introduction (not in public release yet)
-* [[Dimlets|RFTools Dimlets]]: What are dimlets and where can you find them?
+* [[Unknown Dimlets|RFTools Dimlets]]: What are dimlets and where can you find them?
+* [[Dimlet Researcher|RFTools Dimlet Researcher]]: Researching your dimlets
