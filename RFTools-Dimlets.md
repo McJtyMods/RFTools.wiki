@@ -1,4 +1,4 @@
-# Dimlets
+# Unknown Dimlets
 
 Let's start by saying you don't need any dimlets to create a dimension. You can just specify no dimlets and generate a totally random world. Maybe you get lucky?
 
