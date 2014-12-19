@@ -1,4 +1,4 @@
-# Safety First
+# Safety First and Teleportation
 
 Once you get your first dimension you will need a way to get there. To do that you have to use the RFTools teleportation system. At the time the dimension is created the Dimension Builder also generated a spawn platform with a Matter Receiver in the middle. This matter receiver will be fully charged so it is safe to teleport there.
 
@@ -16,3 +16,10 @@ To solve this problem you either have to make sure your dimension builder is chu
 
 * Put the matter transmitter in your main base, make it fully powered and dial it to a matter receiver also in your base. Then pick it up with a wrench. It will keep the settings and when you put it down in the other dimension it will have power and you will be able to get back with it. Keep in mind that power in that transmitter goes down a lot so you will have to be careful next time you go in the dimension. Best is to bring along a battery or generator as well.
 * Otherwise take some power, the matter transmitter and another dialing device with you and simply set up a teleportation hub in the dimension.
+
+
+If you are in the dimension then there is one handy tool that you can bring with you to monitor the power status of the dimension and that's the Dimension Monitor that you can craft like this:
+
+![](http://i.imgur.com/JyMLuXK.png)
+
+Right clicking with this tool will show you the amount of power still left in the dimension.
