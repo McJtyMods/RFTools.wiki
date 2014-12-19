@@ -57,5 +57,5 @@
 * [[Dimlet Scrambler|RFTools Dimlet Scrambler]]: Recycling your useless dimlets into new ones.
 * [[Dimension Enscriber|RFTools Dimension Enscriber]]: Constructing your first dimension.
 * [[Dimension Builder|RFTools Dimension Builder]]: Building your first dimension.
-* [[Safety First|RFTools Safety First]]: Before entering your dimension! Take some precautions.
+* [[Getting There and Safety|RFTools Safety First]]: How to enter your new dimension. But beware of safety measures!
 * [[Activity Probe|RFTools Activity Probe]]: Making things more efficient.
