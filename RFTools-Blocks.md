@@ -49,7 +49,7 @@
 # Dimension Builder (only in 2.00beta5)
 
 * [[Beta Information|RFTools Dimension Builder Beta]]: Beta information on dimension builder (old page)
-* [[Dimension Builder|RFTools Dimension Builder]]: Dimension builder introduction (not in public release yet)
+* [[Introduction|RFTools Introduction]]: Dimension builder introduction (not in public release yet)
 * [[Unknown Dimlets|RFTools Dimlets]]: What are dimlets and where can you find them?
 * [[Dimensional Shards|RFTools Dimensional Shards]]: Ore generation in RFTools dimensions (dimensional shards)
 * [[Dimlet Researcher|RFTools Dimlet Researcher]]: Researching your dimlets
