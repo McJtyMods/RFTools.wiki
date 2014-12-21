@@ -15,7 +15,11 @@ To understand how this configuration file works you have to understand that ever
 
 * Creation cost: this is the cost of creating a dimension (in RF/tick) when this dimlet is being used in a dimension.
 * Maintenance cost: this is the cost of maintaining a dimension (in RF/tick) that was created with this dimlet. Note that random features that were not specified by using dimlets in the dimension tab will only contribute for a (configurable) 10%.
+* Tick cost: this is the amount of ticks that adding this dimlet will add to the total creation time of a dimension.
 
 dimlets.cfg has the following sections:
 
-* **general**: 
+* **general**: this section contains the minimal/base cost for creating a dimension. The cost starts with these values and then the cost of the individual dimlets is added to that.
+* **knowndimlets**: this is a very important section that matches dimlets to id's. Never delete things from this section. The only thing that you are allowed to do here is to possibly set an id to -1 in case you want to blacklist a dimlet. Note that some dimlets may already be blacklisted by default because RFTools has a built-in list of dimlets that are better blacklisted for some reason (mostly performance or because it is not implemented yet). For example, don't try to make oceans of glowstone fluid as that fluid flows upwards and will cause massive lag.
+* **mobspawns**: in this section you can control the amount of mobs, the size of the mob groups as well as the maximum amount of mobs loaded at the same time. These settings are only used in combination with the 'mob' dimlets. Regular mob spawning does not use these settings.
+* **rarity**: dimlets in RFTools have six levels
