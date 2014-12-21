@@ -36,6 +36,20 @@ Console commands:
 * /rfttp list: list all matter receiver locations as well as RfTools dimension teleport points (spawn platform).
 * /rfttp cleanup: cleanup all bad matter receivers. Those are matter receivers that no longer exist for some reason. Should never be needed but handy during debugging anyway.
 
+### Changelog between 2.00beta5 and 2.00beta6:
+
+* Implemented a 10% extra cost after creation (configurable) to compensate for expensive random features you might get after creating a world.
+* Known dimlets now have a tooltip describing the cost, rarity and craftable information of that dimlet.
+* Reduced the chance that a random non-water liquid is selected for oceans from 0.4 to 0.2
+* Attempt to improve 'bad spot' selector for spawn platform. Also raise the spawn platform with 1 to prevent it being in the ground and possibly being overwritten by oregen.
+* Dimensions are now created with a seed based on the seed of the world itself. That way you no longer get the same features for the same series of dimlets.
+* Dimension information is now saved with the world. Previously dimension information was calculated again when the world loads. However, if a mod is added or removed, or if RFTools adds or removes dimlets then this can result in other features being selected for dimensions that are already created.
+* Properly unload dimension information when the game is unloaded and a new game is loaded.
+* Put honey on the blacklist. As a fluid for landscapes it doesn't behave very well.
+* Better cleanup before loading a new world.
+* Increased the height of the player with 0.5 after teleport to prevent arriving in the teleporter.
+* Added command to dump material rarity.
+
 ### Changelog between 2.00beta4 and 2.00beta5:
 * Fixed the teleportation system so that you now arrive in the middle of the receiver block.
 * Refactored the random system for returning dimlets completely. Remove your dimlet.cfg again.
