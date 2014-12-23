@@ -46,9 +46,8 @@
 * [[Shield Projector|RFTools Shield Projector]]: the shield projector block
 * [[Shield Template|RFTools Shield Template]]: shield template block for building your shield
 
-# Dimension Builder (only in 2.00beta5)
+# Dimension Builder (only in 2.00)
 
-* [[Beta Information|RFTools Dimension Builder Beta]]: Beta information on dimension builder (old page)
 * [[Introduction|RFTools Introduction]]: Dimension builder introduction (not in public release yet)
 * [[Unknown Dimlets|RFTools Dimlets]]: What are dimlets and where can you find them?
 * [[Dimensional Shards|RFTools Dimensional Shards]]: Ore generation in RFTools dimensions (dimensional shards)
