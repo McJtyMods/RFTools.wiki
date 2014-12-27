@@ -1,3 +1,9 @@
+### 2.01:
+* Fixed a client-server problem in the RF Network Monitor. Now it works on SMP too.
+* Added a checker functionality on SMP which checks if the client has the proper configuration for the dimlets. If there is a mismatch you will get a warning and a logged error.
+* It is now possible to change the dimension where you respawn in after you die in an RFTools dimension or when you get kicked out if power runs out. By default this is set to 0 (overworld).
+* Fixed a problem with the shield system were it would fail to turn back on if power was lost and then restored.
+
 ### 2.00:
 * Warning! If you upgrade from an older version of RFTools:
     * First: it is recommended that you delete rftools/main.cfg because many values have
