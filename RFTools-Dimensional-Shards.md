@@ -7,6 +7,7 @@ Dimensional Shards have several uses:
 * First you require dimensional shards to create the dimlet template item. And this item in turn is required to craft some of the basic dimlets.
 * You also need some shards to craft the 'Machine Infuser' (more on that later).
 * You also need some shards to craft the 'Activity Probe' (more on that later).
+* There are some cosmetic blocks you can make using these shards.
 * And finally you can 'infuse' almost all RFTools machines with these shards.
 
 This last usage is pretty interesting. RFTools has the 'Machine Infuser' which is crafted as follows:
