@@ -16,7 +16,7 @@ main.cfg has the following dimlet related sections (there are other sections not
 
 * **general**: this section contains the minimal/base cost for creating a dimension. The cost starts with these values and then the cost of the individual dimlets is added to that.
 * **mobspawns**: in this section you can control the amount of mobs, the size of the mob groups as well as the maximum amount of mobs loaded at the same time. These settings are only used in combination with the 'mob' dimlets. Regular mob spawning does not use these settings.
-* **rarity**: dimlets in RFTools have six levels of rarity. level 0 is most common and level 5 is most rare. If level0 is 250 times bigger then level5 then that means that level0 dimlets are 250 times more common then level5 dimlets. You can change these values to influence which features are selected during random dimension generation as well as which dimlets you get from the researcher and scrambler.
+* **rarity**: dimlets in RFTools have seven levels of rarity. level 0 is most common and level 6 is most rare. If level0 is 500 times bigger then level6 then that means that level0 dimlets are 500 times more common then level6 dimlets. You can change these values to influence which features are selected during random dimension generation as well as which dimlets you get from the researcher and scrambler.
 * **dimletsettings**: In this section you can also control the specific rarity and cost for dimlets that should be different from the type default (see below).
 * **typerarity**: the default rarity for every type. Individual dimlets can override this.
 * **typerfcreatecost**: the default rf/tick creation cost for a given type of dimlet.
