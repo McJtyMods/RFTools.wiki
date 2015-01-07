@@ -8,4 +8,4 @@ You can craft this block with the following recipe:
 
 Here is a screenshot of the user interface:
 
-![](http://i.imgur.com/lq6OKCq.png)
+![](http://i.imgur.com/acsbZCr.png)
