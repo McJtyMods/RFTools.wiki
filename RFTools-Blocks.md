@@ -18,6 +18,7 @@
 * [[Crafter|RFTools Crafter]]: a powerful crafting machine
 * [[Storage Scanner|RFTools Storage Scanner]]: find your items quickly
 * [[Power Relay|RFTools Power Relay]]: turn on/off parts of your RF network on demand
+* [[Item Filter|RFTools Item Filter]]: a flexible but simple item filtering block
 
 # Teleportation System
 
