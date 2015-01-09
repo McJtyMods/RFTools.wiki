@@ -1,3 +1,11 @@
+### 2.11:
+* Fixed a bug with handling of empty containers. This could cause crashes in some situations with the GUI's of the relay, monitor, endergenic, ...
+* After creating a dimension some info is dumped in the log to help with debugging potential issues.
+* Added Dimension Editor to the manual. It was missing.
+* Reduced default chance of dimlet dungeons slightly (from 160 to 200).
+* Improved the way random structures are selected in a dimension.
+* Fixed a bug where it was possible that a 'null' mob dimlet was randomly generated which would cause the game to crash. If you have such a situation then this update will fix it so you can load the world again.
+
 ### 2.10:
 * New Dimension Editor machine. This machine allows you to insert some type of dimlets into an existing dimension. Note that the dimlet is lost during this process (you will not get it back even if you deconstruct the dimension tab) and you pay the full power cost for it. There is no way to undo this so be careful. This can only be done with dimlets of type 'special', 'mob', 'effect', 'sky', and 'time'.
 * New decorative blocks made out of dimensional shards. The textures were contributed by Golrith. The dimlet dungeons you can find in RFTools dimensions occasionally use these new blocks.
