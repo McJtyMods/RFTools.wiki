@@ -31,4 +31,4 @@ If you are in the dimension then there is one handy tool that you can bring with
 
 ![](http://i.imgur.com/JyMLuXK.png)
 
-Right clicking with this tool will show you the amount of power still left in the dimension.
+Right clicking with this tool will show you the amount of power still left in the dimension. In addition you also get a visual representation (power level bar) of the amount of power left.
