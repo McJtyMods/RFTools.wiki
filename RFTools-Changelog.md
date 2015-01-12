@@ -1,3 +1,18 @@
+### 2.12:
+* Added some sensible defaults for some IC2, MFR, railcraft, and Metalurgy liquids
+* Fixed a problem with all RFTools blocks being breakable by hand (and being lost then). Now you need a pickaxe.
+* Added a new 'rftdb toggle' command to toggle RFTools in debug mode.
+* The destination analyzer block now also check (in addition to checking for sufficient power) if the destination dimension has sufficient power. This can be used in combination with the dialing device for the 'Check' button but also in combination with a matter transmitter. If the dimension is out of power then the matter transmitter teleportation beam will be red instead of green.
+* The dimension monitor item now gives a visual indication of the amount of power left in the current dimension.
+* Added protection so that spawned in 'invalid' realized dimension tabs no longer crash the game.
+* Fixed lag causing logging with the timer, sequencer and endergenic block.
+* Added new dimension monitor logic slab block which can send out a redstone signal if the power in the current dimension goes below some percentage.
+* Implemented better checking if a player/server is allowed to use an rftools console command.
+* Added a creative dimension builder which needs no power and makes dimensions immediatelly. Also fixed a bug in the inventory handling of the dimension builder.
+* Fixed a bug where it was possible for the spawn platform to be generated at y=256 (which obviously doesn't work) in some special cases.
+* Implemented a new cavern terrain dimlet (replaces the old 'cave world' dimlet that was never implemented and blacklisted)
+* Added a new rftdim info console command to dump the description string and generated features from the current or specified dimension.
+
 ### 2.11:
 * Fixed a bug with handling of empty containers. This could cause crashes in some situations with the GUI's of the relay, monitor, endergenic, ...
 * After creating a dimension some info is dumped in the log to help with debugging potential issues.
