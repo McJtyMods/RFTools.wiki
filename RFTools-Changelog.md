@@ -2,7 +2,7 @@
 * Added some sensible defaults for some IC2, MFR, railcraft, and Metalurgy liquids
 * Fixed a problem with all RFTools blocks being breakable by hand (and being lost then). Now you need a pickaxe.
 * Added a new 'rftdb toggle' command to toggle RFTools in debug mode.
-* The destination analyzer block now also check (in addition to checking for sufficient power) if the destination dimension has sufficient power. This can be used in combination with the dialing device for the 'Check' button but also in combination with a matter transmitter. If the dimension is out of power then the matter transmitter teleportation beam will be red instead of green.
+* The destination analyzer block now also checks (in addition to checking for sufficient power) if the destination dimension has sufficient power. This can be used in combination with the dialing device for the 'Check' button but also in combination with a matter transmitter. If the dimension is out of power then the matter transmitter teleportation beam will be red instead of green.
 * The dimension monitor item now gives a visual indication of the amount of power left in the current dimension.
 * Added protection so that spawned in 'invalid' realized dimension tabs no longer crash the game.
 * Fixed lag causing logging with the timer, sequencer and endergenic block.
