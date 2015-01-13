@@ -39,3 +39,5 @@ Here is an album containing my current base (work in progress). It is mentioned 
 
 ### Main forum post on Minecraft forums:
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools-storage-scanner-powerful-crafter-rf
+
+My twitter account: [https://twitter.com/McJty](McJty on Twitter)
