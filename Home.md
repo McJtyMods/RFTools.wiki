@@ -17,9 +17,11 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 
 [Spotlight for 1.33 by Ryan Clayton](https://www.youtube.com/watch?v=Oh7EbcUTMK4&list=UUBNYQs6-AdAwRtD1kHrMeOA)
 
-### Showcase
+### Showcase and media
 
 Here is an album containing my current base (work in progress). It is mentioned here because it contains a number of RFTools machines. In the future I'll also add dimension and teleporters to it (currently don't have enough power yet): [McJty's Base](http://imgur.com/a/M1IbW)
+
+Here is an album showing various dimensions that were created using RFTools: [Dimension Images](http://imgur.com/a/IgpEg)
 
 ### Downloads:
 * V2.12: http://www.mediafire.com/download/vqeinpeu1c2v3h2/rftools-2.12.jar
