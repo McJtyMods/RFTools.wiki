@@ -24,6 +24,7 @@ Here is an album containing my current base (work in progress). It is mentioned 
 Here is an album showing various dimensions that were created using RFTools: [Dimension Images](http://imgur.com/a/IgpEg)
 
 ### Downloads:
+* V2.13: http://www.mediafire.com/download/hdfs0q354n4c41h/rftools-2.13.jar
 * V2.12: http://www.mediafire.com/download/vqeinpeu1c2v3h2/rftools-2.12.jar
 * V2.11: http://www.mediafire.com/download/k9m01r3n8ku6d34/rftools-2.11.jar
 * V2.10: http://www.mediafire.com/download/01o6lf1w29s1lxx/rftools-2.10.jar
