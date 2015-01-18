@@ -1,3 +1,7 @@
+### 2.14:
+* Fixed a problem where in some conditions island type worlds would have a bedrock layer. Thanks to XCompWiz for a helpful tip.
+* Fixed a problem in SMP where it was impossible to join a world if you exited it in an RFTools dimension (ouch!)
+
 ### 2.13:
 * For some terrain types (like void, cavern, island, ...) the horizon will be disabled. This looks much better.
 * Increased rarity/cost of two oil biomes and oil liquid
