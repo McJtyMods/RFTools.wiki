@@ -2,7 +2,13 @@
 
 These are the current types of dimlets that you can find:
 
-* Biome dimlets: these control what biomes you can have in a dimension. Note that at this moment you can only specify one biome. Specifying more biomes simply doesn't work (this is on the todo for later). If you don't specify a biome then you will just get the default biomes.
+* Biome dimlets: these control what biomes you can have in a dimension.
+* Biome controllers: these dimlets control how biomes are selected. Some of these controllers accept biome dimlets. Some don't. Here is a list of the currently supported controllers:
+    * Default: just use default biomes. No biome dimlets are used.
+    * Single: just use a single biome. Only the first specified biome is used.
+    * Filtered: use default biome generation but replace the biomes with the closest matching biome from the one you specify. If you specify too few biomes then a random number of biomes will be selected.
+    * Checkerboard: use a checkerboard pattern of two biomes (32x32). Uses the biomes you specify.
+    * Cold, medium, warm, wet, dry, magical, forest, mountains, fields: use biomes that match the given criterium.
 * Foliage dimlets: currently not implemented.
 * Liquid dimlets: this is a modifier dimlet that can be used in combination with the Terrain dimlets and the Lake feature. It lets you control what kind of liquids will be used. If you use the 'Liquid None Dimlet' then you just get the defaults (water and possibly lava for lakes).
 * Material dimlets: this is a modifier dimlet that can be used in combination with the Terrain dimlets and some of the feature dimlets (canyons, tendrils, oregen, ...). If you use the 'Material None Dimlet' then you just get the defaults (stone).
