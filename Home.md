@@ -34,15 +34,10 @@ Here is an album showing various dimensions that were created using RFTools: [Di
 * V2.00: http://www.mediafire.com/download/8suc7eju71a3aas/rftools-2.00.jar
 * V1.34: http://www.mediafire.com/download/m5yoyahoapp5dp9/rftools-1.34.jar
 * V1.33: http://www.mediafire.com/download/e706tf7c2tgh4ko/rftools-1.33.jar
-* V1.32: http://www.mediafire.com/download/nfxowt6cgcknb9g/rftools-1.32.jar
-* V1.31: http://www.mediafire.com/download/lrqbwi72ka7d1kk/rftools-1.31.jar
-* V1.30: http://www.mediafire.com/download/zf2e57xx1lud5o1/rftools-1.30.jar
-* V1.23: http://www.mediafire.com/download/4mn8e2c4r24bsqc/rftools-1.23.jar
-* V1.22: http://www.mediafire.com/download/7f2pm97xyuf1aqp/rftools-1.22.jar
-* V1.21: http://www.mediafire.com/download/yuhza1x55ho4ze1/rftools-1.21.jar
-* V1.20: http://www.mediafire.com/download/di19e0f7k8pstel/rftools-1.20.jar
 
 ### Main forum post on Minecraft forums:
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools-storage-scanner-powerful-crafter-rf
 
 My twitter account: [https://twitter.com/McJty](McJty on Twitter)
+
+I can also occasionally be found on the IRC channel #rftools (esper.net)
