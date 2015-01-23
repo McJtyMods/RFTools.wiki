@@ -1,3 +1,14 @@
+### 2.16:
+* Note: this version does *not* yet contain the new screen stuff. This is just a release fixing some other issues.
+* Added new config option to set a maximum number of blocks that the network monitor will show. The network monitor will only show maximum those blocks and it will show the blocks closest to the one that you selected. The default maximum is set to 500. Do not increase this over 1800 or the network packet will become too big!
+* Optimize the packet that is sent to the client with the RF monitor item. This makes it lighter on the server and also able to show more blocks.
+* Made the code to get the name of a block more robust. In certain situations some blocks from other mods could cause the RF monitor and storage scanner to crash.
+* Improved the icon for the network monitor slightly
+* Lowered the rarity of the mob default dimlet.
+* Raised the default cost and rarity of liquids and made water more common.
+* Fixed a problem with 'mob default' dimlet crashing the game
+* Added a 'whimpy' difficulty option where dimensions don't drain power.
+
 ### 2.15:
 * Added a new biome controller feature. With biome controllers you can control what type of biomes are going to be selected for your world. There are biome controllers like 'cold', 'magic', 'forest', 'wet', and so on. These take no biome dimlets as modifier (in fact the biome dimlets that you give will be ignored). A few biome controllers like 'checkerboard', 'single', and 'filtered' take biomes as parameters. If you supply too few biomes then random biomes will be generated. If you supply too many then these will simply be ignored.
 * Slight improvement of the dimensional shard texture.
