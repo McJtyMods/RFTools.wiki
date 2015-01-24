@@ -3,8 +3,8 @@
 Here is a compact step-by-step guide on how to make your first dimension in survival.
 
 * Ingredients (what will you have to craft):
-* * A good energy system of your choice
-* * 1 Dimension Builder
+  * A good energy system of your choice
+  * 1 Dimension Builder
 * * 1 Dimension Enscriber
 * * 2 Matter Transmitters
 * * 1 Matter Receiver
