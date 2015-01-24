@@ -10,7 +10,7 @@ Here is a compact step-by-step guide on how to make your first dimension in surv
   * 1 Matter Receiver
   * 1 Dialing Device
   * 1 Empty Dimension Tab
-  * A tesseract, energy cell or other means of getting RF in the destination dimension.
+  * Optionally but heavily recommended: A tesseract, energy cell or other means of getting RF in the destination dimension.
   * Optionally a chunkloader to make sure your dimension builder keeps giving power.
   * Optionally a Dimension Monitor item to monitor the power level while in the dimension.
   * Optionally a number of craftable dimlets describing your dimension. You can leave this out and just make a random world.
@@ -31,4 +31,4 @@ Here is a compact step-by-step guide on how to make your first dimension in surv
   * A tesseract, energy cell or other RF producer.
   * The dimension monitor item.
 * Step through the teleporter and enjoy your new dimension.
-* Place down the pre-dialed matter transmitter and give it (and the receiver that is already there) energy.
+* Place down the pre-dialed matter transmitter. If it was fully charged when you picked it up it has enough power to send you back. But you can give it (and the receiver that is already there) energy with the tesseract, energy cell or other generator that you brought with you.
