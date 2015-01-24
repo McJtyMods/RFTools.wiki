@@ -52,6 +52,8 @@
 # Dimension Builder (only in 2.00)
 
 * [[Introduction|RFTools Introduction]]: Dimension builder introduction (not in public release yet)
+* [[Step By Step (the survival way)|RFTools Step By Step Survival]]: You can skip the rest and straight go to the step by step description of how to make a dimension in survival.
+* [[Step By Step (the creative way)|RFTools Step By Step Creative]]: Or you can test out the dimension system in creative and follow these steps.
 * [[Unknown Dimlets|RFTools Dimlets]]: What are dimlets and where can you find them?
 * [[Dimensional Shards|RFTools Dimensional Shards]]: Ore generation in RFTools dimensions (dimensional shards)
 * [[Dimlet Researcher|RFTools Dimlet Researcher]]: Researching your dimlets
