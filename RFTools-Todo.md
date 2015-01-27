@@ -1,3 +1,4 @@
+* **Send Ivorius $500**
 * Make the Storage Scanner a bit faster. Now it takes ages to scan a 20x20x20 area
 * Animate front cover of crafter if it is busy crafting
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
