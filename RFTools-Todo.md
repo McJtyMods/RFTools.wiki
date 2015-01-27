@@ -33,3 +33,4 @@
     * Flooded Cavern terrain type: new type of cavern that is completely filled with some fluid.
     * Integrate with Recurrent Complex mod to add ruined cities to some dimensions.
     * Dimlet to make a safer and closed spawn platform.
+    * Add a new mechanic to decompose dimlets into parts and construct new dimlets out of them. Using this system you will be able to craft any dimlet in existance but you will have to deconstruct other dimlets for this. For example, to make a rarity 5 dimlet you will at the very least have to deconstruct one other rarity 5 dimlet.
