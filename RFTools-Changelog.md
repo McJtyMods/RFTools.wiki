@@ -1,3 +1,17 @@
+### 2.20:
+* The dimlet researcher, dimlet scrambler and machine infuser can now automatically accept items (handy for automation).
+* Some extra protection against invalid itemstacks in order to avoid crashes with blocks that behave strangely. This affected at least one person.
+* Removed spammy stacktrace about userdimlets.json not found.
+* Update the COFH API. This makes all the energy stuff in my mod work with the latest TE/EnderIO again (rf monitor, rf network monitor, energy screen module, relay block, ...)
+* Fixed a weird bug in all my tile entities which could cause all kinds of weird behaviour (but for some reason only with relatively recent versions of CoFH). Fixing this bug causes the hilighting of endergenic generators (when selecting pairs with a wrench) to be correct again as well as possibly fixing the bug which sometimes caused the matter transmitter to not work anymore (it didn't get any server ticks).
+* Added the ability to safely delete dimensions (/rftdim safedel) and reclaim ids to the pool for RFTools to use (/rftdim reclaim). Be careful with this command! After doing /rftdim safedel you should exit your server/minecraft and remove the dimension folder from the disk.
+* New modular screen system. Craft a screen controller, give it power and then put screens in a 33x33x33 area around the area. Press 'Scan' on the screen controller to connect it to all screens. Insert modules in screens to control what to display. The following modules are supported:
+    * Text module: simple line of text. Supports color and small/large font
+    * Clock module: digital clock showing the time of the (Minecraft) day.
+    * Energy module: show the RF energy level of a selected block. To select a block sneak-right click with the module on the block that you need the module to monitor. Only works with a distance less then 64. You can also toggle the display to show the RF/tick that is going out or in the block.
+    * Fluid module: show the fluid level of a selected tank. Same selection mechanism as the energy module.
+    * Dimension module: show the energy level of the dimension. Input the right dimension in the GUI of the module (accessible within the screen GUI).
+
 ### 2.16:
 * Note: this version does *not* yet contain the new screen stuff. This is just a release fixing some other issues.
 * Added new config option to set a maximum number of blocks that the network monitor will show. The network monitor will only show maximum those blocks and it will show the blocks closest to the one that you selected. The default maximum is set to 500. Do not increase this over 1800 or the network packet will become too big!
