@@ -21,7 +21,8 @@
     * Add a filter to only show receivers you have access too (in the dialing device)
     * Sort the list of receivers.
 * Single charge teleporter item. An item that has to be charged and allows you to do a single teleport to a preset matter receiver.
-* Screen modules:
+* Screen system:
+    * Support multi-block screens (i.e. 2x2 screens)
     * Dimension Map module: show map of area around spawn point in dimension
     * Map module: show map of a selected area
     * 3D Render module: nice to have but somewhat more complicated. Show a 3D render of an area. Possibly tied to a camera system.
