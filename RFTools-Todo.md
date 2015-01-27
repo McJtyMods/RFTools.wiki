@@ -6,6 +6,13 @@
 * Add scrollwheel support in the GUI of many RFTools machines.
 * Improve the visuals of the matter transmitter beam.
 * New 'energy transmitter' block that can send RF directly into machines. This would add a percentage loss based on distance to the machine.
+* A modular environmental control block. This block would affect a certain range around it. Need RF and add buffs to all players in that range. Think of this as a more powerful and RF based beacon. Some possible buffs are:
+    * Flight ability
+    * Regeneration
+    * Saturation
+    * Night vision
+    * Haste
+    * Speed
 * RF Network Monitor enhancements:
     * Add a filter to only show blocks within a certain distance or name.
     * Add a sorting option.
