@@ -3,7 +3,9 @@
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Animate front cover of storage scanner if it is busy scanning
 * Add a fast/slow option to the storage scanner to enable a 'fast' mode that uses more energy but goes a lot faster
+* Add scrollwheel support in the GUI of many RFTools machines.
 * Improve the visuals of the matter transmitter beam.
+* New 'energy transmitter' block that can send RF directly into machines. This would add a percentage loss based on distance to the machine.
 * RF Network Monitor enhancements:
     * Add a filter to only show blocks within a certain distance or name.
     * Add a sorting option.
