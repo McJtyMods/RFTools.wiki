@@ -51,11 +51,13 @@
 
 # Modular Screen System
 
-
+* [[Screen Controller|RFTools Screen controller]]: the screen controller block
+* [[Screen|RFTools Screen]]: the actual screen
+* [[Screen Modules|RFTools Screen Modules]]: current list of supported modules
 
 # Dimension Builder
 
-* [[Introduction|RFTools Introduction]]: Dimension builder introduction (not in public release yet)
+* [[Introduction|RFTools Introduction]]: Dimension builder introduction
 * [[Step By Step (the survival way)|RFTools Step By Step Survival]]: You can skip the rest and straight go to the step by step description of how to make a dimension in survival.
 * [[Step By Step (the creative way)|RFTools Step By Step Creative]]: Or you can test out the dimension system in creative and follow these steps.
 * [[Unknown Dimlets|RFTools Dimlets]]: What are dimlets and where can you find them?
