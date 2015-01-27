@@ -1,0 +1,9 @@
+# Screen Modules
+
+Here is a list of all modules that are currently supported. More modules will follow in the future:
+
+* Text module: this simple module consumes no power and simply displays a single line of text.
+* Clock module: show the current time of the day (Minecraft day). In some dimensions this may actually show random stuff or a static time.
+* Energy module: show the amount of energy in a selected block. To use this module you should first sneak-right click on the machine or energy storage that you want to monitor. If done right this should display a message that the module is now connected to that machine. You can then insert the module in the screen and configure it to show either the current amount of RF or else the RF/tick that is going out or in the machine. The maximum distance between the screen and the machine should not exceed 64.
+* Fluid module: show the amount of fluids in the selected tank. This uses a similar selection mechanism as the energy module.
+* Dimension module: show the amount of RF in the specified dimension. You can specify the dimension ID in the GUI.
