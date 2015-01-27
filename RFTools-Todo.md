@@ -3,13 +3,24 @@
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Animate front cover of storage scanner if it is busy scanning
 * Add a fast/slow option to the storage scanner to enable a 'fast' mode that uses more energy but goes a lot faster
-* Improve the visuals of the beam
-
-
-# Dimension Builder ideas:
-
-* Device to edit an existing dimension with dimlets that don't affect worldgen (mob spawning, time settings, sky settings, peaceful, efficiency, ...)
-* Block and/or item to visualize a map of the dimension you just created.
-* Dimlet to add a better shelter instead of your spawn platform.
-* More dimlets for various types of terrain generation.
-* More dimlets for various types of skies.
+* Improve the visuals of the matter transmitter beam.
+* RF Network Monitor enhancements:
+    * Add a filter to only show blocks within a certain distance or name.
+    * Add a sorting option.
+* Matter Receiver enhancements:
+    * Add a filter to only show receivers you have access too (in the dialing device)
+    * Sort the list of receivers.
+* Single charge teleporter item. An item that has to be charged and allows you to do a single teleport to a preset matter receiver.
+* Screen modules:
+    * Dimension Map module: show map of area around spawn point in dimension
+    * Map module: show map of a selected area
+    * 3D Render module: nice to have but somewhat more complicated. Show a 3D render of an area. Possibly tied to a camera system.
+    * OpenComputers/ComputerCraft modules
+    * Modules for other mods like RotaryCraft/Big Reactors, ...
+    * Finish implementation of the inventory module. Possibly based on slot index in selected inventory.
+* Dimension features:
+    * Animated plasma skies if I can find an efficient way to do that
+    * Shallow Ocean Feature: adds a shallow ocean (level 30 or so) to void type worlds (void, island, islands, plateaus, chaotic and grid)
+    * Flooded Cavern terrain type: new type of cavern that is completely filled with some fluid.
+    * Integrate with Recurrent Complex mod to add ruined cities to some dimensions.
+    * Dimlet to make a safer and closed spawn platform.
