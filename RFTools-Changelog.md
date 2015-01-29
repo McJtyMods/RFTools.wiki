@@ -1,3 +1,22 @@
+### 2.21:
+* Fixed a bug with range checking on the fluid and energy modules. Now the range of 65 works.
+* Added new energy plus and fluid plus modules. These consume more energy and are harder to craft but have no range limit and can even work across dimensions.
+* Fixed the energenic generator so that it actually produces more power when infused (as opposed to less).
+Made the text and clock modules stackable (16 items).
+* Fixed the energy module so that it properly shows the total energy of an EnderIO capacitor bank instead of one individual cell.
+* Improved the GUI of several modules to make it easier to use.
+* The energy, dimension, and fluid modules have four text modes now: no text, show contents, show percentage or show the gain/loss per tick.
+* Automation on the dimlet researcher, scrambler, and machine infuser works for real now.
+* Added Big Reactor cyanite and yellorium liquids to the blacklist since these liquids are totally useless.
+* Increased the default chance that stone is selected as the base terrain material from 60% to 70%.
+* Removed some debug spam that sometimes occured when creating a dimension.
+* Implemented flooded cavern terrain type. This is a cavern of height 128 which is totally flooded with some liquid.
+* Added a new Shallow Ocean feature. This adds a shallow (height 30) ocean to some void type worlds (currently only island, islands, plateaus and chaotic).
+* When a feature type is selected randomly, only features that are actually possible given the type of terrain will be selected. i.e. no ravines in a void world. No shallow ocean in a normal world and so on.
+* Some dimlets give a bonus in RF/tick. This was shown in the tooltip as a -<x> RF but that actually means -<x>% RF. The tooltip has now been fixed.
+* Implemented mouse wheel scrolling support in several of the gui's for RFTools (everywhere a list is visible).
+* When upgrading a crafter from tier 1 to tier 2 or tier 2 to tier 3 the upgraded crafter will keep the contents and settings from the previous tier.
+
 ### 2.20:
 * The dimlet researcher, dimlet scrambler and machine infuser can now automatically accept items (handy for automation).
 * Some extra protection against invalid itemstacks in order to avoid crashes with blocks that behave strangely. This affected at least one person.
