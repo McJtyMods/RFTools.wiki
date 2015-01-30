@@ -1,5 +1,6 @@
 * Make the Storage Scanner a bit faster. Now it takes ages to scan a 20x20x20 area
 * Animate front cover of crafter if it is busy crafting
+* To allow mods like funky locomotion to move the transmitter and receiver a checkbox to the UI of those blocks could be added to enable a check to see if they are still where they think they should be.
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Animate front cover of storage scanner if it is busy scanning
 * Add a fast/slow option to the storage scanner to enable a 'fast' mode that uses more energy but goes a lot faster
