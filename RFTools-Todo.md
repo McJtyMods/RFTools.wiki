@@ -4,7 +4,6 @@
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Animate front cover of storage scanner if it is busy scanning
 * Add a fast/slow option to the storage scanner to enable a 'fast' mode that uses more energy but goes a lot faster
-* Add scrollwheel support in the GUI of many RFTools machines.
 * Some kind of RF based auto-defense system.
 * An RF based audio alarm (can be used in combination with dimension monitor for example).
 * An entity/player detector (can be used in combination with the alarm above).
@@ -21,11 +20,7 @@
     * Night vision
     * Haste
     * Speed
-* RF Network Monitor enhancements:
-    * Add a filter to only show blocks within a certain distance or name.
-    * Add a sorting option.
 * Matter Receiver enhancements:
-    * Add a filter to only show receivers you have access too (in the dialing device)
     * Sort the list of receivers.
 * Single charge teleporter item. An item that has to be charged and allows you to do a single teleport to a preset matter receiver.
 * Screen system:
@@ -38,8 +33,19 @@
     * Finish implementation of the inventory module. Possibly based on slot index in selected inventory.
 * Dimension features:
     * Animated plasma skies if I can find an efficient way to do that
-    * Shallow Ocean Feature: adds a shallow ocean (level 30 or so) to void type worlds (void, island, islands, plateaus, chaotic and grid)
-    * Flooded Cavern terrain type: new type of cavern that is completely filled with some fluid.
     * Integrate with Recurrent Complex mod to add ruined cities to some dimensions.
     * Dimlet to make a safer and closed spawn platform.
+    * Biome asorber
     * Add a new mechanic to decompose dimlets into parts and construct new dimlets out of them. Using this system you will be able to craft any dimlet in existance but you will have to deconstruct other dimlets for this. For example, to make a rarity 5 dimlet you will at the very least have to deconstruct one other rarity 5 dimlet.
+
+
+Done:
+* Add scrollwheel support in the GUI of many RFTools machines.
+* RF Network Monitor enhancements:
+    * Add a filter to only show blocks within a certain distance or name.
+    * Add a sorting option.
+* Matter Receiver enhancements:
+* Dimension features:
+    * Add a filter to only show receivers you have access too (in the dialing device) -> you only see the receivers you have access too provided the dimension of the receiver is loaded.
+    * Shallow Ocean Feature: adds a shallow ocean (level 30 or so) to void type worlds (void, island, islands, plateaus, chaotic and grid)
+    * Flooded Cavern terrain type: new type of cavern that is completely filled with some fluid.
