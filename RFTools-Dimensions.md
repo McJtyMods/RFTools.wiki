@@ -94,3 +94,4 @@ To help people along here are a few example worlds. Remember that liquid and mat
     * Structure Strongholds
     * Time Noon
     * As many Efficiency dimlets as you have: you're going to need them :-)
+* Example of an actual interesting world:
