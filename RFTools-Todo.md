@@ -21,7 +21,7 @@
     * Haste
     * Speed
 * Matter Receiver enhancements:
-    * Sort the list of receivers.
+    * Add a way to mark receivers as 'favorite' so they stand out more in the list
 * Single charge teleporter item. An item that has to be charged and allows you to do a single teleport to a preset matter receiver.
 * Screen system:
     * Support multi-block screens (i.e. 2x2 screens)
@@ -45,6 +45,7 @@ Done:
     * Add a filter to only show blocks within a certain distance or name.
     * Add a sorting option.
 * Matter Receiver enhancements:
+    * Sort the list of receivers.
 * Dimension features:
     * Add a filter to only show receivers you have access too (in the dialing device) -> you only see the receivers you have access too provided the dimension of the receiver is loaded.
     * Shallow Ocean Feature: adds a shallow ocean (level 30 or so) to void type worlds (void, island, islands, plateaus, chaotic and grid)
