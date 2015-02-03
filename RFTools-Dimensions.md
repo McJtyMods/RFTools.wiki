@@ -64,7 +64,7 @@ To help people along here are a few example worlds. Remember that liquid and mat
 * The super OP world: Resonant Ender Ocean, Destabilized Redstone in liquid orbs, Lava lakes, Extra oregen for diamond and emerald blocks, gold block for liquid orbs, obsidian tendrils, iron block canyons, lapis lazuli orbs, peaceful, iron golem spawns, villages, nether fortresses and strongholds, regeneration iii effect, water breating effect, fire resistance effect:
     * Material None
     * Liquid Resonant Ender
-    * Terrain Flat
+    * Terrain Normal
     * Material diamond block
     * Material emerald block
     * Feature Oregen
