@@ -30,7 +30,7 @@ To help people along here are a few example worlds. Remember that liquid and mat
     * Effect None
     * Feature None
     * Structure None
-    * [ Time Noon ] (this last one is optional as it not a craftable dimlet. It just sets the time to noon forever).
+    * ( Time Noon ) (this last one is optional as it not a craftable dimlet. It just sets the time to noon forever).
 * Lava/Fuel Dimension:
     * Material None
     * Liquid Lava (or other fuel liquid of your choice)
@@ -46,7 +46,7 @@ To help people along here are a few example worlds. Remember that liquid and mat
     * Effect None
     * Feature None
     * Structure None
-    * [ Time Noon ]
+    * ( Time Noon )
 * Void Dimension:
     * Material None
     * Liquid None
@@ -60,7 +60,7 @@ To help people along here are a few example worlds. Remember that liquid and mat
     * Effect None
     * Feature None
     * Structure None
-    * [ Time Noon ]
+    * ( Time Noon )
 * The super OP world: Resonant Ender Ocean, Destabilized Redstone in liquid orbs, Lava lakes, Extra oregen for diamond and emerald blocks, gold block for liquid orbs, obsidian tendrils, iron block canyons, lapis lazuli orbs, peaceful, iron golem spawns, villages, nether fortresses and strongholds, regeneration iii effect, water breating effect, fire resistance effect:
     * Material None
     * Liquid Resonant Ender
