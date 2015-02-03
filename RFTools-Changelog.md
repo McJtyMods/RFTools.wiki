@@ -1,3 +1,19 @@
+### 2.30:
+* Support for Open Computers. Currently only for the shield projector and the dialing device but more will follow.
+* Implemented an infusing bonus for the scrambler to give a better chance of getting good dimlets.
+* Added descriptive tooltips to nearly all the blocks in RFTools. If you press shift while hovering over the icon you will get information about what the machine does as well as the bonus you get when infusing the machine.
+* Added descriptive tooltips to all the dimlets. If you press shift while hovering over the icon you will get information about what that type of dimlet does and in some cases also information specific to that dimlet.
+* The list of receivers in the dialing device is now first sorted on dimension and per dimension sorted by name. That should make it less disorganized.
+* In addition the list of receivers in the dialing device will now only show receivers you have access too. Due to how the receiver system works right now this will not work if the receiver is in a dimension that is not loaded. In that case the dialing device will assume you have access (but dialing will still fail).
+* Completely changed the way dimlet ids are synced. They are now reloaded every time the player either loads a world single player or else connects to a server. When connecting to a server the ids are remapped to what the server thinks they should be. This avoids problems with dimlets.cfg being different between the server and the client. In earlier versions players would have to copy over the dimlets.cfg from the server to their client and that could possibly mess up the dimlets in their single player worlds.
+* Fixed an exploit where you could generate infinite amounts of dimlets using a quarry for dimensional shards and redstone, a chicken farm, an autocrafter and a dimlet scrambler.
+* Added Russian language translation for RFTools block and item names.
+* The RF Network Monitor can now filter blocks based on (part of) the name.
+* The RF Network Monitor now has the capability of showing RF/tick.
+* BIG redesign of the Item Filter. It now supports 9 slots instead of 6 and supports a much more flexible input/output selection system. Already existing item filters will be automatically converted to the new item filter but make sure to check the user interface to see if all settings converted properly.
+* Added a tooltip to the delay text field to make it clear that you should input ticks and not seconds.
+* Yellorium and cyanite liquids *are* useful. Away from the blacklist and on the list of slightly more rare liquids.
+
 ### 2.21:
 * Fixed a bug with range checking on the fluid and energy modules. Now the range of 65 works.
 * Added new energy plus and fluid plus modules. These consume more energy and are harder to craft but have no range limit and can even work across dimensions.
