@@ -33,6 +33,7 @@
     * Modules for other mods like RotaryCraft/Big Reactors, ...
     * Finish implementation of the inventory module. Possibly based on slot index in selected inventory.
 * Dimension features:
+    * Allow turning off the dimension builder with a redstone signal.
     * Animated plasma skies if I can find an efficient way to do that
     * Integrate with Recurrent Complex mod to add ruined cities to some dimensions.
     * Dimlet to make a safer and closed spawn platform.
