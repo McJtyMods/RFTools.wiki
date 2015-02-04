@@ -4,6 +4,7 @@
 * Make a Fluid Monitor block similar to the RF Monitor Block
 * To allow mods like funky locomotion to move the transmitter and receiver a checkbox to the UI of those blocks could be added to enable a check to see if they are still where they think they should be. Or perhaps based on a redstone signal.
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
+* Endergenic feeder: insert food and RF -> you get food (half the nutrition value)
 * Animate front cover of storage scanner if it is busy scanning
 * Add a fast/slow option to the storage scanner to enable a 'fast' mode that uses more energy but goes a lot faster
 * Some kind of RF based auto-defense system.
