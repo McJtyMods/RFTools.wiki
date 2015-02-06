@@ -15,6 +15,8 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 
 ### Spotlight
 
+[Mod Guide for 2.31a by Vaygrim](https://www.youtube.com/watch?v=T82upn0jtzo)
+
 [Spotlight for 1.33 by Ryan Clayton](https://www.youtube.com/watch?v=Oh7EbcUTMK4&list=UUBNYQs6-AdAwRtD1kHrMeOA)
 
 ### Showcase and media
