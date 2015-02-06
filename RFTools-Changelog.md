@@ -1,3 +1,6 @@
+### 2.31a and 2.31b:
+* Fixed a few crashes related to registering and unregistering dimensions when playing on a server.
+
 ### 2.31:
 * Fixed sorting on name in the dialing device (for the list of receivers). It was sorting on dimension name and that's stupid because the list was already sorted on dimension number.
 * The /rftdim safedel command will now also automatically remove all teleportation destinations (registered receivers) for the deleted dimension so you no longer have to do /rfttp cleanup afterwards.
