@@ -75,3 +75,7 @@
     * [[Step By Step (the survival way)|RFTools Step By Step Survival]]: You can skip the rest and straight go to the step by step description of how to make a dimension in survival.
     * [[Step By Step (the creative way)|RFTools Step By Step Creative]]: Or you can test out the dimension system in creative and follow these steps.
     * [[Example Dimensions|RFTools Dimensions]]: Here is a list of some useful example worlds that you can try out.
+
+# Dimlet Construction
+
+ * [[Introduction|RFTools Dimlet Construction Intro]]: Introduction
