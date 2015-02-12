@@ -5,7 +5,8 @@ players, and items. You start by building the shape of your yield with
 connected Shield Template Blocks. Then you put a Shield Block next
 to one of these templates and you give it power.
 
-By default there is a maximum of 256 blocks in a single shield.
+By default there is a maximum of 256 blocks in a single shield. There is
+also a tier 2 shield that can do up to 1024 blocks.
 
 To compose the shield you then need to right click the shield block with
 a wrench. The shield block will compose the shield in the specified shape.
