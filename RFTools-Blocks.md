@@ -35,6 +35,7 @@
 
 * [[Machine Base|RFTools Machine Base]]: the base slab-block for all logic blocks.
 * [[Sequencer|RFTools Sequencer]]: sequencer for generating redstone signals in a specific pattern
+* [[Counter|RFTools Counter]]: count redstone pulses and emit a signal when a certain amount is reached
 * [[Timer|RFTools Timer]]: generate a timed redstone pulse unless a pulse is recevied in the mean time
 * [[Ender Monitor|RFTools Endermon]]: use in combination with the Endergenic power generator in order to monitor the system.
 
