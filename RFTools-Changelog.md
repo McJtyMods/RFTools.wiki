@@ -1,3 +1,8 @@
+### 2.41:
+* For the VERY last time! Do not delete your dimlets.cfg file on an existing world or your dimlets will be scrambled! This version is released specifically to make sure that this is no longer needed in the future. From this point on the dimlet id data will be stored with the world. That means that every world can have its own set of ids and when loading a world RFTools will get them from there. That's a much more stable place to place this. Of course RFTools has to import the numbers from somewhere and that's why you still should *not* delete dimlets.cfg when upgrading to this version.
+* Elec332 updated RFTools to latest WAILA API.
+* Elec332 added Bibliocraft integration for the RFTools manuals.
+
 ### 2.40:
 * New Counter logic block to count redstone pulses. When the correct amount
   of pulses is received it will itself emit a redstone pulse and start over.
