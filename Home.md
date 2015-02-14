@@ -28,6 +28,7 @@ Here is an album showing various dimensions that were created using RFTools: [Di
 ### Downloads:
 
 * Curse: http://www.curse.com/mc-mods/minecraft/224641-rftools#t1:other-downloads
+* V2.41: http://www.mediafire.com/download/aejyu2je11m8lwl/rftools-2.41.jar
 * V2.40: http://www.mediafire.com/download/q7kbkyv4vd030ek/rftools-2.40.jar
 * V2.31b: http://www.mediafire.com/download/7su2te6m7m0aal8/rftools-2.31b.jar
 * V2.31a: http://www.mediafire.com/download/z7b1qdezml2j67j/rftools-2.31a.jar
