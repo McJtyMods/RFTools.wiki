@@ -57,6 +57,11 @@
 * [[Screen|RFTools Screen]]: the actual screen
 * [[Screen Modules|RFTools Screen Modules]]: current list of supported modules
 
+# Modular Environmental Controller
+
+* [[Environmental Controller|RFTools Environmental controller]]: the environmental controller block
+* [[Environmental Modules|RFTools Environmental Modules]]: current list of supported modules
+
 # Dimension Builder
 
 * [[Introduction|RFTools Introduction]]: Dimension builder introduction
