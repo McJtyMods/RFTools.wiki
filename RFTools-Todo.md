@@ -9,16 +9,13 @@
 * An entity/player detector (can be used in combination with the alarm above).
 * Improve the visuals of the matter transmitter beam.
 * New 'energy transmitter' block that can send RF directly into machines. This would add a percentage loss based on distance to the machine.
-* Some type of wireless redstone.
 * More logic blocks (also possibly using wireless redstone).
 * RF Based chunk loader.
-* A modular environmental control block. This block would affect a certain range around it. Need RF and add buffs to all players in that range. Think of this as a more powerful and RF based beacon. Some possible buffs are:
+* Extra modules for the environmental controller:
     * Flight ability
-    * Regeneration
-    * Saturation
+    * Feather falling
     * Night vision
-    * Haste
-    * Speed
+    * Peaceful mode
 * Matter Receiver enhancements:
     * Add a way to mark receivers as 'favorite' so they stand out more in the list
 * Single charge teleporter item. An item that has to be charged and allows you to do a single teleport to a preset matter receiver.
@@ -28,7 +25,6 @@
     * 3D Render module: nice to have but somewhat more complicated. Show a 3D render of an area. Possibly tied to a camera system.
     * OpenComputers/ComputerCraft modules
     * Modules for other mods like RotaryCraft/Big Reactors, ...
-    * Finish implementation of the inventory module. Possibly based on slot index in selected inventory.
 * Dimension features:
     * Allow blacklisting an entire mod (all liquids from a mod for example).
     * Allow turning off the dimension builder with a redstone signal.
