@@ -1,3 +1,25 @@
+### 2.51:
+* Some fixes on the material, liquid, and biome absorbers:
+    * The absorbers no longer reset if you place them above a different biome, material, or liquid. They simply do nothing then....
+    * The liquid absorber only works on source blocks now.
+    * The material and liquid absorbers will detect if a new block is placed under them and resume absorbing in that case.
+    * To clear any of the three absorbers just place them in a crafting grid.
+* Fixed the mining level for dimensional shard ore. Now you need at least an iron pickaxe.
+* Gideon did several updates to the manuals.
+* Fixed dimension sending so that it also happens if you do Open to LAN. This fixes people crashing in rftools dimensions when they try to connect to such a game.
+* It is no longer needed to sneak-wrench RFTools blocks to keep the settings. Breaking it with a pickaxe will have the same effect.
+* Fixed the WAILA infused bonus tooltip. It was not working for some reason.
+* Fixed a problem where rotating an ender monitor would not correctly update the link with the adjacent endergenic generator.
+* Fixed the volume calculation for the environmental controller and also tweaked the module costs to make sure it doesn't get too excessive with this fixed volume calculation (we don't want 200000 RF/tick for a single effect do we?)
+* Important fix to the dimension manager which would cause mysterious crashes for some people. This is a very important fix that could also have caused other less obvious issues in many cases.
+* Improvements on the teleportation system:
+    * The transmitter beam is no longer a separate block but rendered as part of the transmitter block. That means that you will get a warning about a missing block when you load an old world with this version of rftools.
+    * Both the transmitter and receiver are now movable with mods like funky locomotion or remain in motion. Note that you will have to redial the transmitter to the receiver for this to work. In the past dialing a transmitter to a receiver would dial to a physical location in the world. All transmitters that have already been dialed will remain dialed to that. So to fix this you need to redial so that they will now dial to a logical id for the given receiver.
+* The Russian translation got updated.
+* The userdimlets.json support should now work so it should now be possible to add custom dimlets for materials.
+* Blacklisted dimlet mana.
+* Changed the textures from all logic blocks so that the orange dot points to output and the blue dot points to input and only dots that are relevant are shown
+
 ### 2.50:
 * A new feature. The Environmental Controller. With this block you can control the environment around you using modules. It can affect a cylinder shaped area around you with a maximum radius of 100 and possibly going from the bottom of the world to the top. Of course, larger areas will require more power. There are currently 4 different modules implemented (and their 'plus' versions): regeneration, haste, speed, and saturation. Many more modules will come in the future.
 * New wireless redstone logic blocks. There is a redstone transmitter and receiver. These blocks have no GUI. You simply link a receiver with a transmitter by right clicking the receiver on the transmitter. You can also link a receiver on another receiver so that it is linked to the same channel.
