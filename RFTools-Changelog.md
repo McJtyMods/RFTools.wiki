@@ -1,4 +1,7 @@
 ### 2.51:
+* Dimension building improvements:
+    * Important fix to the dimension manager which would cause mysterious crashes for some people. This is a very important fix that could also have caused other less obvious issues in many cases.
+    * Fixed dimension synchronization so that it also happens if you do Open to LAN. This fixes people crashing in rftools dimensions when they try to connect to such a game.
 * Some fixes on the material, liquid, and biome absorbers:
     * The absorbers no longer reset if you place them above a different biome, material, or liquid. They simply do nothing then....
     * The liquid absorber only works on source blocks now.
@@ -6,12 +9,10 @@
     * To clear any of the three absorbers just place them in a crafting grid.
 * Fixed the mining level for dimensional shard ore. Now you need at least an iron pickaxe.
 * Gideon did several updates to the manuals.
-* Fixed dimension sending so that it also happens if you do Open to LAN. This fixes people crashing in rftools dimensions when they try to connect to such a game.
 * It is no longer needed to sneak-wrench RFTools blocks to keep the settings. Breaking it with a pickaxe will have the same effect.
 * Fixed the WAILA infused bonus tooltip. It was not working for some reason.
 * Fixed a problem where rotating an ender monitor would not correctly update the link with the adjacent endergenic generator.
 * Fixed the volume calculation for the environmental controller and also tweaked the module costs to make sure it doesn't get too excessive with this fixed volume calculation (we don't want 200000 RF/tick for a single effect do we?)
-* Important fix to the dimension manager which would cause mysterious crashes for some people. This is a very important fix that could also have caused other less obvious issues in many cases.
 * Improvements on the teleportation system:
     * The transmitter beam is no longer a separate block but rendered as part of the transmitter block. That means that you will get a warning about a missing block when you load an old world with this version of rftools.
     * Both the transmitter and receiver are now movable with mods like funky locomotion or remain in motion. Note that you will have to redial the transmitter to the receiver for this to work. In the past dialing a transmitter to a receiver would dial to a physical location in the world. All transmitters that have already been dialed will remain dialed to that. So to fix this you need to redial so that they will now dial to a logical id for the given receiver.
