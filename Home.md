@@ -28,6 +28,7 @@ Here is an album showing various dimensions that were created using RFTools: [Di
 ### Downloads:
 
 * Curse: http://www.curse.com/mc-mods/minecraft/224641-rftools#t1:other-downloads
+* V2.52: http://www.mediafire.com/download/u8x5p6wic9872qs/rftools-2.52.jar
 * V2.51: http://www.mediafire.com/download/lcrl3ao2anc9l3o/rftools-2.51.jar
 * V2.50: http://www.mediafire.com/download/fpyweh4xmukce58/rftools-2.50.jar
 * V2.42: http://www.mediafire.com/download/meko4nk5gd2c2bz/rftools-2.42.jar
@@ -37,18 +38,6 @@ Here is an album showing various dimensions that were created using RFTools: [Di
 * V2.31a: http://www.mediafire.com/download/z7b1qdezml2j67j/rftools-2.31a.jar
 * V2.31: http://www.mediafire.com/download/cchwpw3cyesk1gl/rftools-2.31.jar
 * V2.30: http://www.mediafire.com/download/80stqf9b66d8r3z/rftools-2.30.jar
-* V2.21: http://www.mediafire.com/download/ibt6a4nz4l8fb3c/rftools-2.21.jar
-* V2.20: http://www.mediafire.com/download/1m1e94w1bg3rf3a/rftools-2.20.jar
-* V2.16: http://www.mediafire.com/download/62gge34y0xsl6lx/rftools-2.16.jar
-* V2.15: http://www.mediafire.com/download/72qzy2gktrw44g1/rftools-2.15.jar
-* V2.14: http://www.mediafire.com/download/1rpeezrr1k93gi5/rftools-2.14.jar
-* V2.13: http://www.mediafire.com/download/hdfs0q354n4c41h/rftools-2.13.jar
-* V2.12: http://www.mediafire.com/download/vqeinpeu1c2v3h2/rftools-2.12.jar
-* V2.11: http://www.mediafire.com/download/k9m01r3n8ku6d34/rftools-2.11.jar
-* V2.10: http://www.mediafire.com/download/01o6lf1w29s1lxx/rftools-2.10.jar
-* V2.01: http://www.mediafire.com/download/eoo5dxycaphbg1q/rftools-2.01.jar
-* V2.00: http://www.mediafire.com/download/8suc7eju71a3aas/rftools-2.00.jar
-* V1.34: http://www.mediafire.com/download/m5yoyahoapp5dp9/rftools-1.34.jar
 
 ### Main forum post on Minecraft forums:
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools-storage-scanner-powerful-crafter-rf
