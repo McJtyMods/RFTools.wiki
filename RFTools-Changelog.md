@@ -1,3 +1,6 @@
+### 2.52:
+* Fixed a bug in the crafting of efficiency essence items and several of the environmental modules. They would also craft even if the syringe or other relevant item was not properly filled or enchanted.
+
 ### 2.51:
 * Dimension building improvements:
     * Important fix to the dimension manager which would cause mysterious crashes for some people. This is a very important fix that could also have caused other less obvious issues in many cases.
