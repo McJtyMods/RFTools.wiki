@@ -22,11 +22,3 @@ main.cfg has the following dimlet related sections (there are other sections not
 * **typerfcreatecost**: the default rf/tick creation cost for a given type of dimlet.
 * **typerfmaintaincost**: the default rf/tick maintenance cost for a given type of dimlet.
 * **typetickcost**: the default tick cost for a given type of dimlet.
-
-## dimlets.cfg
-
-The rftools/dimlets.cfg file is very important and should never be deleted on an existing world as it contains a big table which links the dimlets to specific id's. If you delete this file (and some mods have changed for example) then you risk that the dimlets will get different id's which will potentially cause bad things to happen with your world. If you add, remove, or update mods on an existing world the dimlets.cfg file will be automatically updated with new ids (from biomes and liquids for example).
-
-This config file only contains a single section:
-
-* **knowndimlets**: this is a very important section that matches dimlets to id's. Never delete things from this section. The only thing that you are allowed to do here is to possibly set an id to -1 in case you want to blacklist a dimlet. Note that some dimlets may already be blacklisted by default because RFTools has a built-in list of dimlets that are better blacklisted for some reason (mostly performance or because it is not implemented yet). For example, don't try to make oceans of glowstone fluid as that fluid flows upwards and will cause massive lag.
