@@ -33,5 +33,6 @@ This file doesn't exist by default. You can add it to the rftools config folder 
 >    ['material', 'somemod', 'copperOre', 0],
 > ]
 
+
 So basically it is 'material' (currently only material dimlets can be added), the ID of the mod, the name of the block and metadata.
 
