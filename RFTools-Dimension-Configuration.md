@@ -27,10 +27,10 @@ main.cfg has the following dimlet related sections (there are other sections not
 
 This file doesn't exist by default. You can add it to the rftools config folder if you want to add your own custom material dimlets. The format is as follows:
 
-> [
->    ['material', 'minecraft', 'planks', 5],
->    ['material', 'minecraft', 'planks', 3],
->    ['material', 'somemod', 'copperOre', 0],
+> [ 
+>    ['material', 'minecraft', 'planks', 5], 
+>    ['material', 'minecraft', 'planks', 3], 
+>    ['material', 'somemod', 'copperOre', 0], 
 > ]
 
 
