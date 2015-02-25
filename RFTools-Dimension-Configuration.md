@@ -22,3 +22,16 @@ main.cfg has the following dimlet related sections (there are other sections not
 * **typerfcreatecost**: the default rf/tick creation cost for a given type of dimlet.
 * **typerfmaintaincost**: the default rf/tick maintenance cost for a given type of dimlet.
 * **typetickcost**: the default tick cost for a given type of dimlet.
+
+## userdimlets.json
+
+This file doesn't exist by default. You can add it to the rftools config folder if you want to add your own custom material dimlets. The format is as follows:
+
+> [
+>    ['material', 'minecraft', 'planks', 5],
+>    ['material', 'minecraft', 'planks', 3],
+>    ['material', 'somemod', 'copperOre', 0],
+> ]
+
+So basically it is 'material' (currently only material dimlets can be added), the ID of the mod, the name of the block and metadata.
+
