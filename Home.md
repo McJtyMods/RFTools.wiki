@@ -1,4 +1,4 @@
-RFTools is a mod containing various tools that are related to RF (Redflux) or technology in general. The blocks and items that are in the current version are usable and feature complete. This mod is for 1.7.10 only.
+RFTools is a mod containing various tools that are related to RF (Redflux) or technology in general. The blocks and items that are in the current version are usable and feature complete. This mod is for 1.7.10 only. Major features are: dimension builder, shield system, auto crafter, modular screen system, environmental controller, teleportation system, ...
 
 ![](http://i.imgur.com/oxASBop.png)
 ![](http://i.imgur.com/YaAUPiL.png)
