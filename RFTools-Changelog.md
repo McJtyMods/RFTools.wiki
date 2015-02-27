@@ -1,3 +1,13 @@
+### 2.53:
+* Added a configurable bedrock layer for cavern and flat type terrains. By default this is set to 1 which ensures that you'll get at least 1 level of bedrock in those terrains. Normally the bedrock layer is added by worldgen/biome gen but in some situations it appears that this is not happening and therefor this option was added. This extra layer of bedrock is just a safety to make sure there always is bedrock and that you don't get big oceans falling down into the void.
+* Added ore dictionary support for material dimlets. All materials that have a name that starts with 'ore' will now get a dimlet (like 'oreCopper', 'oreSilver', ...). For some of these the right rarity and cost is already set but not yet for all so you might get some cheap ores :-)
+* Removed the (sometimes unstable/not working) crafting recipes for large and transparent screens. Instead just use a wrench on the screen to cycle between four different mods: normal, large, transparent, large and transparent. This works a lot faster.
+* Fixed a potential crash bug in the manual with recipes that are smaller then the usual 3x3
+* Added a new charged porter item for emergency teleports. This item needs to be charged with RF. It also needs power for the teleportation which also depends on distance and dimension. The cost of a teleport is 50% more then it would have been using a normal matter transmitter. This basically means that with default configuration you can only do one cross-dimensional teleport. The remaining power will be enough to do small teleports. This charged porter has to be linked to a matter receiver (sneak-right click).
+* Added a new Phased Field Generator item. This is a chargable item that provides protection in a dimension that has run out of power. This item *must* be in your hotbar to work. Do not at any time remove it (not even to sawp it to another spot in the hotbar) or you will die. No power is used by the item when the dimension still has power. And while this device is active you will get hunger, slowness and mining fatigue. It does protect against the poison and other bad effects from the dimension though.
+* Syringes should now work on mooshrooms. In previous versions you got cow essence instead of mooshroom essence.
+* Fixed crafting of the peaceful essence (needed for peaceful dimlet creation).
+
 ### 2.52:
 * Fixed a bug in the crafting of efficiency essence items and several of the environmental modules. They would also craft even if the syringe or other relevant item was not properly filled or enchanted.
 
