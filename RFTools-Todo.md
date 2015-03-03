@@ -12,13 +12,10 @@
 * More logic blocks (also possibly using wireless redstone).
 * RF Based chunk loader.
 * Extra modules for the environmental controller:
-    * Flight ability
-    * Feather falling
     * Night vision
     * Peaceful mode
 * Matter Receiver enhancements:
     * Add a way to mark receivers as 'favorite' so they stand out more in the list
-* Single charge teleporter item. An item that has to be charged and allows you to do a single teleport to a preset matter receiver.
 * Screen system:
     * Dimension Map module: show map of area around spawn point in dimension
     * Map module: show map of a selected area
@@ -30,3 +27,5 @@
     * Allow turning off the dimension builder with a redstone signal.
     * Animated plasma skies if I can find an efficient way to do that
     * Integrate with Recurrent Complex mod to add ruined cities to some dimensions.
+    * Weather dimlets
+    * Dimlet Storage System
