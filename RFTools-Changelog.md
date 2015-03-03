@@ -1,4 +1,4 @@
-### 2.54 (not released yet):
+### 2.54:
 * You will like this: all dimensions were using twice as much power as they should!!! Fixed now :-)
 * New Time Absorber block. Set this block in the world (where sunlight can reach it) and give it a redstone signal at the correct time. Do this 10 times (note that there is a timeout so you will have to wait a full day cycle) and you'll get a time essence that you can use to craft time dimlets (i.e. for that eternal noon dimension).
 * Environmental controller changes:
