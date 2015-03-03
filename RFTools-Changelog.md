@@ -1,3 +1,22 @@
+### 2.54 (not released yet):
+* New Time Absorber block. Set this block in the world (where sunlight can reach it) and give it a redstone signal at the correct time. Do this 10 times (note that there is a timeout so you will have to wait a full day cycle) and you'll get a time essence that you can use to craft time dimlets (i.e. for that eternal noon dimension).
+* Environmental controller changes:
+    * New creative flight module. This is slightly experimental as I'm not sure how it will interact with other mods that add flying. Also be careful when going out of the range of the environmental controller as you will fall down immediatelly when the flight buff wears out.
+    * New feather falling module. Very useful in combination with the flight module.
+    * New buff bar showing all active buffs from the environmental controller (default top-left).
+    * Added support for user settings config file.Added a new /rftcfg buffs command to change the position of the buff bar (or disable it).
+    * The environmental controller will not render particles if it has power but no modules in it
+* Crafting of efficiency essence should work now in all cases.
+* Crafting of efficiency dimlets in the dimlet workbench should now also work.
+* Fixed a rare case of the matter transmitter crashing in case the destination dimension was deleted somehow. Now it will simply spam you with 'invalid destination' which is *so* much nicer then crashing.
+* New mob dimlets for villagers, withers, and ender dragons. Note that you cannot get the ender dragon generated in a random dimension. You can only get it by manually specifying the dimlet. There is a maximum of 5 withers and 4 ender dragons at the same time. Be careful :-)
+* Added some protection to avoid returning null in case a dimlet is not known anymore. This may fix problems people were having in combination with Steves Factory Manager.
+* Added wildcard support at the end of blacklist names in the internal json file.
+* Blacklisted all gregtech ores. They seem to cause some problems. In the future they may be enabled again when I find time to test them properly and see why exactly they are causing problems.
+* New option for dimension builders to randomize the seed (instead of calculating it from base world seed which is still default).
+* Fixed a problem with the /help command in combination with rftools. Fixes #75
+* Fixed typo in the clearVision achievement.
+
 ### 2.53:
 * Added a configurable bedrock layer for cavern and flat type terrains. By default this is set to 1 which ensures that you'll get at least 1 level of bedrock in those terrains. Normally the bedrock layer is added by worldgen/biome gen but in some situations it appears that this is not happening and therefor this option was added. This extra layer of bedrock is just a safety to make sure there always is bedrock and that you don't get big oceans falling down into the void.
 * Added ore dictionary support for material dimlets. All materials that have a name that starts with 'ore' will now get a dimlet (like 'oreCopper', 'oreSilver', ...). For some of these the right rarity and cost is already set but not yet for all so you might get some cheap ores :-)
