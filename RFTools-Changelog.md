@@ -1,4 +1,5 @@
 ### 2.54 (not released yet):
+* You will like this: all dimensions were using twice as much power as they should!!! Fixed now :-)
 * New Time Absorber block. Set this block in the world (where sunlight can reach it) and give it a redstone signal at the correct time. Do this 10 times (note that there is a timeout so you will have to wait a full day cycle) and you'll get a time essence that you can use to craft time dimlets (i.e. for that eternal noon dimension).
 * Environmental controller changes:
     * New creative flight module. This is slightly experimental as I'm not sure how it will interact with other mods that add flying. Also be careful when going out of the range of the environmental controller as you will fall down immediatelly when the flight buff wears out.
