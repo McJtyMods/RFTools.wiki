@@ -37,3 +37,9 @@ If all goes well that should recover your dimension (the dimension tab will no l
 In any case, you might want to check that the world you get back is resembling the world you had before. If not there is a way to change features (see next section on that).
 
 Note that if the 'randomizeSeed' option is enabled then the world seed for the dimension will most likely also be different which means that new generated chunks might probably mismatch with already existing chunks. For void worlds that doesn't matter very much but otherwise this can be somewhat ugly. The only real good solution for this is to manually go and fix the ugly mismatched chunk borders (preferably in creative mode).
+
+## Restoring or Changing features
+
+In recent versions of RFTools (more recent then 2.54) it is also possible to edit a dimension fully. To do this go in game and type: /rftdim savedim <id> <filename>   (for example: /rftdim savedim 10 /tmp/dim10.json)
+This will output a json file describing the dimension. You can make edits in this file (but be VERY Careful here) and then go back in game and do: /rftdim loaddim <id> <filename>
+If you did the right thing then you will now have edited your dimension.
