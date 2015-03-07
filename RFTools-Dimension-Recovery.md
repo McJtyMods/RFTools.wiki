@@ -8,9 +8,7 @@ First a tip. Make backups! Always. I backup my game world EVERY day before I sta
 
 ## RFTools Version
 
-For some of the recovery tools mentioned in this guide you will need a version of RFTools more recent then 2.54. At the time of this writing the most recent version of RFTools is 2.54 so for now you'll have to use a dev build of RFTools to do some of the tricks here. You can get a recent dev build from: https://drone.io/github.com/McJty/RFTools/files
-
-Only do this if you have no other choice however!
+For some of the recovery tools mentioned in this guide you will need at least version 2.55 of RFTools.
 
 ## Some Information
 
@@ -26,11 +24,11 @@ Now let us go through a few possible disaster scenarios.
 
 The dimension data is still present (i.e. the DIM<x> folders) but somehow 'RFToolsDimensionManager.dat' got lost or corrupted. That means that are your buildings and such will still be in the dimensions but there is no way to access them from in the game.
 
-If you have RFTools 2.54 or older then you will also be able to see that the dimension information is missing because all realized dimension tabs will become 'unnamed'. In more recent versions of RFTools (the upcoming 2.55 or a dev build) it will tell you in the tooltip that the dimension has become invalid.
+If you have RFTools 2.54 or older then you will also be able to see that the dimension information is missing because all realized dimension tabs will become 'unnamed'. In more recent versions of RFTools (at least 2.55) it will tell you in the tooltip that the dimension has become invalid.
 
 In this case you have two options. If you have a relatively recent backup of your world then you can start by copying the 'RFToolsDimensionManager.dat' file from that backup to this world. With a bit of luck that should restore all your dimensions and you can stop reading this guide.
 
-However, if you don't have a recent backup or there are still some dimensions that you created since the last backup that are still missing then there is an option to recover that dimension. This only works in RFTools greater then 2.54 though. Basically what you have to do is to hold the invalid dimension tab in your hand and then type: /rftdim recover
+However, if you don't have a recent backup or there are still some dimensions that you created since the last backup that are still missing then there is an option to recover that dimension. This only works in RFTools 2.55 or greater. Basically what you have to do is to hold the invalid dimension tab in your hand and then type: /rftdim recover
 
 If all goes well that should recover your dimension (the dimension tab will no longer say that it is invalid). However there are a few things to keep in mind. When RFTools is restoring a dimension like this it can only use the information from the dimlets that were used to create this dimension. All random features it has to randomize again. If the 'randomizeSeed' config option is enabled (which it is not by default) then all random features have a high chance of being different. But by default if you are doing this with exactly the same mods as before then this randomization has a high chance of yielding back the same world with the same features.
 
@@ -40,6 +38,6 @@ Note that if the 'randomizeSeed' option is enabled then the world seed for the d
 
 ## Restoring or Changing features
 
-In recent versions of RFTools (more recent then 2.54) it is also possible to edit a dimension fully. To do this go in game and type: /rftdim savedim <id> <filename>   (for example: /rftdim savedim 10 /tmp/dim10.json)
+In recent versions of RFTools (at least 2.55) it is also possible to edit a dimension fully. To do this go in game and type: /rftdim savedim <id> <filename>   (for example: /rftdim savedim 10 /tmp/dim10.json)
 This will output a json file describing the dimension. You can make edits in this file (but be VERY Careful here) and then go back in game and do: /rftdim loaddim <id> <filename>
 If you did the right thing then you will now have edited your dimension.
