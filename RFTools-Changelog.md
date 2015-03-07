@@ -1,3 +1,11 @@
+### 2.55:
+* Fixed a bug when the randomizeSeed option was enabled (which is not by default). The random seed would differ every time the player entered the world or the game reloaded. This would create ugly chunk borders when new chunks are generated. This is fixed by storing the base seed with the dimension information. Note that most people will not have suffered from this bug since randomizeSeed is not enabled by default but it is enabled for the upcoming Pathfinder modpack.
+* Fix texture for the feather falling plus module
+* Potentially fixed a rare bug that could cause the dimension information to be lost in single player.
+* Implemented a new /rftdim recover command which can recover a lost dimension (reconstruct the dimension information out of the dimension tab). To use this hold the invalid dimension tab in your hand and type /rftdim recover. If all goes well it should restore your dimension. If you no longer have access to your dimension tab then you can also use this command to associate a newly created dimension tab with a dimension that is lost (just put a dimension id as a parameter).
+* New /rftdim loaddim and savedim command to load and save dimension information in a json file. This can be used for more advanced dimension recovery/editing. Not for the casual user.
+* New /rftdim savedims command to save all dimension information at once in a directory.
+
 ### 2.54:
 * You will like this: all dimensions were using twice as much power as they should!!! Fixed now :-)
 * New Time Absorber block. Set this block in the world (where sunlight can reach it) and give it a redstone signal at the correct time. Do this 10 times (note that there is a timeout so you will have to wait a full day cycle) and you'll get a time essence that you can use to craft time dimlets (i.e. for that eternal noon dimension).
