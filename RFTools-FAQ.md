@@ -20,3 +20,6 @@ A: RFTools may be broken in some ways but it is more likely that you forgot to p
 
 ## Q: Can I control the weather in RFTools dimensions?
 A: Not yet. In the next version of RFTools (2.60) this will be possible. For now you can use a single biome controller and a desert biome. At least that way you can disable rain.
+
+## Q: Do RFTools Dimensions cause lag?
+A: That's a hard question. I would say the answer is it depends. Creating a new dimension is certainly something that can cause lag. On servers it can cause players to time out for example. This is also the case for Mystcraft. Creating a dimension is simply a complicated thing to do for a server. Once the dimension is created however, you should be fine. A normal RFTools dimension that doesn't have too many 'complicated' things shouldn't be more laggy then any other dimension. Of course there are features that can cause more lag then usual. An amplified terrain will be harder for Minecraft. Lots of falling gravel and sand (i.e. say you have a desert biome in combination with floating islands) can also be somewhat problematic. The same goes for flowing water and other fluids. However,a regular flat mining world should be pretty efficient and void ages are really very efficient and are in fact better for a server then making a base in the overworld.
