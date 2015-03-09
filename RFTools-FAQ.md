@@ -16,7 +16,7 @@ A: You can of course use Mystcraft linking books. These work fine in RFTools dim
 A: Any other teleportation system should work.
 
 ## Q: I use a material or liquid dimlet in my dimension but it didn't do anything? RFTools is broken!
-A: RFTools may be broken in some ways but it is more likely that you forgot to put the material or liquid dimlet before either a terrain or a feature dimlet. Material and liquid dimlets are modifiers and these have to put put BEFORE the things you want to modify. For example, <material gold ore> followed by <terrain normal> or <liquid lava> followed by <feature liquid orbs>. Beware! Do not confuse terrain dimlets with biome dimlets! Biome Extreme Hills is not a terrain dimlet and as such does not accept material modifiers.
+A: RFTools may be broken in some ways but it is more likely that you forgot to put the material or liquid dimlet before either a terrain or a feature dimlet. Material and liquid dimlets are modifiers and these have to put put BEFORE the things you want to modify. For example, **material gold ore** followed by **terrain normal** or **liquid lava** followed by **feature liquid orbs**. Beware! Do not confuse terrain dimlets with biome dimlets! Biome Extreme Hills is not a terrain dimlet and as such does not accept material modifiers.
 
 ## Q: Can I control the weather in RFTools dimensions?
 A: Not yet. In the next version of RFTools (2.60) this will be possible. For now you can use a single biome controller and a desert biome. At least that way you can disable rain.
