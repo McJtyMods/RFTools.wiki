@@ -1,5 +1,4 @@
 * Animate front cover of crafter if it is busy crafting
-* To allow mods like funky locomotion to move the transmitter and receiver a checkbox to the UI of those blocks could be added to enable a check to see if they are still where they think they should be. Or perhaps based on a redstone signal.
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Endergenic feeder: insert food and RF -> you get food (half the nutrition value)
 * Animate front cover of storage scanner if it is busy scanning
@@ -9,7 +8,6 @@
 * An entity/player detector (can be used in combination with the alarm above).
 * Improve the visuals of the matter transmitter beam.
 * New 'energy transmitter' block that can send RF directly into machines. This would add a percentage loss based on distance to the machine.
-* More logic blocks (also possibly using wireless redstone).
 * RF Based chunk loader.
 * Extra modules for the environmental controller:
     * Night vision
@@ -27,5 +25,5 @@
     * Allow turning off the dimension builder with a redstone signal.
     * Animated plasma skies if I can find an efficient way to do that
     * Integrate with Recurrent Complex mod to add ruined cities to some dimensions.
-    * Weather dimlets
     * Dimlet Storage System
+    * Realistic erupting volcanoes
