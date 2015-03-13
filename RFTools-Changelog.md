@@ -1,4 +1,4 @@
-### 2.60 (not yet released):
+### 2.60:
 * Dimension related changes:
     * Fundamental change in the way that dimlets are recognized by the game. This is an important change that makes dimlets less dependend on world-specific numeric ids. Instead dimlets will be recognized by type and name. Old dimlets are automatically converted when they are used and when starting all dimensions are also automatically converted (the dimension descriptor string format has changed because it no longer contains the numeric ids of the dimlets). This does mean that once you load a world with 2.60 you cannot get back as older versions cannot read this new dimension information.
     * A side effect of this refactoring is that dimlets are now sorted properly in NEI.
