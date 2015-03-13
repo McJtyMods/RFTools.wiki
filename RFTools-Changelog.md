@@ -9,7 +9,7 @@
     * Fixed the Oregen Feature dimlet. It didn't do anything.
     * New 'respawnRfToolsDimension' configuration option which will make it so that players respawn in the rftools dimension if they die (unless the dimension is low on power).
     * Added various ores to dimlets.json for balancing reasons: Big Reactors, Tinkers Construct, Metallurgy, ReactorCraft, Thaumcraft, Applied Energistics, Factorization, Nether Ores, Mariculture,...
-    * Added an option to control what happens if you try to sleep in a bed in an RFTools dimension. You can set it to do nothing (default) or explode (previous default). There is also an option to actually try to sleep but that isn't working yet.
+    * Added an option to control what happens if you try to sleep in a bed in an RFTools dimension. You can set it to do nothing (default) or explode (previous default). There is also an option to actually try to sleep. It only works partially though. The sleep sequence seems to start but the time of day actually doesn't change. However, this does set the spawn point to where the bed is (if the respawn settings for the dimension allow it) so it is useful in that respect.
     * Improved formatting output of the dump rarity command.
 * Teleportation system changes:
     * Added a warning on teleporting when the matter receiver is getting low on power.
