@@ -3,7 +3,7 @@
     * Fundamental change in the way that dimlets are recognized by the game. This is an important change that makes dimlets less dependend on world-specific numeric ids. Instead dimlets will be recognized by type and name. Old dimlets are automatically converted when they are used and when starting all dimensions are also automatically converted (the dimension descriptor string format has changed because it no longer contains the numeric ids of the dimlets). This does mean that once you load a world with 2.60 you cannot get back as older versions cannot read this new dimension information.
     * A side effect of this refactoring is that dimlets are now sorted properly in NEI.
     * Fixed a serious bug in single player that could cause the dimension information to be lost/corrupt if a crash happened (for whatever reason).
-    * New Volcano Feature dimlet. This adds 'active' volcanoes to a dimension. This is an experimental feature and probably going to change a bit more.
+    * New Volcano Feature dimlet. This adds 'active' volcanoes to a dimension. This is an experimental feature and probably going to change a bit more. For that reason the volcano feature will not be generated randomly for now.
     * New Spawn Special dimlet. Adding this dimlet to a dimension will make the player respawn in that dimension (unless it doesn't have enough power). The respawn position cannot be set yet though.
     * New Weather dimlets. You can also inject these into existing worlds.
     * Fixed the Oregen Feature dimlet. It didn't do anything.
