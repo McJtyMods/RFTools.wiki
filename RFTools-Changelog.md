@@ -1,3 +1,13 @@
+### 2.61:
+* Fixed most commands so they no longer depend on a player performing them so they should also work from the server console.
+* Made the filter biome controller somewhat safer so that it doesn't crash in some rare bordercases.
+* Fixed a problem when creating random empty worlds. It would crash then.
+* Added 'nearlands' terrain dimlet. A pun on the farlands.
+* The shield can now stop rain but you still have to set the 'item' filter to solid.
+* Bugfix in the dimension enscriber where the first dimlet would not be parsed correctly when a new dimension was constructed.
+* Implemented dimlet validation in the dimension enscriber. There is a new label that will be red if there is some kind of error and green otherwise. You can hover over it to see what exactly is wrong.
+* Volcano feature is stable enough to allow at random. When you have volcanoes in your world be careful. They make a very deep noise so you should be able to hear them.
+
 ### 2.60:
 * Dimension related changes:
     * Fundamental change in the way that dimlets are recognized by the game. This is an important change that makes dimlets less dependend on world-specific numeric ids. Instead dimlets will be recognized by type and name. Old dimlets are automatically converted when they are used and when starting all dimensions are also automatically converted (the dimension descriptor string format has changed because it no longer contains the numeric ids of the dimlets). This does mean that once you load a world with 2.60 you cannot get back as older versions cannot read this new dimension information.
