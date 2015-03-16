@@ -1,3 +1,11 @@
+### 2.62:
+* Implemented blacklisting of entire mods for material and liquid dimlets. Add a line like this in the 'knowndimlets' section in dimlets.cfg: B:modban.Material.ThermalFoundation=true
+* Fixed blacklisting of dimlets. It was not working properly (i.e. not at all :-)
+* The dimlet tooltip will now show if it was blacklisted (in case a user still has one from before being blacklisted).
+* Added a new /rftdim createtab command that can recreate a dimension tab for a given dimension. Intended to be used in case of emergencies only.
+* Finally fixed the annoying shift-click inventory bug that I never could reproduce. Apparently the reason I could not reproduce it was that CoFHlib was fixing a bug in Minecraft with mergeItemStack() not respecting inventory constraints. And apparently some modpacks don't have CoFHlib or another version of CoFHlib which does not fix that bug. Now fixed by locally doing the bugfix and not depending on CoFHlib or anything else to fix it for me.
+* Added the Storage Cell biome from AE2 to the blacklist
+
 ### 2.61:
 * Fixed most commands so they no longer depend on a player performing them so they should also work from the server console.
 * Made the filter biome controller somewhat safer so that it doesn't crash in some rare bordercases.
