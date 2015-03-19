@@ -1,3 +1,8 @@
+### 2.64:
+* Fixed a serious problem with biome controller not being set to the dimension. This could cause crashes at dimension generation time and in general make biome controllers not work for new generated dimensions (old dimensions are fine).
+* Added an option to get back the 2.62 behaviour where normal terrain dimlet generates terrain exactly like the overworld. So if the overworld has amplified then terrains with normal dimlet will also be amplified. This is disabled by default.
+* Fixed a problem with a crash when using material none with feature oregen. It does remain a useless combination however. Only use oregen with specific materials.
+
 ### 2.63:
 * Made the dialer gui code more robust in case of disappearing receivers/transmitters.
 * It is now possible to use the dimension editor to send over a charged receiver to the destination dimension. i.e. 'inject a receiver'. This can be used in case you picked up the receiver there because you didn't think you ever wanted to go back or if there is some other problem with the receiver there. For example, it failed to generate due to some other structure overwriting it (AE2 meteor for example).
