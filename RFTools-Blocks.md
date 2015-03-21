@@ -85,3 +85,8 @@
 # Dimlet Construction
 
  * [[Introduction|RFTools Dimlet Construction Intro]]: Introduction
+
+# Commands and Configuration
+
+ * [[Commands|RFTools Commands]]: Commands you can do in the server/client console
+ * [[Configuration|RFTools Configuration]]: Configuration tips
