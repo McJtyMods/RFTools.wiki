@@ -14,7 +14,8 @@ It has six different modes:
 *     Once2: cycle once when pulse arrives. Restart on pulse
 *     Loop1: loop continuously, ignore redstone signal
 *     Loop2: loop continuously, restart on pulse
-*     Loop3: loop continuously while redstone signal is on
+*     Loop3: loop continuously while redstone signal is on. If signal is down, stay at current step.
+*     Loop4: loop continuously while redstone signal is on. If signal is down, restart.
 *     Step: step through the cycle one by one
 
 
