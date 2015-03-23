@@ -22,11 +22,17 @@ Note, many commands in this page are only available in creative or with sufficie
  * **/rftdim savedim \<dimension\> \<filename\>**: this command will save a single dimension to a file.
  * **/rftdim loaddim \<dimension\> \<filename\>**: take a dimension file saved with savedim or savedims and load it back into the dimension. If you are careful you can edit dimensions this way. But again, be careful!
 
-
-
 ## RftTp: teleportation commands
+
+ * **/tfttp list**: list all receivers in the entire world (well your entire Minecraft world that is).
+ * **/rfttp cleanup**: cleanup receivers that got removed without RFTools noticing it (should be rare unless you're doing strange things).
 
 ## RftCfg: configuration commands
 
+ * **/rftcfg buffs \<x\> \<y\>**: set the x,y location on screen for the list of buffs for the environmental controller. If you set these values to -1 this buff bar will not be shown.
+
 ## RftDb: debugging commands
+
+ * **/rftdb refresh**: do not use. Not implemented.
+ * **/rftdb toggle**: toggle debug mode on. In this mode some machines have more debugging output.
 
