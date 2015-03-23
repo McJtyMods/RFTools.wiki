@@ -62,6 +62,11 @@
 * [[Environmental Controller|RFTools Environmental controller]]: the environmental controller block
 * [[Environmental Modules|RFTools Environmental Modules]]: current list of supported modules
 
+# Mob Spawner
+
+ * [[Spawner|RFTools Spawner]]: the mob spawner
+ * [[Matter Beamer|RFTools Matter Beamer]]: matter beamer. Needed to feed materials into the spawner
+
 # Dimension Builder
 
 * [[Introduction|RFTools Introduction]]: Dimension builder introduction
