@@ -20,6 +20,8 @@ RFTools is a mod containing various tools that are related to RF (Redflux) or te
 
 [Spotlight for 1.33 by Ryan Clayton](https://www.youtube.com/watch?v=Oh7EbcUTMK4&list=UUBNYQs6-AdAwRtD1kHrMeOA)
 
+[Small demo and tutorial for the mob spawner by McJty](https://www.youtube.com/watch?v=-nz_baKEGNU)
+
 ### Showcase and media
 
 Here is an album containing my current base (work in progress). It is mentioned here because it contains a number of RFTools machines. In the future I'll also add dimension and teleporters to it (currently don't have enough power yet): [McJty's Base](http://imgur.com/a/M1IbW)
