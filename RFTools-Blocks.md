@@ -38,6 +38,7 @@
 * [[Counter|RFTools Counter]]: count redstone pulses and emit a signal when a certain amount is reached
 * [[Timer|RFTools Timer]]: generate a timed redstone pulse unless a pulse is recevied in the mean time
 * [[Ender Monitor|RFTools Endermon]]: use in combination with the Endergenic power generator in order to monitor the system.
+* [[Wireless Redstone|RFTools Wireless Redstone]]: two logic blocks to handle wireless redstone.
 
 # Power Generator
 
