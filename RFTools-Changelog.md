@@ -1,3 +1,18 @@
+### 2.70:
+* New mob spawner system! This system can spawn any mob for which a dimlet exists (withers, villagers, wisps, blazes, enderman, ...)
+* Protected the dimlet workbench, the dimension enscriber, and the dimlet scrambler so that they will no longer crash in case you insert a blacklisted or invalid dimlet.
+* Changed one of the messages in the enscriber to be a bit more clear about what the issue is.
+* Changed "Err" in dimension enscriber to "Warn" to indicate that it is not always an actual error.
+* Disabled pinkslime from being selectable as random fluid for oceans (still possible for features).
+* Do not allow the nether ores to be generated at random for the terrain (to avoid the explosions).
+* The ability to add custom mob dimlets now works. Added Blizz and Wisp dimlets (so they can also be used by the spanwer) if the respective mods are present.
+* When a dimension runs out of power you now get 1000000 damage instead of 1000. Hopefully that will make it somewhat harder for people with Draconic Armor.
+* Added the creative only shard wand. An item to toggle between maximum and minimum infusion.
+* Added a new tier3 shield that does 4 times as much damage with 2 times as much power.
+* Changed the tier2 and tier3 shield recipes so that they preserve their NBT data.
+* Fixed a client-side dependency on the server with the volcanic core block.
+* Added a new loop4 mode to the sequencer. This is similar to loop3 except that it will turn off a signal if it gets no redstone signal itself and also reset to start.
+
 ### 2.64:
 * Fixed a serious problem with biome controller not being set to the dimension. This could cause crashes at dimension generation time and in general make biome controllers not work for new generated dimensions (old dimensions are fine).
 * Added an option to get back the 2.62 behaviour where normal terrain dimlet generates terrain exactly like the overworld. So if the overworld has amplified then terrains with normal dimlet will also be amplified. This is disabled by default.
