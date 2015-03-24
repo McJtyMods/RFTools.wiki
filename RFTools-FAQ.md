@@ -3,6 +3,9 @@
 ## Q: I created a dimension but the dialing device doesn't show a destination.
 A: Sometimes it happens that there is a problem with the spawn platform. I have had this problem with AE2 meteorites which somehow seem to go over what RFTools tries to put there (btw, I have had this problem too with Mystcraft at some point). The only solution for this is to spawn in a creative 'teleporter probe' and teleport using that to the dimension. Then you can put a valid matter receiver there to get a valid spot to teleport too.
 
+## Q: I create a lot of dimensions and can't log in to the game anymore?
+A: The current version of Minecraft/Forge has a limitation where the dimension stored in the login packet (what you need to connect back to a world) only has one byte for the dimension number. That means that you cannot go beyond dimension ID 128. Later versions of Forge reportedly fix this issue but I have not tried that yet and if this works well with RFTools. But for now avoid making too many dimensions or use the /rftdim safedel command to remove dimensions you no longer need and reuse them.
+
 ## Q: How do I make a good mining dimension?
 A: There are some dimension examples [[here|RFTools-Dimensions]].
 
@@ -19,7 +22,7 @@ A: Any other teleportation system should work.
 A: RFTools may be broken in some ways but it is more likely that you forgot to put the material or liquid dimlet before either a terrain or a feature dimlet. Material and liquid dimlets are modifiers and these have to put put BEFORE the things you want to modify. For example, **material gold ore** followed by **terrain normal** or **liquid lava** followed by **feature liquid orbs**. Beware! Do not confuse terrain dimlets with biome dimlets! Biome Extreme Hills is not a terrain dimlet and as such does not accept material modifiers.
 
 ## Q: Can I control the weather in RFTools dimensions?
-A: Not yet. In the next version of RFTools (2.60) this will be possible. For now you can use a single biome controller and a desert biome. At least that way you can disable rain.
+A: Yes, this is now possible since RFTools 2.60.
 
 ## Q: Do RFTools Dimensions cause lag?
 A: That's a hard question. I would say the answer is it depends. Creating a new dimension is certainly something that can cause lag. On servers it can cause players to time out for example. This is also the case for Mystcraft. Creating a dimension is simply a complicated thing to do for a server. Once the dimension is created however, you should be fine. A normal RFTools dimension that doesn't have too many 'complicated' things shouldn't be more laggy then any other dimension. Of course there are features that can cause more lag then usual. An amplified terrain will be harder for Minecraft. Lots of falling gravel and sand (i.e. say you have a desert biome in combination with floating islands) can also be somewhat problematic. The same goes for flowing water and other fluids. However,a regular flat mining world should be pretty efficient and void ages are really very efficient and are in fact better for a server then making a base in the overworld.
