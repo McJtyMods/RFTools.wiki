@@ -1,4 +1,4 @@
-RFTools is a mod containing various tools that are related to RF (Redflux) or technology in general. The blocks and items that are in the current version are usable and feature complete. This mod is for 1.7.10 only. Major features are: dimension builder, shield system, auto crafter, modular screen system, environmental controller, teleportation system, mob spawner, ...
+RFTools is a mod containing various tools that are related to RF (Redflux) or technology in general. The blocks and items that are in the current version are usable and feature complete. This mod is for 1.7.10 only. Major features are: dimension builder, shield system, auto crafter, modular screen system, environmental controller, teleportation system, a mob spawner, and many more.
 
 ![](http://i.imgur.com/oxASBop.png)
 ![](http://i.imgur.com/YaAUPiL.png)
@@ -55,6 +55,6 @@ Here is an album showing various dimensions that were created using RFTools: [Di
 ### Main forum post on Minecraft forums:
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools-storage-scanner-powerful-crafter-rf
 
-My twitter account: [https://twitter.com/McJty](McJty on Twitter)
+My Twitter account: [https://twitter.com/McJty](McJty on Twitter)
 
-I can also occasionally be found on the IRC channel #rftools (esper.net)
+I can also occasionally be found on the IRC channel #rftools on the Esper.net IRC network.
