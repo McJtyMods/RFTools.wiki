@@ -1,3 +1,9 @@
+### 2.71:
+* Implemented a new /rftcfg dimletcfg command. Hold a dimlet in your hand and type this command to show what information you can add to the config for this dimlet (to help blacklist it for example).
+* Implemented redstone handling in the dimension builder.
+* Implemented OpenComputers support for the dimension builder.
+* Fixed a crash bug with NEI and some mods that involve crafting.
+
 ### 2.70:
 * New mob spawner system! This system can spawn any mob for which a dimlet exists (withers, villagers, wisps, blazes, enderman, ...)
 * Protected the dimlet workbench, the dimension enscriber, and the dimlet scrambler so that they will no longer crash in case you insert a blacklisted or invalid dimlet.
