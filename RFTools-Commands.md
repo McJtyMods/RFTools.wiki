@@ -34,6 +34,6 @@ Note, many commands in this page are only available in creative or with sufficie
 
 ## RftDb: debugging commands
 
- * **/rftdb refresh**: do not use. Not implemented.
+ * **/rftdb refresh**: do NOT use. Not yet implemented.
  * **/rftdb toggle**: toggle debug mode on. In this mode some machines have more debugging output.
 
