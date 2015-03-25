@@ -4,7 +4,7 @@ The dimension builder in RFTools is very configurable. The default configuration
 
 ## main.cfg
 
-The rftools/main.cfg contains general configuration settings. Most of which not related to the dimension builder except for one section called 'dimlets'. The settings have comments with them explaining what they are for but basically you can control the amount of power the dimension building machines should use, the difficulty level of the dimension system (if power runs out you die versus you are kicked out), the rarity of dimlet dungeons and some other flags having to do with random feature selection of generated dimensions.
+The rftools/main.cfg file contains all of the general configuration settings. Most of which not related to the dimension builder except for one section called 'dimlets'. The settings have comments with them explaining what they are for but basically you can control the amount of power the dimension building machines should use, the difficulty level of the dimension system (if power runs out you die versus you are kicked out), the rarity of dimlet dungeons and some other flags having to do with random feature selection of generated dimensions.
 
 To understand how this configuration file works you have to understand that every dimlet has basically three important settings:
 
