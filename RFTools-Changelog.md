@@ -1,3 +1,25 @@
+### 2.72:
+* Dimension and dimlet changes:
+  * Draconium Ore is now made a lot more expensive and rare (it is the most expensive dimlet now) in order to not break the balance of Draconic Evolution.
+  * Swapped evening and morning dimlets. They were the wrong way around. This also fixes the time absorber. This has no effect on existing worlds!
+  * When the time absorber is ticked at the wrong time it will worsen (previously nothing happened).
+  * Made a new Dimlet Filter block. This block is similar to the Item Filter but knows how to filter dimlets based on rarity, type and craftability.
+  * Fixed the material absorber to keep the correct metadata so that shiny ore is no longer absorbed as copper.
+  * Fixed the dimlet workbench so it also works with the correct metadata from the absorbed material,
+* Screen system changes:
+  * The redstone screen module can now also monitor redstone level on random non-rftools blocks.
+  * Implemented a new computer screen module which is intended to be used with Open Computers.
+  * Support for colored screens by selecting the screen with a dye.
+  * The screen renderer will now restore GL_LIGHTING if it was enabled before. This should avoid some flickering that sometimes happened near screens.
+  * Added a new module that can monitor RFTools machines in general. Currently it supports the endergenic generator, the spawner and the matter transmitter.
+* Environmental Controller changes:
+  * The modules in the environmental controller react a lot faster now.
+  * Added redstone support to the environmental controller.
+  * Added a new peaceful module for the environmental controller.
+* Other changes:
+  * Made the top and bottom icon for most machines distinct from the side. This allows texture pack makers more freedom in chosing how RFTools blocks look.
+  * Fixed a bug with the fluid module as well as the fluid monitor crashing with some tanks (i.e. Tinkers Construct smeltery is one example).
+
 ### 2.71:
 * Implemented a new /rftcfg dimletcfg command. Hold a dimlet in your hand and type this command to show what information you can add to the config for this dimlet (to help blacklist it for example).
 * Implemented redstone handling in the dimension builder.
