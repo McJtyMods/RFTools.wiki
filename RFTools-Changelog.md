@@ -1,6 +1,6 @@
 ### 2.72:
 * Dimension and dimlet changes:
-  * Draconium Ore is now made a lot more expensive and rare (it is the most expensive dimlet now) in order to not break the balance of Draconic Evolution.
+  * Draconium Ore has now been made a lot more expensive and rare (it is now the most expensive dimlet in RFTools) in order to not break the balance of Draconic Evolution.
   * Swapped evening and morning dimlets. They were the wrong way around. This also fixes the time absorber. This has no effect on existing worlds!
   * When the time absorber is ticked at the wrong time it will worsen (previously nothing happened).
   * Made a new Dimlet Filter block. This block is similar to the Item Filter but knows how to filter dimlets based on rarity, type and craftability.
