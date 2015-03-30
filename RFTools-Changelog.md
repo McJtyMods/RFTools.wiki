@@ -1,3 +1,10 @@
+### Upcoming release (the future!)
+* Big restructure of the dimlet type specific configuration. This configuration is now handled by the type itself and also modularized into a single config section per type. That makes it much easier to configure a given type as everything will be together.
+* Big change in how modifier relative costs are calculated. In the past it was just a single factor for using a material/liquid together with a terrain or feature. Now it is smarter as it classifies the features into 4 classes and uses a different factor depending on that. That means that for example it will be cheaper to use diamond block with 'oregen' feature compared to using diamond block with tendrils. This makes sense because with tendrils it is much easier to find the diamond blocks and there are also a lot more. Same for liquids. Shallow ocean feature is now almost as expensive as using the liquid as a base liquid for oceans. A consequence of this change is that the base material cost (for terrain) has lowered slightly, the cost when using materials with oregen is lower but the cost when using materials with tendrils and canyons will be higher. This is of course all configurable.
+* The Mob Default dimlet is back from vacation.
+* Fixed crafting recipe for the dimlet filter. The unknown dimlet was missing.
+* Fixed the MachineInformation screen module so that it remembers the information when the gui is opened/closed.
+
 ### 2.72:
 * Dimension and dimlet changes:
   * Draconium Ore has now been made a lot more expensive and rare (it is now the most expensive dimlet in RFTools) in order to not break the balance of Draconic Evolution.
