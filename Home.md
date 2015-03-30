@@ -27,12 +27,15 @@ Here is an album containing my current base (work in progress). It is mentioned 
 
 Here is an album showing various dimensions that were created using RFTools: [Dimension Images](http://imgur.com/a/IgpEg)
 
-### Main forum post on Minecraft forums:
-http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools-storage-scanner-powerful-crafter-rf
+### Main forum post on Minecraft Forums:
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools
 
 ### Downloads
-Please visit [here](RFTools Downloads) for the alternative downloads. These should only be used when Curse/CurseForge is down or having issues.
+**CurseForge**: Click [here](http://minecraft.curseforge.com/mc-mods/224641-rftools/files) to download RFTools from CurseForge. This is the recommended way of downloading RFTools.
 
+**Alternative Downloads**: Click [here](RFTools Downloads) for the alternative downloads. These should only be used when Curse/CurseForge is down or having problems.
+
+### Other useful information
 My Twitter account: [https://twitter.com/McJty](McJty on Twitter)
 
 I can also occasionally be found on the IRC channel #rftools on the Esper.net IRC network.
