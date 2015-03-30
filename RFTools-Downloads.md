@@ -1,0 +1,26 @@
+This page contains the downloads for RFTools. However, these links should only be used when Curse is down or when something else happens.
+
+### Downloads:
+
+* Curse: http://www.curse.com/mc-mods/minecraft/224641-rftools#t1:other-downloads
+* V2.72: http://www.mediafire.com/download/gvsypbdlamky6jb/rftools-2.72.jar
+* V2.71: http://www.mediafire.com/download/115r01z2wxogpib/rftools-2.71.jar
+* V2.70: http://www.mediafire.com/download/sk90dawegarrib0/rftools-2.70.jar
+* V2.64: http://www.mediafire.com/download/fa0803x816n8x7k/rftools-2.64.jar
+* V2.63: http://www.mediafire.com/download/3t3u46k2xxkt4g0/rftools-2.63.jar
+* V2.62: http://www.mediafire.com/download/y23yyxzcnhdn2nc/rftools-2.62.jar
+* V2.61: http://www.mediafire.com/download/gw1j39we3i6d3p3/rftools-2.61.jar
+* V2.60: http://www.mediafire.com/download/93gchb2o17sx741/rftools-2.60.jar
+* V2.55: http://www.mediafire.com/download/nag4hcj05sk449d/rftools-2.55.jar
+* V2.54: http://www.mediafire.com/download/9y69gvi1hwnn11n/rftools-2.54.jar
+* V2.53: http://www.mediafire.com/download/fwnoih43wvwl0fz/rftools-2.53.jar
+* V2.52: http://www.mediafire.com/download/u8x5p6wic9872qs/rftools-2.52.jar
+* V2.51: http://www.mediafire.com/download/lcrl3ao2anc9l3o/rftools-2.51.jar
+* V2.50: http://www.mediafire.com/download/fpyweh4xmukce58/rftools-2.50.jar
+* V2.42: http://www.mediafire.com/download/meko4nk5gd2c2bz/rftools-2.42.jar
+* V2.41: http://www.mediafire.com/download/aejyu2je11m8lwl/rftools-2.41.jar
+* V2.40: http://www.mediafire.com/download/q7kbkyv4vd030ek/rftools-2.40.jar
+* V2.31b: http://www.mediafire.com/download/7su2te6m7m0aal8/rftools-2.31b.jar
+* V2.31a: http://www.mediafire.com/download/z7b1qdezml2j67j/rftools-2.31a.jar
+* V2.31: http://www.mediafire.com/download/cchwpw3cyesk1gl/rftools-2.31.jar
+* V2.30: http://www.mediafire.com/download/80stqf9b66d8r3z/rftools-2.30.jar
