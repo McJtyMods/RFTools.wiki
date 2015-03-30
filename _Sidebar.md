@@ -5,4 +5,5 @@
 * [FAQ](RFTools FAQ)
 
 **Twitter Links**
-* [McJty's Account](https://twitter.com/McJty)
+* [McJty](https://twitter.com/McJty)
+* [KamranMackey](https://twitter.com/mackeykamran)
