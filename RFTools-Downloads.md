@@ -1,4 +1,4 @@
-This page contains the downloads for RFTools. However, these links should only be used when Curse is down or when something else happens.
+This page contains the downloads for RFTools. However, these links should only be used when Curse/CurseForge is down or is having issues.
 
 ### Downloads:
 
