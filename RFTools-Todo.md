@@ -11,18 +11,14 @@
 * RF Based chunk loader.
 * Extra modules for the environmental controller:
     * Night vision
-    * Peaceful mode
 * Matter Receiver enhancements:
     * Add a way to mark receivers as 'favorite' so they stand out more in the list
 * Screen system:
     * Dimension Map module: show map of area around spawn point in dimension
     * Map module: show map of a selected area
     * 3D Render module: nice to have but somewhat more complicated. Show a 3D render of an area. Possibly tied to a camera system.
-    * OpenComputers/ComputerCraft modules
     * Modules for other mods like RotaryCraft/Big Reactors, ...
 * Dimension features:
-    * Allow blacklisting an entire mod (all liquids from a mod for example).
-    * Allow turning off the dimension builder with a redstone signal.
     * Animated plasma skies if I can find an efficient way to do that
     * Integrate with Recurrent Complex mod to add ruined cities to some dimensions.
     * Dimlet Storage System
