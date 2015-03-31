@@ -1,5 +1,5 @@
 ### Upcoming release (the future!)
-* Added support for the following mods for high-capacity item storage: MineFactory Reloaded.
+* Added support for the following mods for high-capacity item storage: MineFactory Reloaded DSU, Jabba Barrel.
 * Added support for the following mods for high-capacity energy storage in the energy monitor and energy modules: Draconic Evolution and Mekanism.
 * Started work on supporting ComputerCraft. So from now on you can control some RFTools blocks with OpenComputers as well as ComputerCraft.
 * Big restructure of the dimlet type specific configuration. This configuration is now handled by the type itself and also modularized into a single config section per type. That makes it much easier to configure a given type as everything will be together.
