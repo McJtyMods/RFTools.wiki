@@ -1,8 +1,12 @@
 ### Upcoming release (the future!)
-* Added support for the following mods for high-capacity item storage: MineFactory Reloaded DSU, Jabba Barrel.
-* Added support for the following mods for high-capacity energy storage in the energy monitor and energy modules: Draconic Evolution and Mekanism.
-* Started work on supporting ComputerCraft. So from now on you can control some RFTools blocks with OpenComputers as well as ComputerCraft.
-* Big restructure of the dimlet type specific configuration. This configuration is now handled by the type itself and also modularized into a single config section per type. That makes it much easier to configure a given type as everything will be together.
+* Many cross-mod compatibility improvements:
+  * Energy Module and RF Monitor can now properly read Mekanism energy cubes and convert to RF.
+  * Energy Module and RF Monitor should be able to read the Draconic Evolution energy storage (might need a dev version of DE).
+  * Inventory Module understands and correctly shows the amount of items in the MFR DSU and Jabba Barrel. It will shorten the amount using suffixes if it is too big to fit.
+  * ComputerCraft support for all blocks that supported OpenComputers: shield projector, dialing device, dimension builder, and screen controller.
+  * Moved Infusable to the public API for RFTools so other mods can now add infusable blocks if they want.
+  * Documented MachineInformation interface so that other mods can now also support the Machine Information screen module.
+* Big restructure of the dimlet type specific configuration. This configuration is now handled by the type itself and also modularized into a single config section per type. That makes it much easier to configure a given type as everything will be together. It is recommended to delete your configs and manually reapply any changes that you want to do. Otherwise you will have a big mess of old and new config values.
 * Big change in how modifier relative costs are calculated. In the past it was just a single factor for using a material/liquid together with a terrain or feature. Now it is smarter as it classifies the features into 4 classes and uses a different factor depending on that. That means that for example it will be cheaper to use diamond block with 'oregen' feature compared to using diamond block with tendrils. This makes sense because with tendrils it is much easier to find the diamond blocks and there are also a lot more. Same for liquids. Shallow ocean feature is now almost as expensive as using the liquid as a base liquid for oceans. A consequence of this change is that the base material cost (for terrain) has lowered slightly, the cost when using materials with oregen is lower but the cost when using materials with tendrils and canyons will be higher. This is of course all configurable.
 * The Mob Default dimlet is back from vacation.
 * Fixed crafting recipe for the dimlet filter. The unknown dimlet was missing.
