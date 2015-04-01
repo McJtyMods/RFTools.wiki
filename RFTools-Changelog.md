@@ -1,4 +1,4 @@
-### Upcoming release (the future!)
+### 2.73:
 * Many cross-mod compatibility improvements:
   * Energy Module and RF Monitor can now properly read Mekanism energy cubes and convert to RF.
   * Energy Module and RF Monitor should be able to read the Draconic Evolution energy storage (might need a dev version of DE).
