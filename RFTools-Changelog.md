@@ -1,3 +1,8 @@
+### 2.74:
+* Fixed registration with Waila. This should make tooltips work better again.
+* Moved the Draconic Core API to the correct spot. This way Draconic Evolution support actually works.
+* Blacklisted biome Sky as that can spawn the ender dragon.
+
 ### 2.73:
 * Many cross-mod compatibility improvements:
   * Energy Module and RF Monitor can now properly read Mekanism energy cubes and convert to RF.
