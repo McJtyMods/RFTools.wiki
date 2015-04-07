@@ -1,7 +1,7 @@
 ### 2.75:
 * Fixed a serious problem in how strings were sent over the network. Everything worked fine for english minecraft situations but started becoming seriously wrong if multi-byte characters were used. In that case things would get out of sync with serious consequences. Sending over strings is now done in an international language compatible manner.
 * Fixed energy handling. Energy producers and consumers now implement the correct interface. This avoids a problem where it was possible to extract energy back out of an RFTools machine. This also fixes various weird problems with RFTools machines not performing as well as they could because cables/conduits/nearby machines kept sucking out power almost as fast as it was being entered. So in general, this is a great energy/stability fix.
-* Fix in registring of ore dimlets to make it more robust.
+* Fix in registration of ore dimlets to make it more robust.
 * Updated Russian and Chinese translations and added Taiwanese/Hong Kong translations.
 
 ### 2.74:
