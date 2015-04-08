@@ -1,3 +1,6 @@
+* Block that has a more controlled way to insert something into a container. Can be used to switch dimension in a dimension builder or switch the chamber card in a space projector.
+* Support for interactive screens: the ability to insert 'button' modules that send out a wireless redstone signal when the user activates the button on the screen.
+* Dimension Feeder block: can give power to multiple dimensions at once but can't create dimensions.
 * Animate front cover of crafter if it is busy crafting
 * More precision for the RF monitor in its display (i.e. more then just 5 steps)
 * Endergenic feeder: insert food and RF -> you get food (half the nutrition value)
