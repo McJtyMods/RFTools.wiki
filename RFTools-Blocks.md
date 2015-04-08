@@ -91,6 +91,7 @@
 # Dimlet Construction
 
  * [[Introduction|RFTools Dimlet Construction Intro]]: Introduction
+ * [[Examples|RFTools Dimlet Construction Examples]]: Examples
 
 # Commands and Configuration
 
