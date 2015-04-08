@@ -90,8 +90,9 @@
 
 # Dimlet Construction
 
- * [[Introduction|RFTools Dimlet Construction Intro]]: Introduction
- * [[Examples|RFTools Dimlet Construction Examples]]: Examples
+ * [[Introduction|RFTools Dimlet Construction Intro]]: Introduction to creating your own dimlets with the Dimlet Workbench
+ * [[Dimlet Essences|RFTools Dimlet Construct Essences]]: The different types of essences you need to create dimlets
+ * [[Examples|RFTools Dimlet Construction Examples]]: Some actual examples to help you get started
 
 # Commands and Configuration
 
