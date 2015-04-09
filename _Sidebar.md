@@ -11,7 +11,7 @@
 * [Dimension Manual](/McJty/RFTools/wiki/RFTools-Dimension-Manual)
 * [RF Network Monitor](/McJty/RFTools/wiki/RFTools-Network-Monitor)
 * [Teleporter Probe](/McJty/RFTools/wiki/RFTools-Teleporter-Probe) (Admin-only)
-* [[Developers Delight|RFTools Developers Delight]] (Admin/Creative only)
+* [[Developers Delight|RFTools Developers Delight]] (Creative-only)
 
 **Blocks**
 * [[Machine Frame|RFTools Machine Frame]]
