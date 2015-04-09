@@ -34,7 +34,7 @@ A: Some dimensions can be really power hungry. The best way to reduce power usag
 A: That is normal. In order for a dimension to stop consuming power if it is not loaded you have to make an Activity Probe block and put that in your dimension.
 
 ## Q: My dimension has run out of power but it is still chunkloaded and my machines still work.
-A: Unfortunatelly I do not yet know a way to fully disable a dimension once power runs out. RFTools will kill all players there but machines will keep on running. Exploit this 'feature' while you still can :-)
+A: Unfortunately I do not yet know a way to fully disable a dimension once power runs out. RFTools will kill all players there but machines will keep on running. Exploit this 'feature' while you still can :-)
 
 ## Q: All these unused dimensions are bogging down my server because RFTools has to constantly update power in them!
-A: This is not the case. The current power level for every dimension is not stored in the dimension itself. RFTools does not have to load the dimension in order to decrease power in it. Power handling for *all* dimensions at once happens twice per second (10 ticks) and for all dimensions at once without loading those dimensions. So if you are not using a dimension (and there are no chunkloaders in it) then that dimension will only take up diskspace. Nothing more.
+A: This is not the case. The current power level for every dimension is not stored in the dimension itself. RFTools does not have to load the dimension in order to decrease power in it. Power handling for *all* dimensions at once happens twice per second (10 ticks) and for all dimensions at once without loading those dimensions. So if you are not using a dimension (and there are no chunkloaders in it) then that dimension will only take up hard drive space. Nothing more.
