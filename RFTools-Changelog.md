@@ -1,3 +1,28 @@
+### Upcoming version:
+* Fixes:
+  * Possibly fixed item duping with RFTools machines when breaking them in some cases.
+  * Added failsafe when registering dimensions to avoid registering the same dimension twice in some rare circumstances.
+  * Added some safety measures to the teleporter to make sure it doesn't try to teleport to invalid destinations.
+  * Made the mob dimlet type more robust when converting from older versions of RFTools in case some mob dimlet id is missing.
+  * Small safety measure to only update dimension information as soon as it was recovered successfully.
+  * Fixed the time dimlet config section which was messed up a bit.
+* Balancing:
+  * Made BloodMagic life essence a bit more expensive by default.
+  * Made draconic ore impossible to get randomly in a dimension. You have to insert the dimlet manually.
+  * Made liquid witchery fluidspirit very rare and also impossible to obtain at random.
+  * If a dimension is out of power you cannot attack entities.
+  * Added an (optional for now) way to freeze all entities in an unpowered dimension. Enable this by setting B:freezeUnpoweredDimension=true
+* New:
+  * Added some dimlets for Railcraft blocks if Railcraft is present.
+  * Added some more color sky dimlets.
+  * Implemented new huge liquid orbs dimlet. Similar to orbs but a lot bigger.
+  * Implemented new huge orbs dimlet. Similar to orbs but a lot bigger.
+  * Added support for multiple fluid modifiers in the huge and normal liquid orb features.
+  * Implemented support for multiple material modifiers for the liquid orb, huge liquid orbs, orbs, and huge orbs features.
+* Varia:
+  * Added /rftdb listent command to list all registered entity types
+  * More work on the space projector but not ready for general consumption. Do not place these blocks!
+
 ### 2.75:
 * Fixed a serious problem in how strings were sent over the network. Everything worked fine for english minecraft situations but started becoming seriously wrong if multi-byte characters were used. In that case things would get out of sync with serious consequences. Sending over strings is now done in an international language compatible manner.
 * Fixed energy handling. Energy producers and consumers now implement the correct interface. This avoids a problem where it was possible to extract energy back out of an RFTools machine. This also fixes various weird problems with RFTools machines not performing as well as they could because cables/conduits/nearby machines kept sucking out power almost as fast as it was being entered. So in general, this is a great energy/stability fix.
