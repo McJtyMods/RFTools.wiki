@@ -1,4 +1,4 @@
-### Upcoming version:
+### 2.76:
 * Fixes:
   * Possibly fixed item duping with RFTools machines when breaking them in some cases.
   * Added failsafe when registering dimensions to avoid registering the same dimension twice in some rare circumstances.
