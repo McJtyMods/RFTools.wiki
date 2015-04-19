@@ -1,3 +1,10 @@
+### 2.77:
+* Added proper syncing from server to clients in case the crafter is updated. Previously it was possible that a player could not see a new recipe that was set on the crafter by another player.
+* Fixed a visual glitch with the XP not updating after a teleport.
+* It is now possible to actually rename a dimension in the enscriber. Just put the realized dimension tab back in it and change the name. Note that this does *not* change the name of the receiver that might be in that dimension. You have to do that manually.
+* Fixed a serious bug where shift-wrenching an RFTools machine will make it go away.
+* More work on the space projector. Not ready yet.
+
 ### 2.76:
 * Fixes:
   * Possibly fixed item duping with RFTools machines when breaking them in some cases.
