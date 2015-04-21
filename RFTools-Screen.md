@@ -4,6 +4,6 @@ A screen by default displays nothing. In order to let it display useful things y
 
 The power that a screen consumes depends on the modules that are in it. A screen will only display something if it is actually connected to a controller and if the controller has enough power for the screen to run.
 
-By putting a screen in the crafting grid together with 3 iron ingots (in a 2x2 pattern) you can make a larger screen (shows the same information but scaled twice).
+You can hit a screen with a wrench to change the size (from 1x1 to 2x2) and to toggle it to transparent mode.
 
-By putting a screen in the crafting grid together with 3 glass blocks you can make a transparent screen (floating text).
+You can also select the screen with a dye to change the color.
