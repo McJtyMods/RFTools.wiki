@@ -1,5 +1,8 @@
 # FAQ
 
+## Q: I tried to create a new dimension but it just gave me back the same one?
+A: Every dimension in RFTools is uniquely identified by the dimlets that were used in the enscriber. Even if you didn't use any dimlets. If you want to have a new dimension with dimlets that you already used before (or with no dimlets) then you can use digit dimlets. These dimlets don't do anything on their own but they help distinguish unique dimensions.
+
 ## Q: I created a dimension but the dialing device doesn't show a destination.
 A: Sometimes it happens that there is a problem with the spawn platform. I have had this problem with AE2 meteorites which somehow seem to go over what RFTools tries to put there (btw, I have had this problem too with Mystcraft at some point). The only solution for this is to spawn in a creative 'teleporter probe' and teleport using that to the dimension. Then you can put a valid matter receiver there to get a valid spot to teleport too.
 
