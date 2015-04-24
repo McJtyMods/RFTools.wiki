@@ -1,5 +1,4 @@
 ### 2.80:
-### 2.80:
 * First remove config/rftools/main.cfg to get new and changed settings and also fix a config bug. Also read the warning below on the screen support.
 * Dimension related changes:
   * The 'frozen dimension' option is now default. It can still be disabled if this causes problems.
