@@ -4,7 +4,9 @@
 A: Every dimension in RFTools is uniquely identified by the dimlets that were used in the enscriber. Even if you didn't use any dimlets. If you want to have a new dimension with dimlets that you already used before (or with no dimlets) then you can use digit dimlets. These dimlets don't do anything on their own but they help distinguish unique dimensions.
 
 ## Q: I created a dimension but the dialing device doesn't show a destination.
-A: Sometimes it happens that there is a problem with the spawn platform. I have had this problem with AE2 meteorites which somehow seem to go over what RFTools tries to put there (btw, I have had this problem too with Mystcraft at some point). The only solution for this is to spawn in a creative 'teleporter probe' and teleport using that to the dimension. Then you can put a valid matter receiver there to get a valid spot to teleport too.
+A: Sometimes it happens that there is a problem with the spawn platform. I have had this problem with AE2 meteorites which somehow seem to go over what RFTools tries to put there (btw, I have had this problem too with Mystcraft at some point). The cheaty solution for this is to spawn in a creative 'teleporter probe' and teleport using that to the dimension. Then you can put a valid matter receiver there to get a valid spot to teleport too.
+
+A: Recently a non-cheaty solution has been added. With the Dimension Editor you can send over a fully charged matter receiver. It will try to find a good spot for it and then you can dial to that.
 
 ## Q: I create a lot of dimensions and can't log in to the game anymore?
 A: The current version of Minecraft/Forge has a limitation where the dimension stored in the login packet (what you need to connect back to a world) only has one byte for the dimension number. That means that you cannot go beyond dimension ID 128. Later versions of Forge reportedly fix this issue but I have not tried that yet and if this works well with RFTools. But for now avoid making too many dimensions or use the /rftdim safedel command to remove dimensions you no longer need and reuse them.
