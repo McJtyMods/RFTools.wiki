@@ -1,6 +1,7 @@
 This page contains the downloads for RFTools. However, these links should only be used when Curse/CurseForge is down or is having issues.
 
 ### Downloads:
+* V2.80: http://www.mediafire.com/download/a71dbs35m12v1g7/rftools-2.80.jar
 * V2.77: http://www.mediafire.com/download/aj87a25j2hpqr6j/rftools-2.77.jar
 * V2.76: http://www.mediafire.com/download/y8cd4x83ws30bnd/rftools-2.76.jar
 * V2.75: http://www.mediafire.com/download/i68gw44fo56z76a/rftools-2.75.jar
