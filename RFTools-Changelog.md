@@ -1,3 +1,12 @@
+### 2.81:
+* Added optional logging for who uses the rftools teleporting system.
+* Added a new 'No Dimlet Buildings' feature. This prevents dimlet buildings from being generated. This feature will never be generated randomly in a dimension. You have to manually insert it.
+* In worlds with no sky (like cavern rftools dimensions, the nether, the deep dark and so on) several machines did not work above level 128. The affected machines are the liquid monitor, the rf monitor, the storage scanner, the dialing device, and the rf network monitor.
+* Implemented a new 'No Animals' special dimlet which prevents passive mob spawns (the equivalent of the peaceful dimlet for non-hostiles).
+* Better prevention of mob spawning in a peaceful dimension. There were some hostile mobs from other mods that still managed to spawn.
+* Added a new Smart Wrench. This is a normal wrench but it has some RFTools specific features. More in particular you can change it to 'select' mode (right click on air) and then you can use it to select blocks for a block protector (sneak-right click to select the protector and then right click on every block that has to be protected).
+* New Block Protector. This block can protect a number of blocks for explosion and harvesting. This uses a constant 5 RF/tick per block as well as a power spike when an explosion or harvesting attempt occurs. If you want to (for example) build a Wither safe room with this it is recommended to also protect the block protector and additionally use two block protectors. Because the power usage will increase if a protector has to protect more blocks. When there is insufficient power it is possible that some blocks are not protected. If that happens and these blocks get destroyed then the block will be removed from the list of protected blocks.
+
 ### 2.80:
 * First remove config/rftools/main.cfg to get new and changed settings and also fix a config bug. Also read the warning below on the screen support.
 * Dimension related changes:
