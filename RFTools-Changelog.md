@@ -1,3 +1,6 @@
+### 2.82:
+* Fixed a bug which crashed Minecraft when trying to harvest or explode blocks.
+
 ### 2.81:
 * Added optional logging for who uses the rftools teleporting system.
 * Added a new 'No Dimlet Buildings' feature. This prevents dimlet buildings from being generated. This feature will never be generated randomly in a dimension. You have to manually insert it.
