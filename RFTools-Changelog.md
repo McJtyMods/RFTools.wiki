@@ -1,3 +1,13 @@
+### 2.83:
+* Teleporting from the end works now. This kind of teleportation is handled slightly differently in Minecraft which caused troubles for RFTools teleportation code. Worked around this so that you can now safely teleport out of the end using any of the RFTools teleportation mechanisms.
+* Added configuration options to control the rarity of unknown dimlet generation in chests.
+* Added a new configuration option to control the chance with which enderman drop unknown dimlets.
+* Implemented a 'Flight' effect dimlet.
+* Fixed flight (in both the environmental controller as well as a dimension) so the effect remains working if you switch dimensions.
+* Increased the buff time for dimension effects as well as the environmental controller to avoid the problem  of night vision flashing when the effect is about to be restarted.
+* The matter transmitter now shows the destination in the tooltip (both inventory as well as WAILA tooltips).
+* Fixed the teleportation sound which was no longer playing. Whoosh!
+
 ### 2.82:
 * Fixed a bug which crashed Minecraft when trying to harvest or explode blocks.
 
