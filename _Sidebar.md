@@ -14,6 +14,7 @@
 * [[Developers Delight|RFTools Developers Delight]] (Creative)
 
 **Blocks**
+* [[Crafter|RFTools Crafter]]
 * [[Machine Frame|RFTools Machine Frame]]
 * [[RF Monitor|RFTools RF Monitor]]
 * [[Liquid Monitor|RFTools Liquid Monitor]]
