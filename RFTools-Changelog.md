@@ -6,8 +6,8 @@
          * There are three tiers of storage modules: 100, 200, and 300 stacks.
          * There is a generic item module which supports sorting on type of item (needs configurating) and sorting on mod. There is an oredict item module which supports ore dictionary sorting and there is a dimlet type module for working with dimlets. These modules don't restrict the type of items that can be put in the storage. They just allow different filters and sorting.
 
-![](http://http://i.imgur.com/3dKs0L0.png)
-![](http://http://i.imgur.com/HpBvSN8.png)
+![](http://i.imgur.com/3dKs0L0.png)
+![](http://i.imgur.com/HpBvSN8.png)
 
      * There is also a remote storage module and a Remote Storage block:
          * If you place a normal storage module in one of the four storage slots of the remote storage block it will be made available wirelessly. This needs power. You can link a remote storage module to a real storage module by inserting it in the slot next to the storage module. It will change color when you do that.
