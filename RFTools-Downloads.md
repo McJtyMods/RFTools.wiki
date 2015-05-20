@@ -1,5 +1,9 @@
 This page contains the downloads for RFTools. However, these links should only be used when Curse/CurseForge is down or is having issues.
 
+Note: downloads are no longer provided via mediafire. Please use this link instead:
+
+http://www.curse.com/mc-mods/minecraft/224641-rftools#other-downloads;t1:other-downloads
+
 ### Downloads:
 * V2.83: http://www.mediafire.com/download/qlxjprubncb515h/rftools-2.83.jar
 * V2.82: http://www.mediafire.com/download/gqqd9u028krba2t/rftools-2.82.jar
