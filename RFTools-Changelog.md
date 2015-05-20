@@ -1,10 +1,10 @@
 ### 2.90 (upcoming release):
 * New storage system:
      * There is a new Modular Storage block. In that block you can insert a storage module which will contain the actual items. You can also insert a type module which controls how you can sort your items.
-     * You can search for items in the storage system.
-     * A storage block is a normal inventory. You can insert and extract items as usual.
-     * There are three tiers of storage modules: 100, 200, and 300 stacks.
-     * There is a generic item module which supports sorting on type of item (needs configurating) and sorting on mod. There is an oredict item module which supports ore dictionary sorting and there is a dimlet type module for working with dimlets. These modules don't restrict the type of items that can be put in the storage. They just allow different filters and sorting.
+         * You can search for items in the storage system.
+         * A storage block is a normal inventory. You can insert and extract items as usual.
+         * There are three tiers of storage modules: 100, 200, and 300 stacks.
+         * There is a generic item module which supports sorting on type of item (needs configurating) and sorting on mod. There is an oredict item module which supports ore dictionary sorting and there is a dimlet type module for working with dimlets. These modules don't restrict the type of items that can be put in the storage. They just allow different filters and sorting.
      * There is also a remote storage module and a Remote Storage block. If you place a normal storage module in one of the four storage slots of the remote storage block it will be made available wirelessly. This needs power. You can link a remote storage module to a real storage module by inserting it in the slot next to the storage module. It will change color when you do that.
      * In a normal Modular Storage block you can also insert remote storage modules. Now your storage block will access the remote innventory instead of a local one.
      * By default a remote storage is only available in the same dimension. You can make it globally available by pressing the 'G' button in the remote storage gui (at the cost of more RF/tick).
