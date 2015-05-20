@@ -1,3 +1,17 @@
+### 2.90 (upcoming release):
+* Storage module changes:
+     * Fixed a bug where it was not possible to drag items into the inventory in case the type module slot was empty.
+     * Implemented 'compacting' functionality to the storage system (combine multiple stacks of the same kind into one).
+     * It is now possible to cycle to the next storage module (within the same remote storage block) using either the hand-helf storage module or else with the modular storage block containing a remote storage module. That means that you can make up to 4 times 300 stacks available remotely with a single item.
+* Crafter changes:
+     * Rewrote the crafter algorithm to make it more robust with regards to container items and matching with NBT and such.
+     * Fixed item duping bug in crafting with containers that are supposed to be consumed (like the division sigil when being crafted into ingots).
+     * Fixed an item duplication bug in the crafter when crafting one item into multiple and the created stack didn't fit in a single output slot. For example when crafting iron ingot to 9 iron nuggets.
+     * The crafter will now update the crafting result on every craft. That means that recipes that return random stuff (like the random amount of iron ingots you get from a division sigil) will result in proper results.
+* Varia:
+     * Fixed the dimlet workbench achievement so that it only appears if you actually pull out a dimlet from the workbench and not by just clicking on the empty slot
+     * Renamed 'material none' to 'material default' and 'liquid none' to 'liquid default'
+
 ### 2.83:
 * Teleporting from the end works now. This kind of teleportation is handled slightly differently in Minecraft which caused troubles for RFTools teleportation code. Worked around this so that you can now safely teleport out of the end using any of the RFTools teleportation mechanisms.
 * Added configuration options to control the rarity of unknown dimlet generation in chests.
