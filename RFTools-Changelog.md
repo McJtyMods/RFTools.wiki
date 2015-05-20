@@ -1,8 +1,15 @@
 ### 2.90 (upcoming release):
-* Storage module changes:
-     * Fixed a bug where it was not possible to drag items into the inventory in case the type module slot was empty.
-     * Implemented 'compacting' functionality to the storage system (combine multiple stacks of the same kind into one).
-     * It is now possible to cycle to the next storage module (within the same remote storage block) using either the hand-helf storage module or else with the modular storage block containing a remote storage module. That means that you can make up to 4 times 300 stacks available remotely with a single item.
+* New storage system:
+     * There is a new Modular Storage block. In that block you can insert a storage module which will contain the actual items. You can also insert a type module which controls how you can sort your items.
+     * You can search for items in the storage system.
+     * A storage block is a normal inventory. You can insert and extract items as usual.
+     * There are three tiers of storage modules: 100, 200, and 300 stacks.
+     * There is a generic item module which supports sorting on type of item (needs configurating) and sorting on mod. There is an oredict item module which supports ore dictionary sorting and there is a dimlet type module for working with dimlets. These modules don't restrict the type of items that can be put in the storage. They just allow different filters and sorting.
+     * There is also a remote storage module and a Remote Storage block. If you place a normal storage module in one of the four storage slots of the remote storage block it will be made available wirelessly. This needs power. You can link a remote storage module to a real storage module by inserting it in the slot next to the storage module. It will change color when you do that.
+     * In a normal Modular Storage block you can also insert remote storage modules. Now your storage block will access the remote innventory instead of a local one.
+     * By default a remote storage is only available in the same dimension. You can make it globally available by pressing the 'G' button in the remote storage gui (at the cost of more RF/tick).
+     * A remote storage module can also be used as a hand-held device. You don't have to insert it in a modular storage block to use it. This way you can have your storage available remotely.
+     * Remote storage also supports the 'cycle' functionality where you relink the remote storage module to the next storage module that sits in the same remote storage block. That means that you can have up to four storage modules available remotely from the same remote storage item (that means 4 times 300 stacks available remiotely).
 * Crafter changes:
      * Rewrote the crafter algorithm to make it more robust with regards to container items and matching with NBT and such.
      * Fixed item duping bug in crafting with containers that are supposed to be consumed (like the division sigil when being crafted into ingots).
