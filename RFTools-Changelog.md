@@ -24,6 +24,7 @@
 * **Varia**:
      * Fixed the dimlet workbench achievement so that it only appears if you actually pull out a dimlet from the workbench and not by just clicking on the empty slot
      * Renamed 'material none' to 'material default' and 'liquid none' to 'liquid default'
+     * Fixed a crash and unusable dimension if you used 'Material None' in combination with orbs, huge orbs, liquid orbs, or huge liquid orbs.
 
 ### 2.83:
 * Teleporting from the end works now. This kind of teleportation is handled slightly differently in Minecraft which caused troubles for RFTools teleportation code. Worked around this so that you can now safely teleport out of the end using any of the RFTools teleportation mechanisms.
