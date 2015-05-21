@@ -80,7 +80,9 @@
 
 # Storage System
 
- * Todo...
+ * [[Modular Storage|RFTools Modular Storage]]: modular storage block
+ * [[Modules|RFTools Storage Modules]]: the different modules for the storage system
+ * [[Remote Storage|RFTools Remote Storage]]: remote storage block
 
 # Dimension Builder
 
