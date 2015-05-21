@@ -22,6 +22,7 @@
 * Animate front cover of crafter if it is busy crafting
 * Option to ignore damage values for input (so you can automate crafting with a microblocks saw for example)
 * Option to only craft until a certain number of items is reached.
+* A Crafter Terminal block that can communicate with several other crafters and allows you to 'request' items on demand?
 
 ### Teleportation System
 * Improve the visuals of the matter transmitter beam.
