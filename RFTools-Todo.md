@@ -6,9 +6,12 @@
 
 ### Dimension Building
 * Animated plasma skies if I can find an efficient way to do that
+* More sky related features in general.
 * Dimension Feeder block: can give power to multiple dimensions at once but can't create dimensions.
 * Add config option to control the oregen feature dimlet.
 * Creative dimension builder that also sets the maintenance cost to 0 after creating the dimension.
+* Dimlet to prevent flight.
+* Add 'essences' for biome controllers, terrain, features, structures, ... so that these too can be made in the dimlet workbench.
 
 ### Storage System
 * Show a better error instead of '(no storage)' that depends on what exactly is wrong (no power, out of reach, ...)
