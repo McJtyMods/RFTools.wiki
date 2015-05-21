@@ -7,8 +7,14 @@
 ### Dimension Building
 * Animated plasma skies if I can find an efficient way to do that
 * Dimension Feeder block: can give power to multiple dimensions at once but can't create dimensions.
+* Add config option to control the oregen feature dimlet.
 
 ### Storage System
+* Show a better error instead of '(no storage)' that depends on what exactly is wrong (no power, out of reach, ...)
+* Module for Forestry bees
+* Module for Forestry saplings
+* Module for Thaumcraft
+* Allow usage of a modular storage item as a hand-held device similar to how this is already possible with a remote storage module.
 
 ### Crafter
 * Animate front cover of crafter if it is busy crafting
@@ -28,3 +34,5 @@
 * New 'energy transmitter' block that can send RF directly into machines. This would add a percentage loss based on distance to the machine.
 * RF Based chunk loader.
 * Reuse the (currently not working) block projection system blocks for a block builder. Basically a device that can copy areas (given the right materials) and rebuild (or move) them elsewhere.
+* Add an auto-eject option for the item and dimlet filters.
+* Add config options to disable parts of rftools.
