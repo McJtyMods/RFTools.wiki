@@ -21,3 +21,7 @@ Craft a Shield Projector with the following recipe:
 Here is a screenshot of the user interface:
 
 ![](http://i.imgur.com/jI3KivT.png)
+
+Showing the Wither being contained in a shield:
+
+![](http://i.imgur.com/cbJ5W9g.png)
