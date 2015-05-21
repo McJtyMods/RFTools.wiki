@@ -1,12 +1,13 @@
 # General tips:
 
 * Almost all blocks in this mod can be rotated by using a wrench. Except for the Endergenic Generator which has another wrench functionality.
-* All blocks can be picked up without powerloss, inventory loss and loss of settings by using a wrench while sneaking. This way you can easily pick up a crafter and have it keep its recipes, contents and energy (for example). Only settings that are relevant are remembered. Picking up an RF Monitor for example will not remember which block it was monitoring as that depends on the actual location of the block.
+* All blocks can be picked up without powerloss, inventory loss and loss of settings by using a wrench while sneaking. This way you can easily pick up a crafter and have it keep its recipes, contents and energy (for example). Only settings that are relevant are remembered. Picking up an RF Monitor for example will not remember which block it was monitoring as that depends on the actual location of the block. You can also simply break the block with a pickaxe and it will also remember the settings and contents.
 
 # Some general items:
 
 * [[RFTools Manual|RFTools Manual]]: a must-have book for in-game descriptions and help
 * [[RFTools Dimension Manual|RFTools Dimension Manual]]: the dimension manual is put in a separate book
+* [[RFTools Smart Wrench|Smart Wrench]]: RFTools own wrench with a special mode
 * [[RF Network Monitor|RFTools Network Monitor]]: a handy tool to examine a section of your RF network
 * [[Teleporter Probe|RFTools Teleporter Probe]]: an admin-only tool for checking your teleporter network
 * [[Developers Delight|RFTools Developers Delight]]: an admin/creative only tool mostly useful for mod developers
@@ -69,6 +70,10 @@
  * [[Matter Beamer|RFTools Matter Beamer]]: matter beamer. Needed to feed materials into the spawner
 
 # Block Protector
+
+ * Todo...
+
+# Storage System
 
  * Todo...
 
