@@ -7,3 +7,7 @@ The power that a screen consumes depends on the modules that are in it. A screen
 You can hit a screen with a wrench to change the size (from 1x1 to 2x2) and to toggle it to transparent mode.
 
 You can also select the screen with a dye to change the color.
+
+Here are a few example screens:
+
+![](http://i.imgur.com/dnqhEUG.png)
