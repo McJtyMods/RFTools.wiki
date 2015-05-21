@@ -28,7 +28,7 @@
 # Teleportation System
 
 * [[General|RFTools Teleportation Intro]]: general information about the teleportation system
-* [[Access Control|RFTools Access Control]]: access control for teleportation (not implemented yet)
+* [[Access Control|RFTools Access Control]]: access control for teleportation
 * [[Matter Transmitter|RFTools Matter Transmitter]]: the block from where the teleportation starts
 * [[Matter Receiver|RFTools Matter Receiver]]: the destination of a teleportation
 * [[Dialing Device|RFTools Dialing Device]]: you need this machine to connect a transmitter and a receiver
