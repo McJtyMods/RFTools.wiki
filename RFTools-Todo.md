@@ -46,3 +46,4 @@
 * Reuse the (currently not working) block projection system blocks for a block builder. Basically a device that can copy areas (given the right materials) and rebuild (or move) them elsewhere.
 * Add an auto-eject option for the item and dimlet filters.
 * Add config options to disable parts of rftools.
+* Mark off an area where time is accelerated (using RF).
