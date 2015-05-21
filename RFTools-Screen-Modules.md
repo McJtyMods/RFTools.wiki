@@ -19,3 +19,7 @@ Here is a list of all modules that are currently supported. More modules will fo
 An example screen with three button modules that are configured to dial a teleporter to different locations:
 
 ![](http://i.imgur.com/jH5fjG9.png)
+
+The GUI of a screen containing several modules:
+
+![](http://i.imgur.com/93vVwyB.png)
