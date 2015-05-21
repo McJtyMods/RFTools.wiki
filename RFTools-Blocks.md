@@ -97,6 +97,7 @@
 * [[Dimension Editor|RFTools Dimension Editor]]: Edit a dimension by inserting dimlets later.
 * [[Energy Extractor|RFTools Energy Extractor]]: Extract energy back out of a dimension.
 * [[Getting There and Safety|RFTools Safety First]]: How to enter your new dimension. But beware of safety measures!
+* [[Phased Field Generator|RFTools PFG]]: What if all fails and the dimension ran out of power?!
 * [[Activity Probe|RFTools Activity Probe]]: Making things more efficient.
 * [[Configuration|RFTools Dimension Configuration]]: Configuration for dimension builder.
 * **Dimension Tutorials and Tips:**
