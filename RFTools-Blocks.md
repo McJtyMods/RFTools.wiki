@@ -22,6 +22,7 @@
 * [[Storage Scanner|RFTools Storage Scanner]]: find your items quickly
 * [[Power Relay|RFTools Power Relay]]: turn on/off parts of your RF network on demand
 * [[Item Filter|RFTools Item Filter]]: a flexible but simple item filtering block
+* [[Dimlet Filter|RFTools Dimlet Filter]]: similar to the item filter but this block can help sort your dimlets
 * [[Cosmetic Blocks|RFTools Cosmetic Blocks]]: several cosmetic blocks made with dimensional shards
 
 # Teleportation System
