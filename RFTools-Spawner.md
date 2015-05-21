@@ -7,3 +7,7 @@ To get the materials into the spawner you need to set use Matter Beamers.
 Infusing the spawner reduces the amount of RF needed for spawning a creature.
 
 The maximum rate of the spawner is limited to 1 creater per tick provided you can get enough material sent in it.
+
+Here you can see the GUI of a mob spawner containing an Iron Golem Syringe:
+
+![](http://i.imgur.com/UYeB8s6.png)
