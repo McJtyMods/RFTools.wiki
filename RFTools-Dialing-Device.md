@@ -7,7 +7,7 @@ The 'Check' button is disabled by default unless you have a destination analyzer
 
 It is possible to mark receivers as 'favorite' with the star so you can more easily find the receivers you use more often.
 
-![](http://i.imgur.com/cvbYvEC.png)
+![](http://i.imgur.com/CtVXaoD.png)
 
 The user interface looks like this:
 
