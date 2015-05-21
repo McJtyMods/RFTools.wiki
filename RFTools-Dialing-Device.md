@@ -11,4 +11,4 @@ It is possible to mark receivers as 'favorite' with the star so you can more eas
 
 The user interface looks like this:
 
-![](http://i.imgur.com/7UGa4Yd.png)
+![](http://i.imgur.com/CtVXaoD.png)
