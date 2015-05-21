@@ -8,6 +8,7 @@
 * Animated plasma skies if I can find an efficient way to do that
 * Dimension Feeder block: can give power to multiple dimensions at once but can't create dimensions.
 * Add config option to control the oregen feature dimlet.
+* Creative dimension builder that also sets the maintenance cost to 0 after creating the dimension.
 
 ### Storage System
 * Show a better error instead of '(no storage)' that depends on what exactly is wrong (no power, out of reach, ...)
@@ -15,12 +16,17 @@
 * Module for Forestry saplings
 * Module for Thaumcraft
 * Allow usage of a modular storage item as a hand-held device similar to how this is already possible with a remote storage module.
+* Consider multi-block usage with a separate monitor block so you can interact with multiple inventories at the same time.
 
 ### Crafter
 * Animate front cover of crafter if it is busy crafting
+* Option to ignore damage values for input (so you can automate crafting with a microblocks saw for example)
+* Option to only craft until a certain number of items is reached.
 
 ### Teleportation System
 * Improve the visuals of the matter transmitter beam.
+* See if we can add a transparent overlay of the destination using Looking Glass.
+* Add an improved hand-held porter item that can teleport to multiple receivers.
 
 ### Varia
 * Block that has a more controlled way to insert something into a container. Can be used to switch dimension in a dimension builder or switch the chamber card in a space projector.
