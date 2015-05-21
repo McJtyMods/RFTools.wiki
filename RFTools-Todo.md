@@ -47,3 +47,4 @@
 * Add an auto-eject option for the item and dimlet filters.
 * Add config options to disable parts of rftools.
 * Mark off an area where time is accelerated (using RF).
+* Biome changer. Uses RF and biome essence to change a biome.
