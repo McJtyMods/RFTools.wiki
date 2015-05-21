@@ -5,8 +5,10 @@ It also shows a list of all receivers in the world. Note that a dialed transmitt
 
 The 'Check' button is disabled by default unless you have a destination analyzer connected to this machine (see below).
 
+It is possible to mark receivers as 'favorite' with the star so you can more easily find the receivers you use more often.
+
 ![](http://i.imgur.com/cvbYvEC.png)
 
 The user interface looks like this:
 
-![](http://i.imgur.com/ZrxL2gS.png)
+![](http://i.imgur.com/7UGa4Yd.png)
