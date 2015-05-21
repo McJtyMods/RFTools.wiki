@@ -14,3 +14,4 @@ Here is a list of all modules that are currently supported. More modules will fo
 * Redstone module: show a text based on the redstone value of a wireless channel.
 * Inventory module: show up to 4 slots out of the selected inventory.
 * Inventory Plus: no range limits
+* Button: this is an interactive module that allows you to send a redstone signal when the user presses this button on screen. It can be configured as a toggle or as a single signal button. It uses the wireless redstone system from RFTools.
