@@ -31,8 +31,11 @@
 * [[Access Control|RFTools Access Control]]: access control for teleportation
 * [[Matter Transmitter|RFTools Matter Transmitter]]: the block from where the teleportation starts
 * [[Matter Receiver|RFTools Matter Receiver]]: the destination of a teleportation
+* [[Matter Booster|RFTools Matter Booster]]: allow teleportation to an unpowered receiver in case of emergency
 * [[Dialing Device|RFTools Dialing Device]]: you need this machine to connect a transmitter and a receiver
+* [[Simple Dialer|RFTools Simple Dialer]]: small block to help you dial transmitters with redstone control. Ideal for automation and fine control
 * [[Destination Analyzer|RFTools Destination Analyzer]]: this block can help to make teleportation safer
+* [[Charged Porter|RFTools Porter]]: portable teleportation device
 
 # Logic Blocks
 
