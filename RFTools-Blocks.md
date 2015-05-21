@@ -11,7 +11,7 @@
 * [[RF Network Monitor|RFTools Network Monitor]]: a handy tool to examine a section of your RF network
 * [[Teleporter Probe|RFTools Teleporter Probe]]: an admin-only tool for checking your teleporter network
 * [[Developers Delight|RFTools Developers Delight]]: an admin/creative only tool mostly useful for mod developers
-* [[Shard Wand|RFTools Shard Wand]]: an admin/creative only tool with which you can fully infuse a machine
+* Shard Wand: an admin/creative only tool with which you can fully infuse a machine
 
 # Blocks
 
