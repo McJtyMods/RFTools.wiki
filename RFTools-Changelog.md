@@ -1,3 +1,9 @@
+### 2.91:
+* Made sure that Redstone in Motion/Remain in Motion cannot move shield blocks.
+* Fixed a timing related bug when dragging around screen modules on top of other screen modules. This could crash the client.
+* It is now possible to use the modular storage item as a hand-held too (not only the remote storage item)
+* Fixed remote storage item so it no longer discards items if there is no connection (for whatever reason) to the actual storage item.
+
 ### 2.90:
 * **New storage system**:
      * There is a new Modular Storage block. In that block you can insert a storage module which will contain the actual items. You can also insert a type module which controls how you can sort your items:
