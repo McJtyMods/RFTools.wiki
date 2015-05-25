@@ -31,7 +31,7 @@ Note, many commands in this page are only available in creative or with sufficie
 
  * **/rftcfg buffs \<x\> \<y\>**: set the x,y location on screen for the list of buffs for the environmental controller. If you set these values to -1 this buff bar will not be shown.
  * **/rftcfg dimletcfg**: keep a known dimlet in your hand and type this command to get all information you can possibly add to the config related to this dimlet. Handy if you don't know how to blacklist a dimlet.
- * **/rftcfg dumpclasses \[\<code\>\]: dump classification information for all items in game and how the generic type module would sort them.
+ * **/rftcfg dumpclasses \[\<code\>\]**: dump classification information for all items in game and how the generic type module would sort them.
 
 ## RftDb: debugging commands
 
