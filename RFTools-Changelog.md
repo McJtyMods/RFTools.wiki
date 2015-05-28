@@ -1,3 +1,14 @@
+### 2.92 (upcoming version):
+* Fixed a serious bug syncing dimension information to clients in case dimensions went over id 128. RFTools was using a byte...
+* New Storage Filter module and a third slot in the Modular Storage Block where you can insert this filter. This filter can hold up to 18 ghost items (for filtering on) and can filter based on ore dictionary, matching item damage, matching NBT as well as filter on mod. You can also set the filter to blacklist instead of whitelist. If you insert this module in a storage block then you will only be able to insert items that match the filter (either with the GUI as well as with automation).
+* The storage module GUI adapts itself to the available resolution (in height).
+* There is a new storage tablet that you have to charge up and put in the crafting table together with a storage module. That way you can access the storage from within your hotbar. It is no longer possible to access storage items without this tablet (even remote storage items). Every time you open the tablet it will use RF.
+* Registered all known dimlets to the 'dimlet' ore dictionary entry. Makes for easier filtering based on oredict.
+* Added an optional recipe for dimensional shards. This can be enabled in the config in case you are managing a server were dimensions are forbidden or restricted (i.e. only void dimensions for example).
+* Added several categories to the generic item module
+* Added /rftcfg dumpclasses command to help with finding good classifications for the generic item module.
+* Fixed a bug with the storage system in combination with dimlets for which an entry is missing. This could make a storage block not accessible.
+
 ### 2.91:
 * Made sure that Redstone in Motion/Remain in Motion cannot move shield blocks.
 * Fixed a timing related bug when dragging around screen modules on top of other screen modules. This could crash the client.
