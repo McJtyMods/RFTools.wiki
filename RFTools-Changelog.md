@@ -1,4 +1,4 @@
-### 2.92 (upcoming version):
+### 2.92:
 * Fixed a serious bug syncing dimension information to clients in case dimensions went over id 128. RFTools was using a byte...
 * New Storage Filter module and a third slot in the Modular Storage Block where you can insert this filter. This filter can hold up to 18 ghost items (for filtering on) and can filter based on ore dictionary, matching item damage, matching NBT as well as filter on mod. You can also set the filter to blacklist instead of whitelist. If you insert this module in a storage block then you will only be able to insert items that match the filter (either with the GUI as well as with automation).
 * The crafter also accepts a Storage Filter module to restrict what kind of items can go into the crafter inventory.
