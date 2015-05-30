@@ -1,3 +1,8 @@
+### 2.93:
+* Fixed an item duping bug with the shield projector.
+* Added config options for the RF/tick usage of all screen modules.
+* Made the cost for all environmental modules (RF/tick/block) configurable.
+
 ### 2.92:
 * Fixed a serious bug syncing dimension information to clients in case dimensions went over id 128. RFTools was using a byte...
 * New Storage Filter module and a third slot in the Modular Storage Block where you can insert this filter. This filter can hold up to 18 ghost items (for filtering on) and can filter based on ore dictionary, matching item damage, matching NBT as well as filter on mod. You can also set the filter to blacklist instead of whitelist. If you insert this module in a storage block then you will only be able to insert items that match the filter (either with the GUI as well as with automation).
