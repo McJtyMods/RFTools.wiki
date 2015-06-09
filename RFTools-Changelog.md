@@ -1,13 +1,16 @@
 ### 3.00 (Not yet released!):
-* Made a new Builder. This reuses part of the work that was done for the (currently still defunct) space projector. Basically you define an area of space (currently limited to 128x128x128) using eight space chamber blocks, link a space chamber card to it and put that in a Builder. You can then move, copy, or swap the area with the area in front of the builder. To copy an area you need to give the builder an inventory (on top or below the builder) with the items it needs. It also needs power. This should work with Tile Entities but needs proper testing to see if it works on all kinds of tile entities.
+* Made a new Builder. This reuses part of the work that was done for the (currently still defunct) space projector. Basically you define an area of space (currently limited to 128x128x128) using eight space chamber blocks, link a space chamber card to it and put that in a Builder. You can then move, copy, or swap the area with the area in front of the builder. To copy an area you need to give the builder an inventory (on top or below the builder) with the items it needs. It also needs power. This should work with Tile Entities but needs proper testing to see if it works on all kinds of tile entities. It is possible to configure the cost for moving tile entities. Vanilla mob spawners are by default 50 times more expensive while Thaumcraft nodes are 2000 times as expensive.
 * Greatly reduced teleportation time in case you have a fully infused transmitter.
-* Implemented Patreon dimlets and the very first Patreon McJty dimlet
+* Implemented Patreon dimlets and the very first two Patreon dimlets: McJty and SickHippie.
 * Fixed a bug where placing a large screen would not correctly restore the invisible screen blocks. This made 3 parts of the large screen not usable for interactive purposes.
 * Fixed a bug when breaking a large screen. The three invisible screen blocks would not get cleared which made it hard to get rid of them since they cannot be broken in survival.
 * It is no longer possible to bring down the cost of a dimension to only 10RF/tick. The minimum is set to (by default) 10% of the normal creation cost without bonus dimlets.
 * Completely changed how the power relay item works. It now has different behaviour on all six sides and you can control input versus output mode and also exactly how much power is allowed in and out. The behaviour can also change based on redstone signal. This is *not* compatible with the old relay blocks so if you use those you'll have to change the configuration.
 * Fix a bug where multiple people looking at the same RF/t energy module in a screen would not see the same thing.
 * Tweaked the config values of Material Default/Liquid Default a bit. They were somewhat expensive.
+* Fixed a serious item-wipe bug in the storage system if you would click on the storage slot with another item.
+* Fixed a crash bug with an empty/uninitialized filter being inserted in a storage block.
+* Added configuration options to disable the recipes for various machines.
 * ...
 
 ### 2.93:
