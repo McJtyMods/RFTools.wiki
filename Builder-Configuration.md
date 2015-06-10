@@ -1,19 +1,22 @@
 The Builder is very configurable with a file called 'config/rftools/userbuilder.json'. This file is empty but you can create it and add your own rules. The internal default file looks like this (and userbuilder.json follows the same format):
 
-`{`  
-    `  "movables": [`  
-        `    [ "tile.mobSpawner","+",50.0 ],`  
-        `[ "tile.blockAiry","+",2000.0 ],`  
-        `[ "tile.furnace","+",1.0 ],`
-        `[ "tile.chest","+",1.0 ],`
-        `[ "modid:ThermalExpansion","+",1.0 ],`
-        `[ "modid:EnderIO","+",1.0 ]`
-    `],`
-    `"rotatables": [`
-        `[ "tile.chest","mfff" ],`
-        `[ "tile.furnace","mfff" ]`
-    `]`
-`}`
+`
+{
+    "movables": [
+        [ "tile.mobSpawner","+",50.0 ],
+        [ "tile.blockAiry","+",2000.0 ],
+        [ "tile.furnace","+",1.0 ],
+        [ "tile.chest","+",1.0 ],
+
+        [ "modid:ThermalExpansion","+",1.0 ],
+        [ "modid:EnderIO","+",1.0 ]
+    ],
+    "rotatables": [
+        [ "tile.chest","mfff" ],
+        [ "tile.furnace","mfff" ]
+    ]
+}
+`
 
 
 > {  
