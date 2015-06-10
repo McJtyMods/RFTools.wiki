@@ -7,7 +7,6 @@ The Builder is very configurable with a file called 'config/rftools/userbuilder.
         [ "tile.blockAiry","+",2000.0 ],
         [ "tile.furnace","+",1.0 ],
         [ "tile.chest","+",1.0 ],
-
         [ "modid:ThermalExpansion","+",1.0 ],
         [ "modid:EnderIO","+",1.0 ]
     ],
