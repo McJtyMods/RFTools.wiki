@@ -1,6 +1,6 @@
 The Builder is very configurable with a file called 'config/rftools/userbuilder.json'. This file is empty but you can create it and add your own rules. The internal default file looks like this (and userbuilder.json follows the same format):
 
-> xxx
+> xxx  
 > yyy
 
 
