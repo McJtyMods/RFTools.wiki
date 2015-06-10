@@ -9,6 +9,7 @@
      * The builder can move/swap tile entities but there is a rule system associated with this. You can read more about this here: [[Builder Configuration|Builder Configuration]]. By default RFTools is now configured with the Whitelist option which means that it will only move tile entities that are known to be safe.
      * Vanilla mob spawners and Thaumcraft nodes are configured to be more expensive to move.
      * The Builder can also (optionally) move entities.
+     * If you right click a space card in your hand you will get a list of all blocks and entities in the linked area. This allows you to get an idea of what will be moved or copied.
      * Current limitations: the builder will not work correctly if the source and destination areas overlap. Be careful with that. The builder can also not correctly move things like torches and crops because these pop off when you try to move the blocks adjacent to them. Rotating is also not tested very well. Use with care.
 * **Screen related changes**:
     * Fixed a bug where placing a large screen would not correctly restore the invisible screen blocks. This made 3 parts of the large screen not usable for interactive purposes.
