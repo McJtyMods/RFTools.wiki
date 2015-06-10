@@ -1,1 +1,1 @@
-* [[RFTools Builder Configuration|Builder Configuration]]: some information related to configuring the builder.
+* [[Builder Configuration|Builder Configuration]]: some information related to configuring the builder.
