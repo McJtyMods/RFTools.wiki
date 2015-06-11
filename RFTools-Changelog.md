@@ -1,4 +1,4 @@
-### 3.00 (Not yet released!):
+### 3.00:
 * **The Builder**: This reuses part of the work that was done for the (currently still defunct) space projector.
      * ![](http://i.imgur.com/Be2oWcW.png)
      * First you define an area of space (currently limited to 128x128x128) using eight space chamber blocks, link a space chamber card to it and put that in a Builder.
