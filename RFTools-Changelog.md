@@ -20,6 +20,7 @@
     * Implemented Patreon dimlets and the very first two Patreon dimlets: McJty and SickHippie.
     * Tweaked the config values of Material Default/Liquid Default a bit. They were somewhat expensive.
     * The nether iridium ore is now made a LOT more expensive and rarity 6.
+    * (not in beta2 yet!) Fixed a crash after removing mods that add biomes if there are RFTools dimensions that use those biomes. Now it will replace missing biomes with the 'plains' biome.
 * **Storage System changes**:
     * Fixed a serious item-wipe bug in the storage system if you would click on the storage slot with another item.
     * Fixed a crash bug with an empty/uninitialized filter being inserted in a storage block.
