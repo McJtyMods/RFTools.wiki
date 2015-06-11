@@ -29,7 +29,8 @@
     * Added configuration options to disable the recipes for various machines.
     * Greatly reduced teleportation time in case you have a fully infused transmitter.
     * For all text fields in RFTools Gui's (including the filter search box in the storage system) you can now right-click to clear the text.
-    * It is now possible to use shift-click with the Developers Delight item (creative only) to get the NBT information of a tile entity in the log.
+    * (not in beta2 yet!) Selecting a Tile Entity with the Developers Delight item (creative only) will now also get the NBT information of a tile entity in the log (in addition to the window that still appears).
+    * (not in beta2 yet!) Many GUI's in RFTools will now show a grayed out version of the item that they accept in a specific item slot.
 
 ### 2.93:
 * Fixed an item duping bug with the shield projector.
