@@ -2,6 +2,8 @@ The Builder is very configurable with a file called 'config/rftools/userbuilder.
 
 ![](http://i.imgur.com/TBJ0UrC.png)
 
+The current version of this rules file can be found here: https://github.com/McJty/RFTools/blob/master/src/main/resources/assets/rftools/text/builder.json
+
 There are two main sections in this. In the first section you define which blocks are allowed to be moved (the movables section). A line in this section is structured like:
 * Unlocalized block name or "modid:" followed by the name of the mod. A specific name will always be checked first and if it can't find an entry for that name it will try to see if it can find a rule for the mod.
 * A "+" (move is safe), "=" (move is not safe), or "w" (warn status. Move is safe but with issues).
