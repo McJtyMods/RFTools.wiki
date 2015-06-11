@@ -19,6 +19,7 @@
     * It is no longer possible to bring down the cost of a dimension to only 10RF/tick. The minimum is set to (by default) 10% of the normal creation cost without bonus dimlets.
     * Implemented Patreon dimlets and the very first two Patreon dimlets: McJty and SickHippie.
     * Tweaked the config values of Material Default/Liquid Default a bit. They were somewhat expensive.
+    * The nether iridium ore is now made a LOT more expensive and rarity 6.
 * **Storage System changes**:
     * Fixed a serious item-wipe bug in the storage system if you would click on the storage slot with another item.
     * Fixed a crash bug with an empty/uninitialized filter being inserted in a storage block.
