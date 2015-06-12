@@ -1,4 +1,4 @@
-### 3.01 (not released yet):
+### 3.01:
 * Fixed a bug where putting a filled storage tablet into the crafting table but not getting out the module itself would possibly corrupt the module that is contained.
 * Pressing escape in a text field will now close the window. That avoids having to press escape twice for a storage module block.
 * Implemented an easier way to remove all support blocks by simply right clicking one. This can be useful in case the chamber is destroyed because then the builder has no way of knowing where to cleanup those blocks.
