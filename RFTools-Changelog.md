@@ -2,6 +2,7 @@
 * Fixed a bug where putting a filled storage tablet into the crafting table but not getting out the module itself would possibly corrupt the module that is contained.
 * Pressing escape in a text field will now close the window. That avoids having to press escape twice for a storage module block.
 * Implemented an easier way to remove all support blocks by simply right clicking one. This can be useful in case the chamber is destroyed because then the builder has no way of knowing where to cleanup those blocks.
+* Fixed a major problem where picking up the tablet (or shift-clicking it) while that tablet inventory was open would crash the game (and get rid of tablet + contents). Fixed it for shift-click, simply drag, as well as the 1 to 9 keys (which I simply disabled for that gui).
 
 ### 3.00:
 * **The Builder**: This reuses part of the work that was done for the (currently still defunct) space projector.
