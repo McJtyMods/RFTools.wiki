@@ -1,4 +1,4 @@
-### 3.02 (not yet released):
+### 3.02:
 * Improved the GUi of the storage scanner. Now uses the same background color as the modular storage system and the widgets are layed out more compactly.
 * The default background color for the modular storage and storage scanner has changed to dark gray instead of bluish dark gray and the config option for it has moved to the general section.
 * Two new patreon dimlets: one for Lockesly L'Crit and one for Daniel Nissenfeld.
