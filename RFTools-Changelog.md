@@ -1,3 +1,15 @@
+### 3.02 (not yet released):
+* Improved the GUi of the storage scanner. Now uses the same background color as the modular storage system and the widgets are layed out more compactly.
+* The default background color for the modular storage and storage scanner has changed to dark gray instead of bluish dark gray and the config option for it has moved to the general section.
+* Two new patreon dimlets: one for Lockesly L'Crit and one for Daniel Nissenfeld.
+* Added missing documentation about crafting efficiency dimlets to the dimension builder manual.
+* The Matter Beamer gui no longer has a syringe icon in the material slot. That slot doesn't accept syringes.
+* Fixed a possible divide by zero in the matter transmitter that someone reported but which I could not reproduce.
+* Fixed a 1-pixel offset error in the inventory of the dimension enscriber. Now your dimlets will be positioned properly in the gui!
+* Fixed a small bug which prevented volcanoes and dimlet buildings to spawn on the x axis as well as on the z axis of a generated world.
+* Try to protect against some common blocks having a null item (like mossy cobblestone) for some weird reason (could be something Project Red is doing)?
+* Fixed the modular storage gui so that you can again use digits in the filter but without the dangerous 'swap slot' behaviour.
+
 ### 3.01:
 * Fixed a bug where putting a filled storage tablet into the crafting table but not getting out the module itself would possibly corrupt the module that is contained.
 * Pressing escape in a text field will now close the window. That avoids having to press escape twice for a storage module block.
