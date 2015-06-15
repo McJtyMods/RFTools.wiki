@@ -7,7 +7,7 @@
 * Fixed a possible divide by zero in the matter transmitter that someone reported but which I could not reproduce.
 * Fixed a 1-pixel offset error in the inventory of the dimension enscriber. Now your dimlets will be positioned properly in the gui!
 * Fixed a small bug which prevented volcanoes and dimlet buildings to spawn on the x axis as well as on the z axis of a generated world.
-* Try to protect against some common blocks having a null item (like mossy cobblestone) for some weird reason (could be something Project Red is doing)?
+* Try to protect against some common blocks having a null item (like mossy cobblestone) for some weird reason (could be something Project Red is doing)? This affected some people only.
 * Fixed the modular storage gui so that you can again use digits in the filter but without the dangerous 'swap slot' behaviour.
 
 ### 3.01:
