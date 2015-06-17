@@ -1,6 +1,7 @@
 ### Next (unnamed/unreleased):
 * Every GUI in RFTools now has a little '?' button next to it. Press that button to open the relevant page from the manual (works even if you don't have the manual).
 * Every GUI in RFTools now has a little 's' button. With this button you can toggle between two (currently) different styles: flat and bevel. By default this is set to 'flat'. Changing that will change the appearance of some of the lists (currently only the modular storage and the storage scanner). This setting is remembered per player.
+* Improved the GUI for the dialing device.
 * Moved the player settings for the buff icons to the player data. That way it is now also possible to change the buff icon locations when playing on a server. This does mean that you have to do the /rftcfg buffs command again in case you have customized this.
 * Added a /rftcfg reset command to reset all player specific preferences to defaults (currently only gui style and buff bar location).
 * Added a /rftcfg setstyle to set the current GUI style (same effect as changing the style from within the gui itself).
