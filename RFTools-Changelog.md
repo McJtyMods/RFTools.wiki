@@ -6,6 +6,7 @@
 * Added a /rftcfg reset command to reset all player specific preferences to defaults (currently only gui style and buff bar location).
 * Added a /rftcfg setstyle to set the current GUI style (same effect as changing the style from within the gui itself).
 * Changed an init/shutdown message in RFTools so that people no longer mistakenly think that RFTools causes the 'server to shutdown'
+* The Simple Dialer now also supports 'Dial Once' mode. Hit it with a wrench to toggle modes.
 
 ### 3.02:
 * Improved the GUi of the storage scanner. Now uses the same background color as the modular storage system and the widgets are layed out more compactly.
