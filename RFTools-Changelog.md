@@ -1,6 +1,6 @@
 ### Next (unnamed/unreleased):
 * Every GUI in RFTools now has a little '?' button next to it. Press that button to open the relevant page from the manual (works even if you don't have the manual).
-* Every GUI in RFTools now has a little 's' button. With this button you can toggle between two (currently) different styles: flat and bevel. By default this is set to 'flat'. Changing that will change the appearance of some of the lists (currently only the modular storage and the storage scanner). This setting is remembered per player.
+* Every GUI in RFTools now has a little 's' button. With this button you can toggle between two (currently) different styles: flat and bevel. By default this is set to 'flat'. Changing that will change the appearance of some of the lists (currently only the modular storage, the storage scanner, the crafter, rf and liquid monitors and the shield system support this). This setting is remembered per player.
 * Improved the GUI's for a number of devices: dialing device, rf monitor, liquid monitor, and crafter. The crafter now has a nicer <no recipe> line in the list of recipes.
 * Moved the player settings for the buff icons to the player data. That way it is now also possible to change the buff icon locations when playing on a server. This does mean that you have to do the /rftcfg buffs command again in case you have customized this.
 * Added a /rftcfg reset command to reset all player specific preferences to defaults (currently only gui style and buff bar location).
