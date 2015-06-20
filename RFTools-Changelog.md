@@ -1,10 +1,15 @@
 ### Next (unnamed/unreleased):
-* Every GUI in RFTools now has a little '?' button next to it. Press that button to open the relevant page from the manual (works even if you don't have the manual).
-* Every GUI in RFTools now has a little 's' button. With this button you can toggle between two (currently) different styles: flat and bevel. By default this is set to 'flat'. Changing that will change the appearance of some of the lists (currently only the modular storage, the storage scanner, the crafter, rf and liquid monitors and the shield system support this). This setting is remembered per player.
-* Improved the GUI's for a number of devices: dialing device, rf monitor, liquid monitor, and crafter. The crafter now has a nicer <no recipe> line in the list of recipes.
-* Moved the player settings for the buff icons to the player data. That way it is now also possible to change the buff icon locations when playing on a server. This does mean that you have to do the /rftcfg buffs command again in case you have customized this.
-* Added a /rftcfg reset command to reset all player specific preferences to defaults (currently only gui style and buff bar location).
-* Added a /rftcfg setstyle to set the current GUI style (same effect as changing the style from within the gui itself).
+* GUI Related changes:
+  * Every GUI in RFTools now has a little '?' button next to it. Press that button to open the relevant page from the manual (works even if you don't have the manual).
+  * Every GUI in RFTools now has a little 's' button. With this button you can toggle between two (currently) different styles: flat and bevel. By default this is set to 'flat'. Changing that will change the appearance of some of the lists (currently only the modular storage, the storage scanner, the crafter, rf and liquid monitors and the shield system support this). This setting is remembered per player.
+  * Improved the GUI's for a number of devices: dialing device, rf monitor, liquid monitor, and crafter. The crafter now has a nicer <no recipe> line in the list of recipes.
+  * Moved the player settings for the buff icons to the player data. That way it is now also possible to change the buff icon locations when playing on a server. This does mean that you have to do the /rftcfg buffs command again in case you have customized this.
+  * Added a /rftcfg reset command to reset all player specific preferences to defaults (currently only gui style and buff bar location).
+  * Added a /rftcfg setstyle to set the current GUI style (same effect as changing the style from within the gui itself).
+  * Generalized gui support for item gui's
+  * The network monitor item gui is now improved
+* The 'remote cycle' button is now disabled if you have a non-remote storage module in your tablet.
+* Improved the gui of the dialer, matter transmitter and matter receiver.
 * Changed an init/shutdown message in RFTools so that people no longer mistakenly think that RFTools causes the 'server to shutdown'
 * The Simple Dialer now also supports 'Dial Once' mode. Hit it with a wrench to toggle modes.
 * New security manager block and security cards. All blocks (when placed down) will automatically be assigned an owner (which a non-admin cannot change). As such ownership does nothing but in combination with a security setting that you can control with security cards and the security manager you can control who has access to the GUI of that block. Both blacklist and whitelist mode are supported. Changing the security settings on a card automatically updates that security on all machines that are linked to that card.
@@ -13,10 +18,6 @@
 * Made liquid bedrockium more expensive and rare.
 * Made the WAILA tooltip for the absorber blocks more compact
 * Improved layout for the chamber card overview window
-* Generalized gui support for item gui's
-* The network monitor item gui is now improved
-* The 'remote cycle' button is now disabled if you have a non-remote storage module in your tablet.
-* Improved the gui of the dialer, matter transmitter and matter receiver.
 
 ### 3.02:
 * Improved the GUi of the storage scanner. Now uses the same background color as the modular storage system and the widgets are layed out more compactly.
