@@ -850,5 +850,6 @@ Made the text and clock modules stackable (16 items).
 
 ### 0.02:
 * New RF Monitor block which gives a visual indication of the capacity of a selected RF supporting block or conduit.
+
 ### 0.01:
 * First release. Only the RF Network monitor is implemented.
