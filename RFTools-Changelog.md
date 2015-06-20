@@ -8,11 +8,13 @@
   * Added a /rftcfg setstyle to set the current GUI style (same effect as changing the style from within the gui itself).
   * Generalized gui support for item gui's
   * The network monitor item gui is now improved
+* Security System:
+  * All blocks (when placed down) will automatically be assigned an owner (which a non-admin cannot change). As such ownership does nothing but in combination with a security setting that you can control with security cards and the security manager you can control who has access to the GUI of that block. 
+  * New security manager block and security cards. Both blacklist and whitelist mode are supported. Changing the security settings on a card automatically updates that security on all machines that are linked to that card.
 * The 'remote cycle' button is now disabled if you have a non-remote storage module in your tablet.
 * Improved the gui of the dialer, matter transmitter and matter receiver.
 * Changed an init/shutdown message in RFTools so that people no longer mistakenly think that RFTools causes the 'server to shutdown'
 * The Simple Dialer now also supports 'Dial Once' mode. Hit it with a wrench to toggle modes.
-* New security manager block and security cards. All blocks (when placed down) will automatically be assigned an owner (which a non-admin cannot change). As such ownership does nothing but in combination with a security setting that you can control with security cards and the security manager you can control who has access to the GUI of that block. Both blacklist and whitelist mode are supported. Changing the security settings on a card automatically updates that security on all machines that are linked to that card.
 * Apparently you could also crash RFTools by trying to put a tablet into itself containing a remote module. I already fixed this for non-remote but it was buggy for remote too.
 * Fixed a missing classification as a craftable dimlet for terrain flat
 * Made liquid bedrockium more expensive and rare.
