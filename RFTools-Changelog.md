@@ -1,4 +1,4 @@
-### Next (unnamed/unreleased):
+### 3.10 (not released yet):
 * GUI Related changes:
   * Every GUI in RFTools now has a little '?' button next to it. Press that button to open the relevant page from the manual (works even if you don't have the manual).
   * Every GUI in RFTools now has a little 's' button. With this button you can toggle between two (currently) different styles: flat and bevel. By default this is set to 'flat'. Changing that will change the appearance of some of the lists (currently only the modular storage, the storage scanner, the crafter, rf and liquid monitors and the shield system support this). This setting is remembered per player.
@@ -21,12 +21,14 @@
   * It is now possible to link a button module to an already existing channel. That allows you to create more buttons for the same redstone channel.
   * Redstone transmitters no longer delete their channel when they are broken
   * It is now possible to link a redstone transmitter to an already existing channel (right click with transmitter on another transmitter/receiver).
+* Dimension related changes:
+  * Fixed single biome controller. It was totally broken.
+  * Fixed a missing classification as a craftable dimlet for terrain flat
+  * Made liquid bedrockium more expensive and rare.
 * Various:
   * Added a new config option to control how much power the endergenic generator can generate. By default this is set to 2 (double from what it did before) to encourage more people from trying this out.
   * Changed an init/shutdown message in RFTools so that people no longer mistakenly think that RFTools causes the 'server to shutdown'
   * The Simple Dialer now also supports 'Dial Once' mode. Hit it with a wrench to toggle modes.
-  * Fixed a missing classification as a craftable dimlet for terrain flat
-  * Made liquid bedrockium more expensive and rare.
   * Made the WAILA tooltip for the absorber blocks more compact.
   * Fixed a problem where placing a screen at a bad angle would sometimes fail to place the screen correctly.
 
