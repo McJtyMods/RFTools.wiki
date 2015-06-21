@@ -27,7 +27,8 @@
   * The Simple Dialer now also supports 'Dial Once' mode. Hit it with a wrench to toggle modes.
   * Fixed a missing classification as a craftable dimlet for terrain flat
   * Made liquid bedrockium more expensive and rare.
-  * Made the WAILA tooltip for the absorber blocks more compact
+  * Made the WAILA tooltip for the absorber blocks more compact.
+  * Fixed a problem where placing a screen at a bad angle would sometimes fail to place the screen correctly.
 
 ### 3.02:
 * Improved the GUi of the storage scanner. Now uses the same background color as the modular storage system and the widgets are layed out more compactly.
