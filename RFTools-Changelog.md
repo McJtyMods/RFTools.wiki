@@ -16,6 +16,7 @@
   * The 'remote cycle' button is now disabled if you have a non-remote storage module in your tablet.
   * The 'compact' button now works for a non-remote storage module too (previously it only worked for remote storage modules in the tablet or if a storage module was put in a modular storage block)
   * Fixed a cheaty way to generate power. If you had a storage tablet with power and you extracted the storage module from it then the storage module would also have a (hidden) power tag. Combining that storage module with another (empty) tablet would immediatelly copy that power to the tablet (while the original tablet would also still have its power).
+  * Apparently you could also crash RFTools by trying to put a tablet into itself containing a remote module. I already fixed this for non-remote but it was buggy for remote too.
 * Wireless redstone:
   * It is now possible to link a button module to an already existing channel. That allows you to create more buttons for the same redstone channel.
   * Redstone transmitters no longer delete their channel when they are broken
@@ -23,7 +24,6 @@
 * Added a new config option to control how much power the endergenic generator can generate. By default this is set to 2 (double from what it did before) to encourage more people from trying this out.
 * Changed an init/shutdown message in RFTools so that people no longer mistakenly think that RFTools causes the 'server to shutdown'
 * The Simple Dialer now also supports 'Dial Once' mode. Hit it with a wrench to toggle modes.
-* Apparently you could also crash RFTools by trying to put a tablet into itself containing a remote module. I already fixed this for non-remote but it was buggy for remote too.
 * Fixed a missing classification as a craftable dimlet for terrain flat
 * Made liquid bedrockium more expensive and rare.
 * Made the WAILA tooltip for the absorber blocks more compact
