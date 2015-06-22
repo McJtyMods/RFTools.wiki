@@ -3,6 +3,10 @@
 * Almost all blocks in this mod can be rotated by using a wrench. Except for the Endergenic Generator which has another wrench functionality.
 * All blocks can be picked up without powerloss, inventory loss and loss of settings by using a wrench while sneaking. This way you can easily pick up a crafter and have it keep its recipes, contents and energy (for example). Only settings that are relevant are remembered. Picking up an RF Monitor for example will not remember which block it was monitoring as that depends on the actual location of the block. You can also simply break the block with a pickaxe and it will also remember the settings and contents.
 
+# Security System:
+
+RFTools comes with a limited security system designed to block people from using the GUI on various blocks. Read more about this system [[here|RFTools Security]].
+
 # Some general items:
 
 * [[RFTools Manual|RFTools Manual]]: a must-have book for in-game descriptions and help
