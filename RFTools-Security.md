@@ -15,9 +15,11 @@ You insert the card you want to configure in the top-left slot and then you can 
 
 The security manager has a small secondary inventory where you can keep your different security cards.
 
+### Assigning Security Settings:
 Once a security card is configured you can right select it on a block to assign that block to this channel. You can only do that if you are the owner of that block. The block will be linked to that security channel.
 If you make changes to the security channel later (in the security manager) these changes will automatically be reflected in all linked blocks.
 
+### General Tips:
 If somehow you lose a security card then you can make a new unlinked one and right select the block for which you want to make a new card (only the owner can do that).
 
 If you want to make a copy of a security card you can place a fresh card into the top right slot of the security manager.
@@ -27,5 +29,7 @@ removing others to a channel.
 
 The owner of a block can always access the GUI regardless of the security settings on that block. An admin can also access the GUI in all cases.
 
-Note that if you press 'shift' you can see the security settings on a block in WAILA.
+Note that if you press 'shift' you can see the security settings on a block in WAILA:
+
+![](http://i.imgur.com/8MXvaXB.png)
 
