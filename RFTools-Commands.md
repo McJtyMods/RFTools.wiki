@@ -30,6 +30,8 @@ Note, many commands in this page are only available in creative or with sufficie
 ## RftCfg: configuration commands
 
  * **/rftcfg buffs \<x\> \<y\>**: set the x,y location on screen for the list of buffs for the environmental controller. If you set these values to -1 this buff bar will not be shown.
+ * **/rftcfg setstyle \[\<style\>\]**: display or set the current list style that is used for various lists in RFTools. The default is 'flat' but you can also set this to 'bevel'. Note that you can also change this style from within the GUI itself using the small 's' button on the right.
+ * **/rftcfg reset**: reset the player preferences to defaults (only for buffs and style).
  * **/rftcfg dimletcfg**: keep a known dimlet in your hand and type this command to get all information you can possibly add to the config related to this dimlet. Handy if you don't know how to blacklist a dimlet.
  * **/rftcfg dumpclasses \[\<code\>\]**: dump classification information for all items in game and how the generic type module would sort them.
 
