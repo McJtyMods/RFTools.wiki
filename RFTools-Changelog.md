@@ -9,7 +9,7 @@
   * The network monitor item gui is now improved
   * Improved layout for the chamber card overview window
 * Security System:
-  * All blocks (when placed down) will automatically be assigned an owner (which a non-admin cannot change). As such ownership does nothing but in combination with a security setting that you can control with security cards and the security manager you can control who has access to the GUI of that block. 
+  * All blocks (when placed down) will automatically be assigned an owner (which a non-admin cannot change). As such ownership does nothing but in combination with a security setting that you can control with security cards and the security manager you can control who has access to the GUI of that block.
   * New security manager block and security cards. Both blacklist and whitelist mode are supported. Changing the security settings on a card automatically updates that security on all machines that are linked to that card.
   * Pressing shift while looking at the WAILA tooltip for a block will show the owner and security info.
 * Storage System:
@@ -25,7 +25,6 @@
   * Fixed single biome controller. It was totally broken.
   * Fixed a missing classification as a craftable dimlet for terrain flat
   * Did an attempt at rebalancing more liquid and material dimlets: liquid bedrockium, refined molten glowstone, molten fairy, molten aridte, molten celenegil, molten enderium, molten obsidian, molten manyullyn, purifying fluid, osmium ore, several project red ores, fluorite ore, and phosphorite.
-
 * Various:
   * Added a new config option to control how much power the endergenic generator can generate. By default this is set to 2 (double from what it did before) to encourage more people from trying this out.
   * Changed an init/shutdown message in RFTools so that people no longer mistakenly think that RFTools causes the 'server to shutdown'
