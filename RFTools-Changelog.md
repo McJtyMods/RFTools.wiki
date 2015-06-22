@@ -24,7 +24,8 @@
 * Dimension related changes:
   * Fixed single biome controller. It was totally broken.
   * Fixed a missing classification as a craftable dimlet for terrain flat
-  * Made liquid bedrockium more expensive and rare.
+  * Did an attempt at rebalancing more liquid and material dimlets: liquid bedrockium, refined molten glowstone, molten fairy, molten aridte, molten celenegil, molten enderium, molten obsidian, molten manyullyn, purifying fluid, osmium ore, several project red ores, fluorite ore, and phosphorite.
+
 * Various:
   * Added a new config option to control how much power the endergenic generator can generate. By default this is set to 2 (double from what it did before) to encourage more people from trying this out.
   * Changed an init/shutdown message in RFTools so that people no longer mistakenly think that RFTools causes the 'server to shutdown'
