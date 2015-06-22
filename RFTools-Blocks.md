@@ -88,6 +88,10 @@ RFTools comes with a limited security system designed to block people from using
  * [[Modules|RFTools Storage Modules]]: the different modules for the storage system
  * [[Remote Storage|RFTools Remote Storage]]: remote storage block
 
+# Builder
+
+ * [[Builder|RFTools Builder]]: Use the Builder to copy, move or swap structures in the world. Even accross dimensions.
+
 # Dimension Builder
 
 * [[Introduction|RFTools Introduction]]: Dimension builder introduction
