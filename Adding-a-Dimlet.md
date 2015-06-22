@@ -11,3 +11,10 @@ You can find out what the name of a certain block is by using the Developers Del
 It is the Block Name that you are interested in. That contains both the name of the mod as well as the name that you should use in the userdimlets.json file.
 
 # Configuring the cost
+
+Typically you probably also want to configure the rarity and cost of these new dimlets. To do that you need to take a note of the 'Unloc Name' you can get from the Developers Delight item. For example for Redstone lamps you want to add something like this to your dimlets.cfg:
+
+![](http://i.imgur.com/gk4ygEa.png)
+
+This will make the redstone lamp dimlet pretty rare and expensive to maintain.
+
