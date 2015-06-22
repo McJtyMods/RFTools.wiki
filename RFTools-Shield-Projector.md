@@ -6,7 +6,7 @@ connected Shield Template Blocks. Then you put a Shield Block next
 to one of these templates and you give it power.
 
 By default there is a maximum of 256 blocks in a single shield. There is
-also a tier 2 shield that can do up to 1024 blocks.
+also a tier 2 shield that can do up to 1024 blocks. The tier 3 shield does more damage and uses more power.
 
 To compose the shield you then need to right click the shield block with
 a wrench. The shield block will compose the shield in the specified shape.
