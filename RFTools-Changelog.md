@@ -1,3 +1,7 @@
+### 3.11 (not yet released):
+* RFTools now has its own villager. You can get unknown dimlets from this guy as well as some chance for good dimlet trades. This villager is only the only way to get structure essences. Note that this villager doesn't (yet) has his own house so that means he will not spawn automatically in a new village. You have to wait until new villagers are born to have a chance of getting him.
+* Added the ability to craft structure dimlets. You can trade with the RFTools villager to get the needed essences for this.
+
 ### 3.10:
 * **GUI Related changes**:
   * Every GUI in RFTools now has a little '?' button next to it. Press that button to open the relevant page from the manual (works even if you don't have the manual).
