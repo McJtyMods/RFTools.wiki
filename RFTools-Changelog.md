@@ -1,6 +1,11 @@
 ### 3.11 (not yet released):
-* RFTools now has its own villager. You can get unknown dimlets from this guy as well as some chance for good dimlet trades. This villager is only the only way to get structure essences. Note that this villager doesn't (yet) has his own house so that means he will not spawn automatically in a new village. You have to wait until new villagers are born to have a chance of getting him.
+* RFTools now has its own villager. You can get unknown dimlets from this guy as well as some chance for good dimlet trades. This villager is only the only way to get structure essences. It also has a trade for dimensional shards. If this villager is causing issues it can be disabled in the config. You can also set the villager ID there in case of conflict.
 * Added the ability to craft structure dimlets. You can trade with the RFTools villager to get the needed essences for this.
+* Fixed a problem with the NEI icons flickering if RFTools displays a tooltip in a GUI.
+* Fixed a problem with the inventory screen module causing chests to flicker.
+* Fixed logic slabs (timer, sequencer, ...) so that they now render with correct lighting.
+* Added some protection against a crash in a very rare case when entering a dimension.
+* Added a safety test to prevent the space chamber item from crashing in case the area contains blocks with no corresponding item.
 
 ### 3.10:
 * **GUI Related changes**:
