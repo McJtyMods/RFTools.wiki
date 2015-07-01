@@ -123,4 +123,6 @@ RFTools comes with a limited security system designed to block people from using
 # Commands and Configuration
 
  * [[Commands|RFTools Commands]]: Commands you can do in the server/client console
- * [[Configuration|RFTools Configuration]]: Configuration tips
+ * [[Builder Configuration|Builder Configuration]]: some information related to configuring the builder.
+ * [[Adding a Dimlet|Adding a Dimlet]]: how to add your own custom material dimlet.
+ * [[Limit RFTools to void dimensions|VoidOnly]]: how to limit RFTools dimension building to void worlds only.
