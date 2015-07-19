@@ -113,6 +113,7 @@ RFTools comes with a limited security system designed to block people from using
     * [[Step By Step (the creative way)|RFTools Step By Step Creative]]: Or you can test out the dimension system in creative and follow these steps.
     * [[Example Dimensions|RFTools Dimensions]]: Here is a list of some useful example worlds that you can try out.
     * [[Dimension Recovery|RFTools Dimension Recovery]]: What to do in case things go horribly wrong and you have lost your dimension(s)?
+    * [[Exporting a Dimension|RFTools Dimension Export]]: Exporting a Dimension to another world.
 
 # Dimlet Construction
 
