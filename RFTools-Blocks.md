@@ -127,3 +127,7 @@ RFTools comes with a limited security system designed to block people from using
  * [[Builder Configuration|Builder Configuration]]: some information related to configuring the builder.
  * [[Adding a Dimlet|Adding a Dimlet]]: how to add your own custom material dimlet.
  * [[Limit RFTools to void dimensions|VoidOnly]]: how to limit RFTools dimension building to void worlds only.
+
+# For Mod Devs
+
+ * [[Dimlet IMC|RFTools Dimlet IMC]]: Blacklisting and reconfiguring dimlets with IMC.
