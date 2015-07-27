@@ -4,6 +4,9 @@
 * Added IMC support so that other mods can blacklist or reconfigure RFTools dimlets.
 * German translation was added by ReneMuetti.
 * New Rouven and Puppeteer dimlets.
+* Added another safety in the crafter to prevent crashes in case a recipe result is null.
+* It is now possible to use the dimension editor to 'clear' all effects and all mobs by adding the 'effect none' or 'mob default' dimlets.
+* Changed the Liquid Monitor so it uses a different front texture when off.
 
 ### 3.11:
 * RFTools now has its own villager. You can get unknown dimlets from this guy as well as some chance for good dimlet trades. This villager is only the only way to get structure essences. It also has a trade for dimensional shards. If this villager is causing issues it can be disabled in the config. You can also set the villager ID there in case of conflict.
