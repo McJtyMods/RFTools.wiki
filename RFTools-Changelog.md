@@ -1,3 +1,10 @@
+### Upcoming 3.20 released (still beta):
+* **IMPORTANT**: This is the first version of RFTools that uses the new McJtyLib jar which has to be downloaded from here: http://minecraft.curseforge.com/mc-mods/233105-mcjtylib/files/2248758/download  RFTools will not work without this dependency.
+* Added the possibility to prevent dimlets from being returned as loot (dimlet houses, villager, researcher, scrambler, ...). You can configure this using 'noloot....'.
+* Added IMC support so that other mods can blacklist or reconfigure RFTools dimlets.
+* German translation was added by ReneMuetti.
+* New Rouven and Puppeteer dimlets.
+
 ### 3.11:
 * RFTools now has its own villager. You can get unknown dimlets from this guy as well as some chance for good dimlet trades. This villager is only the only way to get structure essences. It also has a trade for dimensional shards. If this villager is causing issues it can be disabled in the config. You can also set the villager ID there in case of conflict.
 * Added the ability to craft structure dimlets. You can trade with the RFTools villager to get the needed essences for this.
