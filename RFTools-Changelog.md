@@ -7,6 +7,18 @@
 * Added another safety in the crafter to prevent crashes in case a recipe result is null.
 * It is now possible to use the dimension editor to 'clear' all effects and all mobs by adding the 'effect none' or 'mob default' dimlets.
 * Changed the Liquid Monitor so it uses a different front texture when off.
+* Implemented a new pyramids feature dimlet
+1ce6af0	Today 10:16	McJty	Made the peaceful module even more robust by double checking that the environmental controller really is no longer there and active
+ce3ee9d	Today 9:37	McJty	Added two new effect dimlets: strong mobs and brutal mobs. With brutal mobs all mobs are by default 5 times stronger. With strong mobs all mobs are by default 2 times stronger. These dimlets reduce power consumption slightly.
+33c7929	Today 8:39	McJty	The FireBall dimlet now works correctly
+e4b24d1	Today 8:02	McJty	Merge branch 'master' of https://github.com/McJty/RFTools
+39494ea	Today 6:45	McJty	Worked on the FireBall patreon dimlet. WIP
+24f1f8b	Today 6:12	McJty	Fixed a tooltip for the 'Add' button in the shield projector GUI
+eeb68ae	Today 6:09	McJty	The dialing device now more clearly shows the distinction between the receiver and the dimension name by adding a tooltip. In addition the dimension name will now always be the correct RFTools dimension name. Also moved the coordinate to the tooltip to make room for longer names.
+dbbfa19	Today 5:36	McJty	Fixed the peaceful module for the environmental controller so that it doesn't accidently remove the spawning restrictions. It didn't always prevent mob spawning
+2a21400	Today 5:34	McJty	Fixed the peaceful module for the environmental controller so that it doesn't accidently remove the spawning restrictions. It didn't always prevent mob spawning
+43ff22a	Yesterday 19:34	McJty	Fixed build.gradle and removed all stuff that is in mcjtylib
+41f20eb	Yesterday 12:27	MindlessRanger	Created tr_TR.lang...
 
 ### 3.11:
 * RFTools now has its own villager. You can get unknown dimlets from this guy as well as some chance for good dimlet trades. This villager is only the only way to get structure essences. It also has a trade for dimensional shards. If this villager is causing issues it can be disabled in the config. You can also set the villager ID there in case of conflict.
