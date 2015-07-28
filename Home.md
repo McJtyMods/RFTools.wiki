@@ -40,7 +40,7 @@ Here is an album showing various dimensions that were created using RFTools: [Di
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2229562-rftools
 
 ### Downloads
-**CurseForge**: Click [here](http://minecraft.curseforge.com/mc-mods/224641-rftools/files) to download RFTools from CurseForge. This is the recommended way of downloading RFTools.
+**CurseForge**: Click [here](http://minecraft.curseforge.com/mc-mods/224641-rftools/files) to download RFTools from CurseForge. This is the recommended way of downloading RFTools. Starting with RFTools 3.20 you also need the McJty dependency from [here](http://minecraft.curseforge.com/mc-mods/233105-mcjtylib/files).
 
 **Alternative Downloads**: Click [here](RFTools Downloads) for the alternative downloads. These should only be used when Curse/CurseForge is down or having problems.
 
