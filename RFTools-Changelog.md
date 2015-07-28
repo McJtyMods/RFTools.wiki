@@ -1,4 +1,4 @@
-### Upcoming 3.20 released (still beta):
+### 3.20:
 * **IMPORTANT**: This is the first version of RFTools that uses the new McJtyLib jar which has to be downloaded from here: http://minecraft.curseforge.com/mc-mods/233105-mcjtylib  RFTools will not work without this dependency.
 * Added the possibility to prevent dimlets from being returned as loot (dimlet houses, villager, researcher, scrambler, ...). You can configure this using 'noloot....'.
 * Added IMC support so that other mods can blacklist or reconfigure RFTools dimlets.
