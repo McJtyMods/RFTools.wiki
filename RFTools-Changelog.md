@@ -1,3 +1,8 @@
+### 3.21:
+* RFTools will now give a proper error screen if the right version of McJtyLib could not be found.
+* Updated RFTools to the latest McJtyLib (version 1.1.0). RFTools 3.21 will not work with McJtyLib 1.0.0!
+* Fixed a bug with parsing of the IMC configure_dimlet message. It would fail to parse dimlet names that had more dots in them.
+
 ### 3.20:
 * **IMPORTANT**: This is the first version of RFTools that uses the new McJtyLib jar which has to be downloaded from here: http://minecraft.curseforge.com/mc-mods/233105-mcjtylib  RFTools will not work without this dependency.
 * Added the possibility to prevent dimlets from being returned as loot (dimlet houses, villager, researcher, scrambler, ...). You can configure this using 'noloot....'.
