@@ -1,3 +1,12 @@
+### 3.30:
+* Needs McJtyLib 1.2.0!
+* Major change in this version! New textures for all the blocks. Thanks a lot to MechWarrior99 for creating these. Here are a few samples:
+    * ![](http://i.imgur.com/yapDsWB.png)
+    * ![](http://i.imgur.com/w4nABNv.png)
+    * ![](http://i.imgur.com/dxo4dvf.png)
+* Added setText() LUA command for Computer Craft and Open Computers for the screen controller (equivalent to clear() followed by addText()).
+* Fixed a problem with packet handling which caused the gui style button to crash RFTools. This requires McJtyLib 1.2.0.
+
 ### 3.21:
 * RFTools will now give a proper error screen if the right version of McJtyLib could not be found.
 * Updated RFTools to the latest McJtyLib (version 1.1.0). RFTools 3.21 will not work with McJtyLib 1.0.0!
