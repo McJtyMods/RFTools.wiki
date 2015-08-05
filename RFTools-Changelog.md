@@ -4,6 +4,8 @@
     * ![](http://i.imgur.com/yapDsWB.png)
     * ![](http://i.imgur.com/w4nABNv.png)
     * ![](http://i.imgur.com/dxo4dvf.png)
+    * Note that you can go back to the original textures if you want. I made them available here: http://minecraft.curseforge.com/texture-packs/233587-mcjty-texture-packs/files
+    * Also note that if you use a texture pack like Faithful32 the new textures may not be visible because that texture pack overwrites them. In that case you can manually insert the new textures as an additional resource pack. You can download this resource pack from here: http://minecraft.curseforge.com/texture-packs/233587-mcjty-texture-packs/files
 * Added setText() LUA command for Computer Craft and Open Computers for the screen controller (equivalent to clear() followed by addText()).
 * Fixed a problem with packet handling which caused the gui style button to crash RFTools. This requires McJtyLib 1.2.0.
 
