@@ -1,3 +1,6 @@
+### 3.32:
+* Hot fix for shields. Right clicking them with a wrench would crash servers (single player is fine). Fixed this by no longer checking for ctrl to compose a disconnected shield but instead you have to left click the shield block (don't do this in creative!) for this new functionality. In future releases I will come up with a better mechanic that also works in creative.
+
 ### 3.31:
 * Needs McJtyLib 1.3.0!
 * Fixed a cheaty bug where the crafter would repair or recharge items based on previous recipes that were made with the fully repaired item but then supplied with lower quality/charge items.
