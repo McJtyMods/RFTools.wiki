@@ -1,5 +1,12 @@
+### 3.33:
+* Fixed an exploit with the builder mode in copy for blocks were different meta means a different block and not just a different color.
+* Made the stacksize of dimlets configurable. Default is still 16.
+* Changed ore dictionary dimlet registration so that it will try to find the most expensive entries given by IMC or config to create the final dimlet. This is for situations where there are multiple versions of the same ore in the dictionary and multiple mods assign different rarities/costs to each of these ores. RFTools will then find all the configuration values for that dimlet and pick the most expensive one. If one of the mods blacklists the ore then it will be blacklisted for all.
+* Fixed IMC message blacklisting of dimlets.
+* Worked around a bug in the crafter when crafting fireworks in some situations.
+
 ### 3.32:
-* Hot fix for shields. Right clicking them with a wrench would crash servers (single player is fine). Fixed this by no longer checking for ctrl to compose a disconnected shield but instead you have to left click the shield block (don't do this in creative!) for this new functionality. In future releases I will come up with a better mechanic that also works in creative.
+* Hotfix for shields. Right clicking them with a wrench would crash servers (single player is fine). Fixed this by no longer checking for ctrl to compose a disconnected shield but instead you have to left click the shield block (don't do this in creative!) for this new functionality. In future releases I will come up with a better mechanic that also works in creative.
 
 ### 3.31:
 * Needs McJtyLib 1.3.0!
