@@ -1,3 +1,13 @@
+### 3.34:
+* Blind fix to make sure the no rain dimlet works in all cases because in some situations it doesn't seem to work. I could not reproduce this myself however.
+* Added infused diamond as a new crafting ingredient (only for the new advanced porter right now).
+* New advanced charged porter that supports multiple destinations (4), has a bigger energy capacity and works four times faster.
+* The no animals dimlet works now. No more sheep, cows and pigs should spawn in dimensions with that dimlet.
+* Depend on mcjtylib 1.4.0 to fix a bug with the style button on item gui's.
+* Fixed the RF network monitor giving wrong RF/t values
+* Put the shield projector + shield blocks to the builder blacklist as moving it doesn't work very nicely.
+* Fixed a problem where the matter receiver was configured to need no power. This would cause rftools to crash. Doesn't occur in normal rftools usage.
+
 ### 3.33:
 * Fixed an exploit with the builder mode in copy for blocks were different meta means a different block and not just a different color.
 * Made the stacksize of dimlets configurable. Default is still 16.
