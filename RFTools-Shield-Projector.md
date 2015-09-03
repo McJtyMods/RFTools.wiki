@@ -1,7 +1,7 @@
 # Shield Projector
 
 RFTools implements a 'simple' shield system that can filter mobs, animals,
-players, and items. You start by building the shape of your yield with
+players, and items. You start by building the shape of your shield with
 connected Shield Template Blocks. Then you put a Shield Block next
 to one of these templates and you give it power.
 
