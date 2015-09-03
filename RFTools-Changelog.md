@@ -1,3 +1,8 @@
+### 3.35:
+* Fixed a bug with the 'no rain' and 'no thunder' dimlets on servers. These dimlets would cause crashes on servers (since 3.34). Single player was ok.
+* Fixed invisible shield blocks from still making adjacent non-shield blocks appear darker. Now invisible shield blocks are truely invisible.
+* Fixed a typo in the shield projector GUI.
+
 ### 3.34:
 * Blind fix to make sure the no rain dimlet works in all cases because in some situations it doesn't seem to work. I could not reproduce this myself however.
 * Added infused diamond as a new crafting ingredient (only for the new advanced porter right now).
