@@ -19,6 +19,7 @@
     * Added four debuf modules (blindness, slowness, poison, and weakness) for the environmental controller. These are disabled in the config by default to prevent abuse on servers.
 * Configuration:
     * Implemented a configuration option to disable the debufs you get when you're using the PFG in an unpowered dimension.
+    * Added a config option to clear the filter every time the modular storage GUI is opened (default off).
     * Added configuration options to blacklist dimensions from being usable as sources, destinations or both for teleportation (both the porter as well as the regular teleportation blocks).
     * Made the heights of the modular storage gui configurable.
 * Varia:
