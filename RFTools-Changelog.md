@@ -30,6 +30,7 @@
     * Added an API for RFTools dimensions so that it is now possible to query the remaining power of a dimension from within other mods.
     * It is now possible to hide the teleportation beam on the matter transmitter with a button in the GUI.
     * There are now 3x3 screens:
+    * ![](http://i.imgur.com/0UxvTzN.png)
 
 ### 3.35:
 * Fixed a bug with the 'no rain' and 'no thunder' dimlets on servers. These dimlets would cause crashes on servers (since 3.34). Single player was ok.
