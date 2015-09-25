@@ -9,9 +9,11 @@
     * New types of terrain:
         * Liquid: liquid from bedrock to 127. You automatically get the sheltered spawn platform with this world.
         * Solid: solid from bedrock to 127.
-        * Waves: geometrical wavy terrain
+        * Waves: geometrical wavy terrain:
+        * ![](http://i.imgur.com/56Dlih7.png)
         * Filled Waves: geometrical wavy terrain with the lower parts filled with liquid
-        * Rough: very rough and irregular terrain
+        * Rough: very rough and irregular terrain:
+        * ![](http://i.imgur.com/zBvC1ld.png)
 * Bugfixes:
     * (fixed in mcjtylib 1.51): putting an object in the crafter output slot would essentially void it. It was impossible to get it out again.
     * (fixed in mcjtylib 1.51): RFTools machines can no longer be rotated with gunpowder, gold ingots, wheat, ... Thanks to hilburn for finding this.
