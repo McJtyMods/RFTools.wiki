@@ -1,3 +1,33 @@
+### 3.40:
+* Dimension features:
+    * Two new sky dimlets:
+    * One new patreon dimlet for DarkCorvuz (which also happens to be a sky feature)
+    * The cost of material and liquid modifier for terrain now also depends on the type of terrain. For example, a void world made out of diamond blocks will not be as expensive as a full solid world made out of those blocks.
+    * Rebalanced liquid death dimlet so that it can not generate randomly as the base liquid for a terrain and is also more rare and expensive.
+    * Implemented a configuration option to disable the debufs you get when you're using the PFG in an unpowered dimension.
+    * Added a new 'Feature Clean' dimlet. This will prevent vanilla ores from generating as well as prevent biome decoration (trees, grass, ...). Unfortunatelly this doesn't work for modded oregen.
+    * New types of terrain:
+        * Liquid: liquid from bedrock to 127. You automatically get the sheltered spawn platform with this world.
+        * Solid: solid from bedrock to 127.
+        * Waves: geometrical wavy terrain
+        * Filled Waves: geometrical wavy terrain with the lower parts filled with liquid
+        * Rough: very rough and irregular terrain
+* Bugfixes:
+    * (fixed in mcjtylib 1.51): putting an object in the crafter output slot would essentially void it. It was impossible to get it out again.
+    * (fixed in mcjtylib 1.51): RFTools machines can no longer be rotated with gunpowder, gold ingots, wheat, ... Thanks to hilburn for finding this.
+    * Fixed the simple dialer to protect against the matter transmitter it was connected too being moved or removed.
+    * Removing a remote storage unit from a modular storage block would not unlink the remote storage so that automation (hoppers for example) would continue insert items into it.
+* Environmental controller:
+    * There is now a list of players and you can set the controller to whitelist or blacklist players. That way you can only give certain players the benefits of these buffs.
+    * Added four debuf modules (blindness, slowness, poison, and weakness) for the environmental controller. These are disabled in the config by default to prevent abuse on servers.
+* Configuration:
+    * Added configuration options to blacklist dimensions from being usable as sources, destinations or both for teleportation (both the porter as well as the regular teleportation blocks).
+    * Made the heights of the modular storage gui configurable.
+* Varia:
+    * Added an API for RFTools dimensions so that it is now possible to query the remaining power of a dimension from within other mods.
+    * It is now possible to hide the teleportation beam on the matter transmitter with a button in the GUI.
+    * There are now 3x3 screens:
+
 ### 3.35:
 * Fixed a bug with the 'no rain' and 'no thunder' dimlets on servers. These dimlets would cause crashes on servers (since 3.34). Single player was ok.
 * Fixed invisible shield blocks from still making adjacent non-shield blocks appear darker. Now invisible shield blocks are truely invisible.
