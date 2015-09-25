@@ -2,6 +2,7 @@
 * Dimension features:
     * Two new sky dimlets:
     * One new patreon dimlet for DarkCorvuz (which also happens to be a sky feature)
+    * ![](http://i.imgur.com/GLivBHD.png)
     * The cost of material and liquid modifier for terrain now also depends on the type of terrain. For example, a void world made out of diamond blocks will not be as expensive as a full solid world made out of those blocks.
     * Rebalanced liquid death dimlet so that it can not generate randomly as the base liquid for a terrain and is also more rare and expensive.
     * Implemented a configuration option to disable the debufs you get when you're using the PFG in an unpowered dimension.
