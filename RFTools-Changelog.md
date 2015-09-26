@@ -1,3 +1,6 @@
+### 3.41:
+* Bugfix generating chunks in some situations (Twilight Forest, Highlands, ...). This would crash the game (this bug was introduced in 3.40).
+
 ### 3.40:
 * Dimension features:
     * Two new sky dimlets:
