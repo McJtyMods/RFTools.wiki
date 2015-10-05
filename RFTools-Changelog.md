@@ -1,3 +1,9 @@
+### 3.42:
+* Bug fix with waila compatibility in combination with Deep Resonance. This means RFTools will now require McJtyLib 1.6.0.
+* It is now possible to clear channel of the redstone transmitter and button modules by placing them in the crafting grid.
+* Screen renderer possibly restores GL state better. This might reduce or eliminate the chance of chests flickering when they are near a screen.
+* Fixed a screen multiblock formation bug causing errors with the large 3x3 screens. The top right and bottom left blocks were not created. This was only a problem when using buttons on the screen.
+
 ### 3.41:
 * Bugfix generating chunks in some situations (Twilight Forest, Highlands, ...). This would crash the game (this bug was introduced in 3.40).
 
