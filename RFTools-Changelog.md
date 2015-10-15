@@ -14,6 +14,7 @@
     * Builder speed has doubled.
     * The builder can now also build in water or other 'replacable' blocks.
     * The builder also has support for the new shape cards. In this mode it will be even faster because it knows how to skip empty spaces. It will use items randomly out of a chest that is put on top of it. Note that the 'mode' button in the builder gui will no longer be used if you insert a shape card. The builder is automatically in copy (build) mode.
+    * ![](http://i.imgur.com/STSs8J4.png)
     * The WAILA tooltip of the builder as well as the GUI will now show the y-level where it is currently processing.
 * New Shape Card. This card is used (as described above) for both the shield and the builder. In the (currently really simple) gui you can define the shape as well as the dimension (this is not the radius but the total dimension where the shape will fit in) and the offset relative to where the shield or builder is. The gui of the shape card will also show how many blocks will be used to create the full shape (note that this can be less in reality if your shape intersects world geometry).
 * The block protector can now also protect blocks from being sneak-wrenched (in addition to explosion and harvesting protection).
