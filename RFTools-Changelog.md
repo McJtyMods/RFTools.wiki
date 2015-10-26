@@ -1,13 +1,16 @@
 ### 4.00:
 * User interface rework: this release changes all the user interfaces. Not everything is 100% ready yet but this should already be a huge improvement over the user interfaces you got in earlier versions:
     * The 'style' button (little 's' button at the right of every window) now switches between five different possible button styles.
+    * ![](http://i.imgur.com/8nAEhAC.png)
 * The Builder has been upgraded a lot:
-    * Using 'quarry' versions of the shape cards you can now quarry parts of the world in the specified shape. Most common will be to use a solid box but you can also quarry in the shape of a sphere or torus.
+    * Using 'quarry' versions of the shape cards you can now quarry parts of the world in the specified shape. Most common will be to use a solid box but you can also quarry in the shape of a sphere or torus:
+    * ![](http://i.imgur.com/WWYnYBi.png)
     * There are silk touch and fortune versions of the quarry card. Note that these cost more (RF/t).
     * Amount of RF needer per quarried block also depends on the hardness of the block
     * By default the quarry will replace all quarried materials with dirt (and avoid a block update) for most efficient operations. You can also upgrade a quarry card to one that actually clears the blocks (these quarry cards can be disabled in the config).
     * The quarry cards are fully configurable. You can disable them or reduce their maximum size. The default maximum quarry size is an area of 512x256x512.
-    * The builder can now also build shapes up to 512x256x512.
+    * The builder can now also build shapes up to 512x256x512:
+    * ![](http://i.imgur.com/VKFredC.png)
     * There is a void card that can clear an area without keeping the results.
     * The quarry and builder will now process one chunk at a time and only chunkload that chunk (can also be disabled in config). The builder will not chunkload itself however. So you should put a spot loader next to the builder and the builder itself will take care of chunkloading the chunk where it is currently working.
     * Note that infusing a builder will greatly increase the speed.
