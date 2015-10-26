@@ -1,3 +1,30 @@
+### 4.00:
+* User interface rework: this release changes all the user interfaces. Not everything is 100% ready yet but this should already be a huge improvement over the user interfaces you got in earlier versions:
+    * The 'style' button (little 's' button at the right of every window) now switches between five different possible button styles.
+* The Builder has been upgraded a lot:
+    * Using 'quarry' versions of the shape cards you can now quarry parts of the world in the specified shape. Most common will be to use a solid box but you can also quarry in the shape of a sphere or torus.
+    * There are silk touch and fortune versions of the quarry card. Note that these cost more (RF/t).
+    * Amount of RF needer per quarried block also depends on the hardness of the block
+    * By default the quarry will replace all quarried materials with dirt (and avoid a block update) for most efficient operations. You can also upgrade a quarry card to one that actually clears the blocks (these quarry cards can be disabled in the config).
+    * The quarry cards are fully configurable. You can disable them or reduce their maximum size. The default maximum quarry size is an area of 512x256x512.
+    * The builder can now also build shapes up to 512x256x512.
+    * There is a void card that can clear an area without keeping the results.
+    * The quarry and builder will now process one chunk at a time and only chunkload that chunk (can also be disabled in config). The builder will not chunkload itself however. So you should put a spot loader next to the builder and the builder itself will take care of chunkloading the chunk where it is currently working.
+    * Note that infusing a builder will greatly increase the speed.
+    * Made sure that items that have subtypes cannot be rotated by the mover. This prevents the builder changing blocks into other things when rotating.
+    * When making the support blocks for a solid shape for within the builder the non-solid version will be made to prevent the creation of a huge amount of support blocks for huge constructions.
+    * The tooltips on shape and space card now shows the RF/tick
+    * The mode, anchor and rotation buttons on the builder gui are only enabled when needed
+    * Fixed a bug where right clicking a huge blob of support blocks would cause a stack overflow
+    * The builder will now check (before moving or swapping) if a player is allowed to move a certain block
+    * Blacklisted end portal frames and bedrock
+    * Fixed a bug where switching anchor wouldn't correctly update the support box
+    * Fixed a bug introduced in 3.50 where removing a space chamber card from the builder would cause a client side crash
+* Other changes:
+    * Fixed duping on multiplayer when one player is opening a blocks inventory while the other breaks that machine. Then first player can still take out items
+    * The 'Check' button on the dialer will now automatically clean up all invalid destinations if you use it on an invalid destination
+    * Fixed a problem where the unknown dimlet chest loot would be readded when reloading the world creating more and more dimlets in chests. This same fix also makes sure that MineTweaker users can now change the unknown dimlet loot from within MineTweaker
+
 ### 3.50:
 * Shield changes:
     * Rewrote the shield template block finding algorithm so that it is no longer recursive. That avoids stack overflow situations in some rare cases. Note that if you have a shield that can't compose all template blocks around it then the shape of what it can compose will now be different.
