@@ -1,5 +1,6 @@
 ### 4.00:
-* User interface rework: this release changes all the user interfaces. Not everything is 100% ready yet but this should already be a huge improvement over the user interfaces you got in earlier versions:
+* Depends on McJtyLib 1.7.0
+* Big user interface rework: this release changes all the user interfaces. Not everything is 100% ready yet but this should already be a huge improvement over the user interfaces you got in earlier versions:
     * The 'style' button (little 's' button at the right of every window) now switches between five different possible button styles.
     * ![](http://i.imgur.com/8nAEhAC.png)
 * The Builder has been upgraded a lot:
