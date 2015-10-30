@@ -1,3 +1,10 @@
+### 4.01:
+* Added the TomWolf patreon dimlet. Remember that you can support me on Patreon (patreon.com/McJty) and get your own personalized cosmetic dimlet that way.
+* The shape card item can now enable block voiding for the quarry for some common blocks you might want to void (stone, cobblestone, sand, dirt, gravel and netherrack). It also supports ore dictionary in case you have such blocks ore dictionaried to other similar blocks.
+* The quarry will now skip tile entities instead of destroying them.
+* Fixed a crash bug when the builder was given a redstone signal and it had no card in it.
+* Implemented a new owner dimlet. When owner dimlets are enabled in the config (they are disabled by default) you need one of them to create a dimension tab. Extracting that tab when the dimension is not created yet will give back the owner dimlet. However extracting the tab when the dimension is created will not. This way players can only make as many dimensions as they have owner dimlets. This feature can help for server owners who want to give the players the ability to create a number of dimensions. Just include one or more of these owner dimlets in the players starting package.
+
 ### 4.00:
 * Depends on McJtyLib 1.7.0
 * Big user interface rework: this release changes all the user interfaces. Not everything is 100% ready yet but this should already be a huge improvement over the user interfaces you got in earlier versions:
