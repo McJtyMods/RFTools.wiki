@@ -1,4 +1,4 @@
-### 4.10 (upcoming version):
+### 4.10:
 * Dimension related changes:
     * Added cloud color dimlets to customize the color of the clouds.
     * It is now possible to make the ender dragon syringe again so you can make your ender dragon spawner or make a dimension where ender dragons fly around freely.
