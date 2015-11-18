@@ -1,3 +1,6 @@
+### 4.11:
+* Fixed a problem with the Open Computers driver initialization being in the wrong phase which caused MC to crash if OC was in the mod list.
+
 ### 4.10:
 * Dimension related changes:
     * Added cloud color dimlets to customize the color of the clouds.
