@@ -19,8 +19,13 @@
     * Fixed the tablet + storage item recipe so it works everywhere in the crafting grid.
     * The cycle button on the tablet is visible again
     * Fixed the remote storage crashing when the player manages to scroll selected item to an empty slot before that the gui of the remote storage actually opens.
+* OpenComputers/ComputerCraft:
+    * Added support for OC/CC for the environmental controller as well as the block protector.
+    * Added new 'getScan' method for the builder with which you can see where the builder is currently operating.
+    * All blocks in RFTools that support OC will now have an additional tab in NEI showing all the methods you can use.
 * Varia:
     * All rftools machines that support redstone input are now connectable to an insulated redstone conduit from EnderIO (with strong power set)
+    * Fixed a bug where the environmental controller would ignore the blacklist/whitelist setting. It was essentially hardcoded on blacklist
 
 ### 4.01:
 * Added the TomWolf patreon dimlet. Remember that you can support me on Patreon (patreon.com/McJty) and get your own personalized cosmetic dimlet that way.
