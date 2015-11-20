@@ -8,9 +8,6 @@ A: Sometimes it happens that there is a problem with the spawn platform. I have 
 
 A: Recently a non-cheaty solution has been added. With the Dimension Editor you can send over a fully charged matter receiver. It will try to find a good spot for it and then you can dial to that.
 
-## Q: I create a lot of dimensions and can't log in to the game anymore?
-A: The current version of Minecraft/Forge has a limitation where the dimension stored in the login packet (what you need to connect back to a world) only has one byte for the dimension number. That means that you cannot go beyond dimension ID 128. Later versions of Forge reportedly fix this issue but I have not tried that yet and if this works well with RFTools. But for now avoid making too many dimensions or use the /rftdim safedel command to remove dimensions you no longer need and reuse them.
-
 ## Q: How do I make a good mining dimension?
 A: There are some dimension examples [[here|RFTools-Dimensions]].
 
@@ -38,8 +35,8 @@ A: Some dimensions can be really power hungry. The best way to reduce power usag
 ## Q: My dimension is consuming power even when I'm not in them and nothing is happening there?
 A: That is normal. In order for a dimension to stop consuming power if it is not loaded you have to make an Activity Probe block and put that in your dimension.
 
-## Q: My dimension has run out of power but it is still chunkloaded and my machines still work.
-A: Unfortunately I do not yet know a way to fully disable a dimension once power runs out. RFTools will kill all players there but machines will keep on running. Exploit this 'feature' while you still can :-)
-
 ## Q: All these unused dimensions are bogging down my server because RFTools has to constantly update power in them!
 A: This is not the case. The current power level for every dimension is not stored in the dimension itself. RFTools does not have to load the dimension in order to decrease power in it. Power handling for *all* dimensions at once happens twice per second (10 ticks) and for all dimensions at once without loading those dimensions. So if you are not using a dimension (and there are no chunkloaders in it) then that dimension will only take up hard drive space. Nothing more.
+
+## Q: I am a server admin. What can I do to manage dimensions created by players?
+A: Check out this page: [[RFTools on Servers|RFTools Servers]]
