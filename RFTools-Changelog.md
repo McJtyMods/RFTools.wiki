@@ -1,3 +1,12 @@
+### 4.12:
+* Warning! In McJtyLib 1.7.1 and older there was a bug where the wrong UUID was stored with every machine (to represent the owner). In 1.8.0 this is now fixed but to get the correct owner you will have to replace your blocks (i.e. simply pick them up with a wrench or pickaxe and then place them down again). You don't have to do this unless you depend on the security system or want to use the new dimension tracking feature (in which case you should do it for the dimension builders you own).
+* New Dimension Ownership tracking. This is based on the ownership tracking that was already present for RFTools machines. Check out [[RFTools on Servers|RFTools Servers]] for more information on this new feature and how you as a server admin can configure RFTools to help you manage your dimensions.
+* The /rftdim safedel command will now also delete the DIM<id> folder from disk. So it is no longer needed to manually delete this later. If you have problems with this feature then let me know and you can temporarily disable it in the config.
+* If you enable this in the config /rftdim safedel can also be used by players for their own dimensions.
+* New /rftdim setowner command to set the owner of a dimension.
+* It is now possible to limit the number of dimensions a player can make. This only works if dimensions are properly tracked (see above).
+* Rebalanced instability ore dimlet to be VERY rare and also not generated randomly in worlds.
+
 ### 4.11:
 * Fixed a problem with the Open Computers driver initialization being in the wrong phase which caused MC to crash if OC was in the mod list.
 
