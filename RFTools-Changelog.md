@@ -1,8 +1,8 @@
 ### 4.13:
 * Fixed the localized name of the Weather dimlet type controller
 * Sending over TNT to a dimension with the dimension editor will destroy it. This feature is disabled by default (editorCanDeleteDimensions flag) and only works on dimensions owned by the same player as the one who owns the dimension editor:
-* The dimension builder will now also check if the player can make new dimensions at the end of the dimension creation phase and not only at the beginning. That way the player cannot circumvent this check by starting multiple dimension builds at once (which would work because the dimension builder only checked at the beginning)
 * ![](http://i.imgur.com/hg2a994.png)
+* The dimension builder will now also check if the player can make new dimensions at the end of the dimension creation phase and not only at the beginning. That way the player cannot circumvent this check by starting multiple dimension builds at once (which would work because the dimension builder only checked at the beginning)
 * Attempt at rebalancing a bunch of dimlets
 * Added Brazilian translation from nexushp
 * Glease updated Chinese translations
