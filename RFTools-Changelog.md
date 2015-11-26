@@ -1,3 +1,13 @@
+### 4.13:
+* Fixed the localized name of the Weather dimlet type controller
+* Sending over TNT to a dimension with the dimension editor will destroy it. This feature is disabled by default (editorCanDeleteDimensions flag) and only works on dimensions owned by the same player as the one who owns the dimension editor:
+* The dimension builder will now also check if the player can make new dimensions at the end of the dimension creation phase and not only at the beginning. That way the player cannot circumvent this check by starting multiple dimension builds at once (which would work because the dimension builder only checked at the beginning)
+* ![](http://i.imgur.com/hg2a994.png)
+* Attempt at rebalancing a bunch of dimlets
+* Added Brazilian translation from nexushp
+* Glease updated Chinese translations
+* The clearing fortune quarry card would not actually do fortune (the non-clearing one worked fine). Thanks to OneEyeMaker for finding this and proposing a fix
+
 ### 4.12:
 * Warning! In McJtyLib 1.7.1 and older there was a bug where the wrong UUID was stored with every machine (to represent the owner). In 1.8.0 this is now fixed but to get the correct owner you will have to replace your blocks (i.e. simply pick them up with a wrench or pickaxe and then place them down again). You don't have to do this unless you depend on the security system or want to use the new dimension tracking feature (in which case you should do it for the dimension builders you own).
 * New Dimension Ownership tracking. This is based on the ownership tracking that was already present for RFTools machines. Check out [[RFTools on Servers|RFTools Servers]] for more information on this new feature and how you as a server admin can configure RFTools to help you manage your dimensions.
