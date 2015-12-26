@@ -73,6 +73,7 @@ Starting with 4.13 the Dimension Editor can also destroy dimensions. This featur
 
 `    B:editorCanDeleteDimensions=true
 `
+
 `    B:playerCanDeleteDimensions=true
 `
 
