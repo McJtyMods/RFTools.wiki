@@ -72,6 +72,7 @@ Note that the /rftdim safedel command will check that there are no other players
 Starting with 4.13 the Dimension Editor can also destroy dimensions. This feature is disabled by default because it can be dangerous. Enable it by setting:
 
 `    B:editorCanDeleteDimensions=true
+     B:playerCanDeleteDimensions=true
 `
 
 This can only be done by a dimension editor that has the same owner as the dimension. To do this you put in a block of TNT and send it over to a realized dimension tab. This method has the advantage that the dimension tab immediatelly becomes an unrealized tab and can be reused (extract dimensions or put it back in the dimension builder for another dimension with same features but other random possibilities).
