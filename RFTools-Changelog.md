@@ -1,3 +1,15 @@
+### 4.20:
+* RFTools requires McJtyLib 1.8.1
+* Added more color options for screen modules (for example black is now possible)
+* It is now possible to go back and forth in all cycle buttons by pressing shift when clicking the button. That way you don't have to click the button a lot if you accidentally went past the option that you wanted. This works for color choices as well as normal choice labels (like the shape cycle button in the shape card)
+* Slightly decreased the horizontal dimensions of the teleportation beam so it doesn't interact with adjacent blocks
+* Optimized the shield generator a lot. The blocks are now stored in a more efficient format which means that it needs less memory as well as reduce the likelyhood of overflowing network packets
+* Work around a possible concurrent modification exception when fetching all recipes in the crafter
+* Fixed 1 pixel wrong offset for the crafter input slots
+* The crafter now has the ability to 'remember' the inventory (internal/external) slots to restrict what can go where. If you press the new 'R' button (remember) then it will make a ghost copy of all items currently in the internal and external inventories. From that point on it is not possible to put any other item at that slot. This way you can configure the crafter inventories in such a way that the crafting of one recipe will no longer overwhelm the slots for another recipe:
+    * ![](http://i.imgur.com/kaD88XP.png)
+* Hexicube contributed a patch that allows you to configure a variable (tick-cost based) cost for the Phased Field Generator
+
 ### 4.13:
 * Fixed the localized name of the Weather dimlet type controller
 * Sending over TNT to a dimension with the dimension editor will destroy it. This feature is disabled by default (editorCanDeleteDimensions flag) and only works on dimensions owned by the same player as the one who owns the dimension editor:
