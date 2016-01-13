@@ -1,4 +1,4 @@
-### 4.20beta6:
+### 4.20beta8:
 * Fixed the rendering of the screen item so it no longer causes the screen to darken inside JEI.
 * Fixed the modular storage so that you can actually take out items.
 * Work on Modular Storage block rendering (the front cover). It should now be completely correct
