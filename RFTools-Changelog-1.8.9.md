@@ -1,3 +1,19 @@
+### 4.20beta11:
+* Added forgotten recipes for the manual and smart wrench
+* Fixed model and textures for machine frame and block
+* Added API for teleportation system meant for the RFTools Dimensions addon
+* The screen now correctly restores OpenGL state (meaning water no longer turns dark and some chests no longer turn inside-out)
+* Fixed tooltips for items in the modular storage block GUI
+* Dimensional ore now comes in three variations: normal, nether, and end.
+* Dimensional Shards are now part of RFTools. If RFTools Dimensions is not present then a hard crafting recipe is enabled by default and the shard ores will spawn in the nether and the end. If RFTools Dimensions is present this does not happen unless you configure it.
+* By default RFTools will perform retrogen on the dimensional shard ore. This can be disabled if needed.
+* Renamed main.cfg -> rftools.cfg
+* Ported the Machine Infuser from 1.7.10
+* The coal generator is now infusable and if fully infused will produce twice as much power (120 RF/tick) and last 50% longer on the same coal.
+* The coal generator WAILA tooltip now shows how much power is generated.
+* The screen WAILA tooltip is less verbose and now only shows [NOT CONNECTED] and/or [NO POWER] if something is wrong.
+* Added the creative only shard wand to fully infuse a machine.
+
 ### 4.20beta8:
 * Fixed the rendering of the screen item so it no longer causes the screen to darken inside JEI.
 * Fixed the modular storage so that you can actually take out items.
