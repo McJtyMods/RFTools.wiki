@@ -1,3 +1,7 @@
+### 4.20beta13:
+* Ported the dimension monitor item
+* Ported the activity probe
+
 ### 4.20beta11:
 * First version of the dimension system. Here is what works:
   * The basic craftable dimlets are available. No other dimlet is available
