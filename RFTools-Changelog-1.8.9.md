@@ -1,3 +1,9 @@
+### 4.20beta12:
+* Fixed a problem that the storage and filter slots were no longer accessible except with shift-click
+* Fixed scaling of many models in rftools when holding them in your hand (3rd person view)
+* The buttons to navigate in the manual work again
+* Fixed a crash that sometimes occured when someone was standing on the matter transmitter
+
 ### 4.20beta11:
 * Added forgotten recipes for the manual and smart wrench
 * Fixed model and textures for machine frame and block
