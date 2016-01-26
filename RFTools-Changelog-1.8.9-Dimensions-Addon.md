@@ -1,3 +1,21 @@
+### 4.20beta? (upcoming):
+* IMPORTANT! RFTools dimensions are now named 'RFTOOLS<id>' instead of 'DIM<id>'! If you want to keep using your old dimensions then don't forget to rename the folders!
+* The Dimlet Workbench is back. For now only for material and liquid dimlets. It works similar to the old 1.7.10 workbench but now has the additional feature of a searchable dimlet list. Double clicking on a dimlet in that list will cause the gui to try to find the right parts for that dimlet and insert them in the right slots.
+* The material and liquid absorbers are back.
+* Implemented a new dimlet rule system (json) with greatly enhanced configurability. (todo expand this...)
+  * Rules are automatically synced from server to client so that the client always exactly knows the configuration values of the dimlets on the server (in contrast with 1.7.10).
+* Added rules for Thaumcraft, Tinkers Construct, BiomesOPlenty and Buildcraft.
+* The commands /rftdim safedel and setowner are back.
+* Some debugging commands (/rftdbg) to help with configuring dimlets.
+* Mob features work again and can now randomly be generated in dimensions.
+* Biomes are now randomly selected as well.
+* The 'The End' biome dimlet is very rare and by default not spawnable.
+* In dimlet dungeons (rftools dimensions) you can now find dimlet parts and even dimlets. If you don't want these dimlets to be found there you can disable this in the config so that the player *has* to create every dimlet.
+* Many cleanups in the code.
+* The sky renderer for dimensions now uses the state manager as it should
+* Fixed a few models which were way too big in 3rd person view.
+* Buttons in the manual work again.
+
 ### 4.20beta13:
 * Ported the dimension monitor item
 * Ported the activity probe
