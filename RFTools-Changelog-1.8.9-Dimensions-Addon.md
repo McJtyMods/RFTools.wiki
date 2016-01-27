@@ -22,7 +22,7 @@
 * The 'The End' biome dimlet is very rare and by default not spawnable.
 * In dimlet dungeons (rftools dimensions) you can now find dimlet parts and even dimlets. If you don't want these dimlets to be found there you can disable this in the config so that the player *has* to create every dimlet.
 * Many cleanups in the code.
-* The sky renderer for dimensions now uses the state manager as it should
+* The sky renderer for dimensions now uses the state manager as it should. This can fix some weird rendering glitches in those dimensions
 * Fixed a few models which were way too big in 3rd person view.
 * Buttons in the manual work again.
 
