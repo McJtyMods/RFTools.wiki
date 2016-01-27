@@ -1,3 +1,7 @@
+### 4.20beta14:
+* Added /rfttp tp and list commands
+* Added a new method to remove all destinations from a dimension
+
 ### 4.20beta12:
 * Fixed a problem that the storage and filter slots were no longer accessible except with shift-click
 * Fixed scaling of many models in rftools when holding them in your hand (3rd person view)
