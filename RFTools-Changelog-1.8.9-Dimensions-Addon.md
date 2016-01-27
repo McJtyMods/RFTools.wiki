@@ -1,11 +1,12 @@
 ### 4.20beta? (upcoming):
 * IMPORTANT! RFTools dimensions are now named 'RFTOOLS<id>' instead of 'DIM<id>'! If you want to keep using your old dimensions then don't forget to rename the folders!
-* The Dimlet Workbench is back. For now only for terrain, biome, material and liquid dimlets. It works similar to the old 1.7.10 workbench but now has the additional feature of a searchable dimlet list
+* The Dimlet Workbench is back. For now only for feature, terrain, biome, material and liquid dimlets. It works similar to the old 1.7.10 workbench but now has the additional feature of a searchable dimlet list
   * ![](http://i.imgur.com/8a3y0Jm.jpg)
   * Double clicking on a dimlet in that list will cause the gui to try to find the right parts for that dimlet and insert them in the right slots. This works from the internal inventory as well as the player inventory.
   * The tooltip in the list shows all the needed parts.
 * The biome, material and liquid absorbers are back.
 * Implemented a terrain absorber with which you can extract the essence of the terrain out of the current dimension. For for overworld this is 'normal' terrain. For the end this is 'island'. For the nether this is 'cavern'. For RFTools dimensions this will be the current terrain of that dimension.
+* Implemented a feature absorber with which you can extract a random feature essence out of the current RFTools dimension. This block does nothing outside RFTools dimensions and can only extract a feature that is actually present in that dimension. The block only shows what feature it extracted when it is done extracting.
 * Implemented a new dimlet rule system (json) with greatly enhanced configurability:
   * ![](http://i.imgur.com/se2nP4g.png)
   * Rules are evaluated from top to bottom.
