@@ -19,6 +19,7 @@
   * By default material dimlets are blacklisted unless specifically included in a previous rule
   * Liquid dimlets are allowed for any liquid but with a high rarity and cost to make sure things are not too strong.
   * Mob dimlets are possible by default but unless otherwise specified they are excluded from random worldgen. That is to avoid mobs that are not supposed to spawn like that (like turrets, robots, ...)
+  * The 'The End' biome dimlet is very rare and by default not spawnable.
   * Added hopefully sensible rules for mobs, materials, liquids, and biomes from Thaumcraft, Tinkers Construct, BiomesOPlenty and Buildcraft.
   * Added a new api (IDimletConfigurationManager) which is available through IMC (FMLInterModComms.sendFunctionMessage("rftoolsdim", "getDimletConfigurationManager", "<whatever>.YourClass$GetDimletConfigurationManager")) by which external mods can reconfigure dimlets. These rules are added before any other rules added by the user and RFTools Dimensions itself
 * Various new and ported commands:
@@ -31,15 +32,16 @@
   * /rftdb listblocks to list all possible material dimlets (including dimlets that are blacklisted with the current rules). If you have a lot of mods in your modpack this can be a HUGE list. Be prepared. The output goes to the log
   * /rftdb listliquids to list all possible liquid dimlets (including blacklisted dimlets)
   * /rftdb listmobs to list all possible mob dimlets (including blacklist dimlets)
-* Mob features work again and can now randomly be generated in dimensions.
-* Biomes are now randomly selected as well.
-* The 'The End' biome dimlet is very rare and by default not spawnable.
-* In dimlet dungeons (rftools dimensions) you can now find dimlet parts and even dimlets. If you don't want these dimlets to be found there you can disable this in the config so that the player *has* to create every dimlet.
-* The sky renderer for dimensions now uses the state manager as it should. This can fix some weird rendering glitches in those dimensions
-* The filtered biome controller should work again
-* Fixed a few models which were way too big in 3rd person view.
-* Buttons in the manual work again.
-* Many cleanups in the code
+* Dimension Generation:
+  * Mob features work again and can now randomly be generated in dimensions.
+  * Biomes are now randomly selected as well.
+  * The filtered biome controller should work again
+  * In dimlet dungeons (rftools dimensions) you can now find dimlet parts and even dimlets. If you don't want these dimlets to be found there you can disable this in the config so that the player *has* to create every dimlet.
+  * The sky renderer for dimensions now uses the state manager as it should. This can fix some weird rendering glitches in those dimensions
+* Various:
+  * Fixed a few models which were way too big in 3rd person view.
+  * Buttons in the manual work again.
+  * Many cleanups in the code
 
 ### 4.20beta13:
 * Ported the dimension monitor item
