@@ -20,6 +20,7 @@
   * Liquid dimlets are allowed for any liquid but with a high rarity and cost to make sure things are not too strong.
   * Mob dimlets are possible by default but unless otherwise specified they are excluded from random worldgen. That is to avoid mobs that are not supposed to spawn like that (like turrets, robots, ...)
   * Added hopefully sensible rules for mobs, materials, liquids, and biomes from Thaumcraft, Tinkers Construct, BiomesOPlenty and Buildcraft.
+  * Added a new api (IDimletConfigurationManager) which is available through IMC (FMLInterModComms.sendFunctionMessage("rftoolsdim", "getDimletConfigurationManager", "<whatever>.YourClass$GetDimletConfigurationManager")) by which external mods can reconfigure dimlets. These rules are added before any other rules added by the user and RFTools Dimensions itself
 * Various new and ported commands:
   * /rftdim safedel to safely delete a dimension
   * /rftdim setowner to change the owner of a dimension
