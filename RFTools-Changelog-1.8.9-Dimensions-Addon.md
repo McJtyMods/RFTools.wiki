@@ -9,14 +9,24 @@
 * Implemented a new dimlet rule system (json) with greatly enhanced configurability:
   * Rules are evaluated from top to bottom.
   * Rules can filter based on dimlet type (material, liquid, biome, ...), dimlet name (lava, stone, The End, Wither, ...), mod name, blockstate properties (for material dimlets), metadata as well as some other block properties like if it has a tile entity, if it is a solid block and so on. Wildcards are supported for the name of the dimlet and you can use a list.
-  * Every rule results in a setting. This setting can contain things like creation cost, maintenance cost, if the dimlet is available for worldgen, if the dimlet is available as a dimlet (if both are false the dimlet is essentially blacklisted).
+  * Every rule results in a setting. This setting can contain things like rarity, creation cost, maintenance cost, if the dimlet is available for worldgen, if the dimlet is available as a dimlet (if both are false the dimlet is essentially blacklisted).
   * Settings can be partial. If they are then the system will continue evaluating further matching rules until a complete setting object is generated for a given dimlet.
   * Rules are automatically generated from a set of default rules included with RFTools Dimensions. A specific marker is provided. All rules before this marker are left alone when Minecraft starts. You can put your own custom rules there. All rules after this marker are always reset to the default rules. That way you can be sure that when you update RFTools you will get updated rules without destroying your own rules. If you want to completely override the RFTools default rules you can also remove the marker line.
   * Rules are automatically synced from server to client so that the client always exactly knows the configuration values of the dimlets on the server (in contrast with 1.7.10).
-  * RFTools Dimensions tries every possible block/blockstate combination, every possible (placable) fluid, every biome and so on. That means that potentially a huge number of dimlets can be generated if the rules are not properly defined. By default material dimlets are blacklisted unless specifically included in a previous rule. Liquid dimlets are allowed for any liquid but with a high rarity and cost to make sure things are not too strong.
-  * Added hopefully sensible rules for Thaumcraft, Tinkers Construct, BiomesOPlenty and Buildcraft.
-* The commands /rftdim safedel and setowner are back.
-* Some debugging commands (/rftdbg) to help with configuring dimlets.
+  * RFTools Dimensions tries every possible block/blockstate combination, every possible (placable) fluid, every biome and so on. That means that potentially a huge number of dimlets can be generated if the rules are not properly defined
+  * By default material dimlets are blacklisted unless specifically included in a previous rule
+  * Liquid dimlets are allowed for any liquid but with a high rarity and cost to make sure things are not too strong.
+  * Mob dimlets are possible by default but unless otherwise specified they are excluded from random worldgen. That is to avoid mobs that are not supposed to spawn like that (like turrets, robots, ...)
+  * Added hopefully sensible rules for mobs, materials, liquids, and biomes from Thaumcraft, Tinkers Construct, BiomesOPlenty and Buildcraft.
+* Various new and ported commands:
+  * /rftdim safedel to safely delete a dimension
+  * /rftdim setowner to change the owner of a dimension
+  * /rftdb testdimlet to show the settings of a dimlet
+  * /rftdb createdimlet to create any dimlet (arguments: <type> <name>)
+  * /rftdb listdimlets to list all possible dimlets (excluding blacklisted dimlets)
+  * /rftdb listblocks to list all possible material dimlets (including dimlets that are blacklisted with the current rules). If you have a lot of mods in your modpack this can be a HUGE list. Be prepared. The output goes to the log
+  * /rftdb listliquids to list all possible liquid dimlets (including blacklisted dimlets)
+  * /rftdb listmobs to list all possible mob dimlets (including blacklist dimlets)
 * Mob features work again and can now randomly be generated in dimensions.
 * Biomes are now randomly selected as well.
 * The 'The End' biome dimlet is very rare and by default not spawnable.
