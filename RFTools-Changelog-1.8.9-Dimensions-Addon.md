@@ -22,6 +22,7 @@
 * Various new and ported commands:
   * /rftdim safedel to safely delete a dimension
   * /rftdim setowner to change the owner of a dimension
+  * /rftdim createtab to recreate a dimension tab for a given dimension
   * /rftdb testdimlet to show the settings of a dimlet
   * /rftdb createdimlet to create any dimlet (arguments: <type> <name>)
   * /rftdb listdimlets to list all possible dimlets (excluding blacklisted dimlets)
