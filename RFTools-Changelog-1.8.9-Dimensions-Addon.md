@@ -1,8 +1,8 @@
 ### 4.20beta? (upcoming):
 * IMPORTANT! RFTools dimensions are now named 'RFTOOLS<id>' instead of 'DIM<id>'! If you want to keep using your old dimensions then don't forget to rename the folders!
-* The Dimlet Workbench is back. For now only for material and liquid dimlets. It works similar to the old 1.7.10 workbench but now has the additional feature of a searchable dimlet list. Double clicking on a dimlet in that list will cause the gui to try to find the right parts for that dimlet and insert them in the right slots.
+* The Dimlet Workbench is back. For now only for biome, material and liquid dimlets. It works similar to the old 1.7.10 workbench but now has the additional feature of a searchable dimlet list. Double clicking on a dimlet in that list will cause the gui to try to find the right parts for that dimlet and insert them in the right slots.
   * ![](http://i.imgur.com/8a3y0Jm.jpg)
-* The material and liquid absorbers are back.
+* The biome, material and liquid absorbers are back.
 * Implemented a new dimlet rule system (json) with greatly enhanced configurability. (todo expand this...)
   * Rules are automatically synced from server to client so that the client always exactly knows the configuration values of the dimlets on the server (in contrast with 1.7.10).
 * Added rules for Thaumcraft, Tinkers Construct, BiomesOPlenty and Buildcraft.
