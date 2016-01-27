@@ -6,7 +6,12 @@
   * The tooltip in the list shows all the needed parts.
 * The biome, material and liquid absorbers are back.
 * Implemented a terrain absorber with which you can extract the essence of the terrain out of the current dimension. For for overworld this is 'normal' terrain. For the end this is 'island'. For the nether this is 'cavern'. For RFTools dimensions this will be the current terrain of that dimension.
-* Implemented a new dimlet rule system (json) with greatly enhanced configurability. (todo expand this...)
+* Implemented a new dimlet rule system (json) with greatly enhanced configurability:
+  * Rules are evaluated from top to bottom.
+  * Rules can filter based on dimlet type (material, liquid, biome, ...), dimlet name (lava, stone, The End, Wither, ...), mod name, blockstate properties (for material dimlets), metadata as well as some other block properties like if it has a tile entity, if it is a solid block and so on. Wildcrads are supported for the name of the dimlet and you can use a list.
+  * Every rule results in a setting. This setting can contain things like creation cost, maintenance cost, if the dimlet is available for worldgen, if the dimlet is available as a dimlet (if both are false the dimlet is essentially blacklisted).
+  * Settings can be partial. If they are then the system will continue evaluating further matching rules until a complete setting object is generated for a given dimlet.
+  * Rules are automatically generated from a set of default rules included with RFTools Dimensions. A specific marker is provided. All rules before this marker are left alone when Minecraft starts. You can put your own custom rules there. Are rules after this marker are always reset to the default rules. That way you can be sure that when you update RFTools you will get updated rules without destroying your own rules. If you want to completely override the RFTools default rules you can also remove the marker line.
   * Rules are automatically synced from server to client so that the client always exactly knows the configuration values of the dimlets on the server (in contrast with 1.7.10).
 * Added rules for Thaumcraft, Tinkers Construct, BiomesOPlenty and Buildcraft.
 * The commands /rftdim safedel and setowner are back.
