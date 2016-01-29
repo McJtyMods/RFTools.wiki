@@ -1,3 +1,8 @@
+### 4.21:
+* Fixed a possible bug with silk harvest quarry trying to inject itemstacks with an invalid item
+* Possibly fixed chunkloading related crashes in the RFTools builder
+* When cleaning up dimensions added a null check to prevent a weird crash in weird circumstances
+
 ### 4.20:
 * RFTools requires McJtyLib 1.8.1
 * Added more color options for screen modules (for example black is now possible)
