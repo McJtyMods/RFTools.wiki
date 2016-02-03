@@ -1,4 +1,4 @@
-### 4.21beta? (upcoming):
+### 4.21beta18:
 * Some fixes for early versions of JEI (newer version should be fine)
 * Worked around a problem with some fluids not having a valid name. This could cause crashes in the creative inventory
 * Added an API to access dimension information.
