@@ -1,3 +1,6 @@
+### 4.21beta16:
+* Forgot the crafting recipes for the shape cards
+
 ### 4.21beta15:
 * Ported the builder with almost all functionality from 1.7.10 to 1.8.9. The only thing not working is rotation. Normal move/swap/copy/quarry/void/build should all work.
 * Added a new powercell. This is both an energy storage solution as well as a way to 'teleport' RF power to other locations (with a small cost associated to that).
