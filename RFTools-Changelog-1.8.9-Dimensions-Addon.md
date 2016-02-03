@@ -1,3 +1,8 @@
+### 4.21beta? (upcoming):
+* Some fixes for early versions of JEI (newer version should be fine)
+* Worked around a problem with some fluids not having a valid name. This could cause crashes in the creative inventory
+* Added an API to access dimension information.
+
 ### 4.20beta15:
 * IMPORTANT! RFTools dimensions are now named 'RFTOOLS<id>' instead of 'DIM<id>'! If you want to keep using your old dimensions then don't forget to rename the folders!
 * The Dimlet Workbench is back. For now only for feature, terrain, biome, material and liquid dimlets. It works similar to the old 1.7.10 workbench but now has the additional feature of a searchable dimlet list
