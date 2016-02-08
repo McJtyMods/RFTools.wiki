@@ -1,6 +1,7 @@
 ### 4.22beta17:
 * Tried to improve the way blocks are voided (with the builder)
 * Added a new config option for the builder to control if tile entities should be skipped or not. By default this is set to true (old behaviour) but you can set it to false if you want to be able to mine ores that are tile entities. Be careful as with this set to false the quarry will mine any tile entity it finds except for the ones in a 3x3x3 around the builder itself
+* Fixed a possible TE registration problem which could cause conflicts with other mods (there was no such case but it could happen)
 
 ### 4.21beta16:
 * Forgot the crafting recipes for the shape cards
