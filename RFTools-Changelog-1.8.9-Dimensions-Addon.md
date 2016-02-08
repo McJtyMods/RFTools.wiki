@@ -2,6 +2,7 @@
 * Added missing localization for patreon dimlet type
 * Added a new 'dimlet parcel' item. This replaces the loot you can get in the overworld with enderman and chests to avoid cluttering that loot too much. A dimlet parcel will give the player random dimlet parts if right clicked. It is a present
 * If the terrain is void and you didn't specify and material or liquid then it will always be generated as stone/water to prevent unwanted big costs.
+* Fixed a possible TE registration problem which could cause conflicts with other mods (there was no such case but it could happen)
 
 ### 4.21beta18:
 * Some fixes for early versions of JEI (newer version should be fine)
