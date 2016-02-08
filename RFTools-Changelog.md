@@ -1,3 +1,10 @@
+### 4.22:
+* Made the code to fire the endergenic monitors more robust. This should hopefully prevent the need of having to place them back when the world reloads
+* Simplified the dimension monitor, ender monitor, counter, redstone receiver, sequencer and timer blocks. Hopefully this also prevents accidental chunk loading that occured with the rftools village house (was using the sequencer)
+* Made the way voidable blocks are checked more robust (for the builder)
+* Added a new config option for the builder to control if tile entities should be skipped or not. By default this is set to true (old behaviour) but you can set it to false if you want to be able to mine ores that are tile entities. Be careful as with this set to false the quarry will mine any tile entity it finds except for the ones in a 3x3x3 around the builder itself
+* If the terrain for a dimension is void and you didn't specify and material or liquid then it will always be generated as stone/water to prevent unwanted big costs
+
 ### 4.21:
 * Fixed a possible bug with silk harvest quarry trying to inject itemstacks with an invalid item
 * Possibly fixed chunkloading related crashes in the RFTools builder
