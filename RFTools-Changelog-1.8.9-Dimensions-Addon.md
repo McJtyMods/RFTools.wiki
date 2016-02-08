@@ -1,3 +1,8 @@
+### 4.22beta19:
+* Added missing localization for patreon dimlet type
+* Added a new 'dimlet parcel' item. This replaces the loot you can get in the overworld with enderman and chests to avoid cluttering that loot too much. A dimlet parcel will give the player random dimlet parts if right clicked. It is a present
+* If the terrain is void and you didn't specify and material or liquid then it will always be generated as stone/water to prevent unwanted big costs.
+
 ### 4.21beta18:
 * Some fixes for early versions of JEI (newer version should be fine)
 * Worked around a problem with some fluids not having a valid name. This could cause crashes in the creative inventory
