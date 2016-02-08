@@ -1,3 +1,7 @@
+### 4.22beta17:
+* Tried to improve the way blocks are voided (with the builder)
+* Added a new config option for the builder to control if tile entities should be skipped or not. By default this is set to true (old behaviour) but you can set it to false if you want to be able to mine ores that are tile entities. Be careful as with this set to false the quarry will mine any tile entity it finds except for the ones in a 3x3x3 around the builder itself
+
 ### 4.21beta16:
 * Forgot the crafting recipes for the shape cards
 
@@ -49,4 +53,3 @@
 * The screen modules that are related to those are ported: redstone module, button module, and counter module. That means interactive screens are back.
 * Standing inside a big screen will no longer suffocate you.
 * The coal generator is no longer able to generate RF out of any random item you pipe into it.
-
