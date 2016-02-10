@@ -1,3 +1,7 @@
+### 4.22beta18:
+* Requires McJtyLib 1.8.1beta6
+* Ported to the new official RF API! Warning! This is not compatible with our own port of RF so do not put this in modpacks unless you have confirmed that all other RF using mods have been ported!
+
 ### 4.22beta17:
 * Tried to improve the way blocks are voided (with the builder)
 * Added a new config option for the builder to control if tile entities should be skipped or not. By default this is set to true (old behaviour) but you can set it to false if you want to be able to mine ores that are tile entities. Be careful as with this set to false the quarry will mine any tile entity it finds except for the ones in a 3x3x3 around the builder itself
