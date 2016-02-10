@@ -1,3 +1,7 @@
+### 4.22beta20:
+* Requires McJtyLib 1.8.1beta6
+* Ported to the new official RF API! Warning! This is not compatible with our own port of RF so do not put this in modpacks unless you have confirmed that all other RF using mods have been ported!
+
 ### 4.22beta19:
 * Added missing localization for patreon dimlet type
 * Added a new 'dimlet parcel' item. This replaces the loot you can get in the overworld with enderman and chests to avoid cluttering that loot too much. A dimlet parcel will give the player random dimlet parts if right clicked. It is a present
