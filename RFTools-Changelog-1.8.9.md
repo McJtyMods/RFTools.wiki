@@ -1,3 +1,7 @@
+### 4.22beta20:
+* Fixed a compatibility problem with rftools dimensions that could cause crashes if a powercell was placed disconnected from other powercells.
+* Added Chinese translation.
+
 ### 4.22beta18:
 * Requires McJtyLib 1.8.1beta6
 * Ported to the new official RF API! Warning! This is not compatible with our own port of RF so do not put this in modpacks unless you have confirmed that all other RF using mods have been ported!
