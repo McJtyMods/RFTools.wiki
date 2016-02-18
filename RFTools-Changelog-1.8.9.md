@@ -1,3 +1,9 @@
+### 4.22beta22:
+* Item module for screens should now work with inventories that only support the new capabilities.
+* Screen modules that show extra info should work again (i.e. showing RF, fluid amount, items in inventories, ...)
+* All RFTools blocks that have an inventory should now also work through the new item handler capability.
+* Ported the RF power relay back from 1.7.10.
+
 ### 4.22beta20:
 * Fixed a compatibility problem with rftools dimensions that could cause crashes if a powercell was placed disconnected from other powercells.
 * Added Chinese translation.
