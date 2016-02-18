@@ -1,3 +1,8 @@
+### 4.22beta22:
+* Updated Chinese translation
+* The water and stone dimlets are no longer blacklisted
+* Support for the new capability system for the inventories
+
 ### 4.22beta20:
 * Requires McJtyLib 1.8.1beta6
 * Ported to the new official RF API! Warning! This is not compatible with our own port of RF so do not put this in modpacks unless you have confirmed that all other RF using mods have been ported!
