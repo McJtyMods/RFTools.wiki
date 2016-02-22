@@ -1,3 +1,8 @@
+### 4.22beta25 (upcoming):
+* Ported the RF and liquid monitor blocks from 1.7.10
+* Completely new and reworked screen module API to make it easier for modders (including myself) to make custom screen modules that are compatible with RFTools screens
+* RFTools inventory now properly implement the new item handler system.
+
 ### 4.22beta22:
 * Item module for screens should now work with inventories that only support the new capabilities.
 * Screen modules that show extra info should work again (i.e. showing RF, fluid amount, items in inventories, ...)
