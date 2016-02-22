@@ -1,4 +1,4 @@
-### 4.22beta25 (upcoming):
+### 4.22beta25:
 * This version requires RFTools 4.22beta25!
 * Implemented the dimension screen module for monitoring how much power is left in a dimension.
 * Correctly implemented item handler stuff now.
