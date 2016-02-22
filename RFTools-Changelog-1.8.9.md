@@ -1,4 +1,4 @@
-### 4.22beta25 (upcoming):
+### 4.22beta25:
 * Ported the RF and liquid monitor blocks from 1.7.10
 * Completely new and reworked screen module API to make it easier for modders (including myself) to make custom screen modules that are compatible with RFTools screens
 * RFTools inventory now properly implement the new item handler system.
