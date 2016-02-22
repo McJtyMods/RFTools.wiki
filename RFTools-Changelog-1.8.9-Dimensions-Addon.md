@@ -1,3 +1,8 @@
+### 4.22beta25 (upcoming):
+* This version requires RFTools 4.22beta25!
+* Implemented the dimension screen module for monitoring how much power is left in a dimension.
+* Correctly implemented item handler stuff now.
+
 ### 4.22beta22:
 * Updated Chinese translation
 * The water and stone dimlets are no longer blacklisted
