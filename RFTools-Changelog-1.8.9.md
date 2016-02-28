@@ -1,3 +1,12 @@
+### 4.22beta28:
+* Added a new advanced powercell that can store 4 times as much RF (2000000) as the normal one and also has 4 times as much RF/t transfer rate per side (20000 RF/t)
+* Improved the textures of the powercells a bit
+* The powercells can now also charge items (like the coal generator) and do so much faster
+* The powercell tooltip shows how much can be stored in it
+* Some recipes in the manual show correctly again
+* Fixed a bug where it was not possible to use right click the redstone transmitter on another transmitter or receiver to copy the channel
+* Several recipes for the screen redstone modules (button, counter, ...) where missing
+
 ### 4.22beta25:
 * Ported the RF and liquid monitor blocks from 1.7.10
 * Completely new and reworked screen module API to make it easier for modders (including myself) to make custom screen modules that are compatible with RFTools screens
