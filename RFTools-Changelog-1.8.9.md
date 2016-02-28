@@ -5,7 +5,7 @@
 * The powercell tooltip shows how much can be stored in it
 * Some recipes in the manual show correctly again
 * Fixed a bug where it was not possible to use right click the redstone transmitter on another transmitter or receiver to copy the channel
-* Several recipes for the screen redstone modules (button, counter, ...) where missing
+* Several recipes for the screen redstone modules (button, counter, ...) were missing
 
 ### 4.22beta25:
 * Ported the RF and liquid monitor blocks from 1.7.10
