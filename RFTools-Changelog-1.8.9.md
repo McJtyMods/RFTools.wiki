@@ -1,3 +1,12 @@
+### 4.22beta30:
+* Fixed the average power calculation when having a mixed advanced/non-advanced powercell multiblock
+* Show ownerinformation now for powercells in WAILA tooltip
+* Sneak-wrench a smartwrench in select mode on a powercell will dump where all the blocks are. This is handy for finding out where all the power is going
+* Keep statistics on insertion/extraction from a cell. Every powercell now keeps track of how much energy it has received or send out (from that block). This is also shown when dumping statistics.
+* Added protection when swapping out screen modules (wrong data for the given module). This could cause crashes
+* RF/t (and other per tick calculations) for the screen modules are now much smoother and work better when multiple persons are online
+* The RFTools shield is back. Block mimicing and colored shields are not yet done. So for now you can only get the white transparent looking shield and an invisible shield. All other features work (that includes building shield shapes with templates, using the shape card, killing mobs, ...)
+
 ### 4.22beta28:
 * Added a new advanced powercell that can store 4 times as much RF (2000000) as the normal one and also has 4 times as much RF/t transfer rate per side (20000 RF/t)
 * Improved the textures of the powercells a bit
