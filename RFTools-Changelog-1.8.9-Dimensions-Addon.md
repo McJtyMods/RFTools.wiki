@@ -1,3 +1,10 @@
+### 4.22beta26:
+* Some crash fix for null fluid with fluid absorber.
+* Several fixes to the manual
+* Fixed a problem where in recent versions of Forge Chunk.setChunkLoaded() has become client-side only. This could cause crashes when entering dimensions
+* Ported the Phased Field Generator. Now you can survive for a short while in unpowered dimensions
+* Fixed a bug in the dimlet workbench where the tooltip would occasionally not match the dimlet under the mouse (fix needs McJtyLib beta8)
+
 ### 4.22beta25:
 * This version requires RFTools 4.22beta25!
 * Implemented the dimension screen module for monitoring how much power is left in a dimension.
