@@ -1,3 +1,6 @@
+### 4.22beta27:
+* Fixed the problem with Chunk.setChunkLoaded() for real now (I hope)
+
 ### 4.22beta26:
 * Some crash fix for null fluid with fluid absorber.
 * Several fixes to the manual
