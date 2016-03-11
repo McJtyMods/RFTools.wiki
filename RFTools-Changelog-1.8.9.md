@@ -1,3 +1,6 @@
+### 4.22beta31:
+* Fixed a crash bug with the shield.
+
 ### 4.22beta30:
 * Fixed the average power calculation when having a mixed advanced/non-advanced powercell multiblock
 * Show ownerinformation now for powercells in WAILA tooltip
