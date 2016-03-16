@@ -1,3 +1,6 @@
+### 4.22beta29:
+* Fixed a possible crash bug (again!) in some dimensions.
+
 ### 4.22beta28:
 * Fixed a possible crash bug in some dimensions.
 
