@@ -1,3 +1,6 @@
+### 4.22beta28:
+* Fixed a possible crash bug in some dimensions.
+
 ### 4.22beta27:
 * Fixed the problem with Chunk.setChunkLoaded() for real now (I hope)
 
