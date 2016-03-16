@@ -1,3 +1,8 @@
+### 4.23:
+* The RF Monitor was not properly handling ultra large RF.
+* Health boost 2 was much more expensive then health boost 3 dimlet. Oops
+* Fixed a possible crash bug with the builder if you pressed the anchor button with a none initialized shape card in the slot
+
 ### 4.22:
 * Made the code to fire the endergenic monitors more robust. This should hopefully prevent the need of having to place them back when the world reloads
 * Simplified the dimension monitor, ender monitor, counter, redstone receiver, sequencer and timer blocks. Hopefully this also prevents accidental chunk loading that occured with the rftools village house (was using the sequencer)
