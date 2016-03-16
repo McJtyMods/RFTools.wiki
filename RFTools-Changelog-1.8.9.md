@@ -1,4 +1,4 @@
-### 4.22beta31:
+### 4.22beta32:
 * Fixed a crash bug with the shield.
 
 ### 4.22beta30:
