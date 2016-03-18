@@ -1,3 +1,8 @@
+### 4.22beta33:
+* All logic blocks can now be placed on walls and ceilings. The placement system has also changed. The side that you point at will be the side on which the logic block is placed. The direction of the logic block depends on where you click on the block. The output side of the logic block (i.e. the orange arrow) will be point in that direction.
+* Use the wrench to rotate the logic block on its side.
+* New 3 logic gate that can combine 3 inputs into one output in a very flexible manner.
+
 ### 4.22beta32:
 * Fixed a crash bug with the shield.
 
