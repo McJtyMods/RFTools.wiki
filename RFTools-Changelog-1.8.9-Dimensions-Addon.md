@@ -1,3 +1,7 @@
+### 4.22beta30:
+* Fixed a possible crash with dimlets and tooltips
+* New version of McJtyLib is required (beta10)
+
 ### 4.22beta29:
 * Fixed a possible crash bug (again!) in some dimensions.
 
