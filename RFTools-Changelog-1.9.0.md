@@ -1,3 +1,10 @@
+### 4.22beta35:
+* Fixed a bug with powercells not being correctly registered as being advanced. This could cause wrong power values to be used sometimes
+* Added waila information on RF/t per side as well as extraction cost
+* Made the powercell code more robust by fully updating the network if blocks are added or removed
+* New version of mcjtylib with a feature from mezz to push aside the JEI buttons for the RFTools side buttons so they no longer overlap
+* Elec332 also cleaned up the preferences handling (for gui style) in McJtyLib. This is why version McJtyLib beta10 is now required
+
 ### 4.22beta34:
 * Removed unneeded retrogen spam
 * The modular storage block looks at least a little bit nicer but the overlay isn't working
