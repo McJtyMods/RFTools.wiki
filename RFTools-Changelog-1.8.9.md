@@ -1,3 +1,9 @@
+### 4.22beta35:
+* Fixed a bug with powercells not being correctly registered as being advanced. This could cause wrong power values to be used sometimes
+* Added waila information on RF/t per side as well as extraction cost
+* Made the powercell code more robust by fully updating the network if blocks are added or removed
+* New version of mcjtylib with a feature from mezz to push aside the JEI buttons for the RFTools side buttons so they no longer overlap
+
 ### 4.22beta33:
 * All logic blocks can now be placed on walls and ceilings. The placement system has also changed. The side that you point at will be the side on which the logic block is placed. The direction of the logic block depends on where you click on the block. The output side of the logic block (i.e. the orange arrow) will be point in that direction.
 * Use the wrench to rotate the logic block on its side.
