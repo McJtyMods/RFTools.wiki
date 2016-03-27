@@ -1,3 +1,7 @@
+### 4.22beta36:
+* Fixes for latest Forge
+* Teleportation sound works again
+
 ### 4.22beta35:
 * Fixed a bug with powercells not being correctly registered as being advanced. This could cause wrong power values to be used sometimes
 * Added waila information on RF/t per side as well as extraction cost
