@@ -1,3 +1,6 @@
+### 4.22beta31:
+* Fixed a problem with many machines as they implemented IItemHandler the wrong way which made some things (like hoppers) insert and extract items from slots that they shouldn't
+
 ### 4.22beta30:
 * Fixed a possible crash with dimlets and tooltips
 * New version of McJtyLib is required (beta10)
