@@ -1,3 +1,9 @@
+### 4.23beta37:
+* Fixes for latest McJtyLib (beta12)
+* Fixed a problem with many RFTools machines as they implemented IItemHandler the wrong way which made some things (like hoppers) insert and extract items from slots that they shouldn't
+* Made remote storage a bit more optimal
+* Made testing for chunkloaded chunks a bit more correct
+
 ### 4.22beta36:
 * Fixes for latest Forge
 * Teleportation sound works again
