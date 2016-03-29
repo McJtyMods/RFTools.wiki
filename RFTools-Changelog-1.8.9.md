@@ -1,3 +1,8 @@
+### 4.23beta37:
+* Fixed a problem with many RFTools machines as they implemented IItemHandler the wrong way which made some things (like hoppers) insert and extract items from slots that they shouldn't
+* Made remote storage slightly more efficient
+* Added better way to test if something is chunkloaded. Should make a few things more robust
+
 ### 4.22beta35:
 * Fixed a bug with powercells not being correctly registered as being advanced. This could cause wrong power values to be used sometimes
 * Added waila information on RF/t per side as well as extraction cost
