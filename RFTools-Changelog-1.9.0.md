@@ -1,3 +1,6 @@
+### 4.23beta38:
+* Fixes for latest forge.
+
 ### 4.23beta37:
 * Fixes for latest McJtyLib (beta12)
 * Fixed a problem with many RFTools machines as they implemented IItemHandler the wrong way which made some things (like hoppers) insert and extract items from slots that they shouldn't
