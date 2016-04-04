@@ -1,3 +1,9 @@
+### 4.23beta39:
+* More fixes related to latest forge.
+* Needs McJtyLib beta13 to fix a problem with tooltips.
+* Added a creative powercell: like a normal advanced powercell but it has an internal generator that does 1000000 RF/tick
+* The charged portal item model is now fixed (renders correctly)
+
 ### 4.23beta38:
 * Fixes for latest forge.
 
