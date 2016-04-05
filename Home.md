@@ -14,6 +14,7 @@ RFTools is a mod containing various tools that are related to RF (Redstone Flux)
 * [[Changelog for 1.8.9|RFTools Changelog 1.8.9]]
 * [[Changelog for 1.9.0|RFTools Changelog 1.9.0]]
 * [[Changelog for 1.8.9 Dimensions Addon|RFTools Changelog 1.8.9 Dimensions Addon]]
+* [[Changelog for 1.9.0 Dimensions Addon|RFTools Changelog 1.9.0 Dimensions Addon]]
 * [[Support|Support Me]]
 
 ### Spotlight
