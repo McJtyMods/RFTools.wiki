@@ -1,3 +1,8 @@
+### 4.23beta40:
+* The modular storage renders fine now (overlay for number of items and filter)
+* WAILA is back so integration has been enabled again (needs new McJtyLib beta14)
+* Ported the simple dialer logic block from 1.7.10
+
 ### 4.23beta39:
 * More fixes related to latest forge.
 * Needs McJtyLib beta13 to fix a problem with tooltips.
