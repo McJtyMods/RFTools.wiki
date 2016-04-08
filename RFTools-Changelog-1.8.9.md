@@ -1,3 +1,6 @@
+### 4.23beta39:
+* Fixed shield and teleportation system so that the name of the player is correctly used in case of disallowing and/or allowing players.
+
 ### 4.23beta38:
 * Fixed a possible crash bug when a client or server would exit while a player was busy teleporting.
 
