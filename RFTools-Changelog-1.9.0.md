@@ -1,3 +1,9 @@
+### 4.23beta41:
+* Ported the environmental controller from 1.7.10 to 1.9 with a totally new look.
+* Added the syringe as that is needed to craft some of the modules for the controller.
+* Fixed a bug in the shield system where it would fail to check for allowed player names correctly.
+* Make the matter transmitter safer by storing the player name during teleportation instead of the actual player. That way there is no longer the risk of crashing when the server/client is stopped while someone is in mid-teleportation
+
 ### 4.23beta40:
 * The modular storage renders fine now (overlay for number of items and filter)
 * WAILA is back so integration has been enabled again (needs new McJtyLib beta14)
