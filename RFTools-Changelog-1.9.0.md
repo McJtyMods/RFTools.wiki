@@ -1,4 +1,5 @@
 ### 4.23beta42 (upcoming):
+* Code cleanup. Lots of common stuff has moved to McJtyLib (so McJtyLib beta15 is required)
 * Environmental controller changes:
     * The glowing star looks slightly nicer
     * Water breathing module recipe changed to need essence of a guardian instead of a squid
