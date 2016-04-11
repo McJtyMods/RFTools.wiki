@@ -1,4 +1,4 @@
-### 4.23beta42 (upcoming):
+### 4.23beta42:
 * Code cleanup. Lots of common stuff has moved to McJtyLib (so McJtyLib beta15 is required)
 * Environmental controller changes:
     * The glowing star looks slightly nicer
