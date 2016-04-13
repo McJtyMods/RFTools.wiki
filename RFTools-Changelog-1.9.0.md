@@ -1,3 +1,15 @@
+### 4.23beta43:
+* The block protector from 1.7.10 has been ported.
+* The item filter from 1.7.10 has been ported.
+* The inventory model for the environmental controller is better.
+* The security system from 1.7.10 has been ported.
+* The developers delight creative item has been ported.
+* The RF Network monitor tool has been ported.
+* The endergenic power generator has been ported and revamped with a new look.
+* Fixed redstone logic blocks so they can also detect power from a redstone wire if it has a bend on the input side.
+* Syringes are more robust now and should work also on zombie pigman and witches. It is possible that you'll have to remake some of the syringes to get the system operational again.
+* Fixed the inventory models for the logic blocks.
+
 ### 4.23beta42:
 * Code cleanup. Lots of common stuff has moved to McJtyLib (so McJtyLib beta15 is required)
 * Environmental controller changes:
