@@ -1,3 +1,12 @@
+### 4.23beta44:
+* This version of RFTools needs McJtyLib 1.8.2
+* Shield coloring works again. Also added other shield texturing options. The 'mimic block' features is temporarily disabled until I figure out how to implement that.
+* The storage scanner has been ported from 1.7.10 and has been GREATLY enhanced. You can now use it to request items from any inventory in the neighbourhood and you it can also send items to those inventories based on a priority system.
+* The spawner should now allow proper insertion/extraction of the syringe by automation.
+* The storage module is slightly more robust in cases where something tries to manually extract the storage module from the slot.
+* Opening the manual page from a block goes to the right page now.
+* The manual has been updated.
+
 ### 4.23beta43:
 * The block protector from 1.7.10 has been ported.
 * The item filter from 1.7.10 has been ported.
