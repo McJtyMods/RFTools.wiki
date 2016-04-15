@@ -1,3 +1,10 @@
+### 4.30:
+* First non-beta release of RFTools for 1.9!
+* The spawner now supports Wither skeletons
+* The powercells look a bit nicer
+* The syringe can now be automatically inserted/extracted from the spawner (for real) and the spawner no longer accepts other items in that slot
+* The storage scanner will now only insert items in inventories that are marked with a star
+
 ### 4.23beta44:
 * This version of RFTools needs McJtyLib 1.8.2
 * Shield coloring works again. Also added other shield texturing options. The 'mimic block' features is temporarily disabled until I figure out how to implement that.
