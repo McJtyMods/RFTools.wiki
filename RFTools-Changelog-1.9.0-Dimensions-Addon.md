@@ -1,3 +1,9 @@
+### 4.23beta34:
+* Added various new material dimlets like glowstone, purpur blocks, red sandstone and so on
+* Liquid and material absorbers now update the WAILA tooltip constantly
+* Biome absorbers work again in the dimlet workbench. You will have to recreate whatever biome absorber you already made
+* Upgraded forge and mappings plus fixes
+
 ### 4.23beta33:
 * Added WAILA integration again (needs McJtyLib beta14)
 
