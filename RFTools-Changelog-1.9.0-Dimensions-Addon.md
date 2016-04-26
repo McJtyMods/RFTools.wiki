@@ -1,3 +1,6 @@
+### 4.23beta35:
+* Logging out a dimension while still inside it now works fine on servers too
+
 ### 4.23beta34:
 * Added various new material dimlets like glowstone, purpur blocks, red sandstone and so on
 * Liquid and material absorbers now update the WAILA tooltip constantly
