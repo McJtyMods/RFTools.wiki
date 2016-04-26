@@ -1,3 +1,7 @@
+### 4.41:
+* Fixed a possible crash when standing on a shield block and logging on a server
+* Fixed sound registration which should make the elevator work on servers
+
 ### 4.40:
 * New elevator that can move any solid block platform between different levels. This is still considered an experimental feature and hasn't been tested on servers yet. There is also a known render glitch: if you go really high with the elevator the platform sometimes disappears if you are not looking directly at it. The elevator can move players and entities.
 * New elevator button screen module to control the level for the elevator.
