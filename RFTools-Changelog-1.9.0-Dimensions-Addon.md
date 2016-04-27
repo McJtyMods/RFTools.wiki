@@ -1,3 +1,6 @@
+### 4.23beta36:
+* RFTools dimensions were broken on servers (despite the fix in previous version). Oops
+
 ### 4.23beta35:
 * Logging out a dimension while still inside it now works fine on servers too
 
