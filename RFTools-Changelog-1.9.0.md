@@ -1,3 +1,6 @@
+### 4.44:
+* This time the elevator sounds should really be fixed on a server. Really. I promise! Sigh...
+
 ### 4.43:
 * Hotfix to fix crash when looking at entities.
 
