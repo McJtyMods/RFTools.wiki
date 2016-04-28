@@ -1,3 +1,6 @@
+### 4.43:
+* Hotfix to fix crash when looking at entities.
+
 ### 4.42:
 * New storage control screen module which allows powerful interaction with a storage network. Here is how it works:
     * Have several modular storage blocks (you can use any kind of inventories but it works most optimally with modular storage)
