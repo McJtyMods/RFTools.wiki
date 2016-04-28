@@ -1,3 +1,6 @@
+### 4.23beta37:
+* Fixes for latest RFTools screen API changes.
+
 ### 4.23beta36:
 * RFTools dimensions were broken on servers (despite the fix in previous version). Oops
 
