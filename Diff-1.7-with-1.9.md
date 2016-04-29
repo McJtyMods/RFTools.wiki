@@ -38,4 +38,4 @@ A summary of all the differences between the 1.7.10 version and the 1.9 version 
     * Sneak-left click will extract a single item
     * Left click will extract a stack
 * New elevator system
-* New booster which is a simpler version of the environmental controller that only affects entities directly on top of the block
+* New booster which is a simpler version of the environmental controller that only affects entities directly on top of the block. This can be used (for example) to have a longer corridor where you want to give you speed bonus while running through that corridor
