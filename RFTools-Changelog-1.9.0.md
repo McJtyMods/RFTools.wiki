@@ -1,3 +1,7 @@
+### 4.45:
+* Fixed the logic gate block so that it properly works in all cases. Previously it wouldn't work correctly if it was mounted on a wall or a ceiling
+* Fixed the pearl injector so that it can be automated (i.e. you can automatically insert pearls with a hopper or something)
+
 ### 4.44:
 * This time the elevator sounds should really be fixed on a server. Really. I promise! Sigh...
 
