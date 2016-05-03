@@ -1,3 +1,11 @@
+### 4.46:
+* MrRiegel did a fix to the slot position of the environmental controller (it was 1 pixel wrong)
+* MrRiegel updated the powercell so that the creative powercell has all sides set to output by default
+* Fixed a bug where installing a module in the environmental controller or screen would destroy the module if there was no more room for modules. This only affected the environmental controller or screen. None of the other module supporting blocks.
+* The solid box shape is now default for quarry cards (instead of box) as this was confusing users
+* Boni discovered that the way the rftools inventory things handle the new IItemHandler was slightly wrong. This fix requires new McJtyLib (1.8.3)
+* Added a safety to the screen renderer so that it doesn't crash in some cases where the screen block isn't there yet (after teleporting to the area where the screen s)
+
 ### 4.45:
 * Fixed the logic gate block so that it properly works in all cases. Previously it wouldn't work correctly if it was mounted on a wall or a ceiling
 * Fixed the pearl injector so that it can be automated (i.e. you can automatically insert pearls with a hopper or something)
