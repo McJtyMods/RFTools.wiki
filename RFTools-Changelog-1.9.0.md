@@ -1,3 +1,15 @@
+### 4.47:
+* Added a safety to the screen renderer so that it doesn't crash in some cases where the screen block isn't there yet (after teleporting to the area where the screen is)
+* Elevator related changes:
+    * Removed elevator spam in console
+    * Added the ability to assign labels to the first 8 floors of the elevator (done in the elevator screen module)
+    * Fixed a few issues with breaking and placing elevator blocks which would not always properly update the elevator status
+    * The elevator screen module can now use two columns if used in vertical mode to allow for up to 16 floors
+* The storage item filter now works correctly if ore dictionary is enabled but the item is not registered to the ore dictionary
+* Fixed a bug in the storage scanner + screen + modular storage where it would count items wrong if there were multiple items with different metadata
+* MrRiegel fixed a few more slot positions in RFTools gui's
+* MrRiegel made shift-click possible in the storage filter gui to make it easier to configure that filter
+
 ### 4.46:
 * MrRiegel did a fix to the slot position of the environmental controller (it was 1 pixel wrong)
 * MrRiegel updated the powercell so that the creative powercell has all sides set to output by default
