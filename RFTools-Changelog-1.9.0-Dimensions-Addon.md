@@ -1,3 +1,13 @@
+### 4.23beta38:
+* This version requires McJtyLib 1.8.4
+* Fixed a crash with liquid and material absorbers on servers
+* Fixed client side crash if double clicking the wrong thing in the list of dimlets (dimlet workbench)
+* Fixed the material absorber so it works on modded blocks and also tries to convert lit redstone to redstone ore
+* Dimlet parcels can now be found in chests as loot
+* Shift-clicking items in the dimlet workbench will now move items to the more expected location
+* Fixed crafting of digit dimlets (from other digit dimlets)
+* Fixed all item models (dimlets, dimlet parts, ...) to be normal sized again
+
 ### 4.23beta37:
 * Fixes for latest RFTools screen API changes.
 
