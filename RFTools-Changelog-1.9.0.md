@@ -1,3 +1,8 @@
+### 4.48:
+* Added a safety with logic blocks to avoid trying to get which direction air is facing. In some weird situations this could cause client side crashes
+* Changed the back of the liquid and rf monitor so that it is more clear that the redstone signal only comes out of that side
+* Fixed a problem when breaking an advanced powercell out of a network. There would be powerloss
+
 ### 4.47:
 * Added a safety to the screen renderer so that it doesn't crash in some cases where the screen block isn't there yet (after teleporting to the area where the screen is)
 * Elevator related changes:
