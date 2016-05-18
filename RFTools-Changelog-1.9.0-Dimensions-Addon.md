@@ -1,3 +1,6 @@
+### 4.23beta39:
+* Support for The One Probe (http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe)
+
 ### 4.23beta38:
 * This version requires McJtyLib 1.8.4
 * Fixed a crash with liquid and material absorbers on servers
