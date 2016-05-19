@@ -1,5 +1,8 @@
-### 4.23beta39:
+### 4.23beta40:
 * Support for The One Probe (http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe)
+
+### 4.23beta39:
+* (release removed)
 
 ### 4.23beta38:
 * This version requires McJtyLib 1.8.4
