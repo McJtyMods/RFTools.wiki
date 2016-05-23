@@ -1,4 +1,5 @@
 ### 4.49:
+* Important: this version needs McJtyLib 1.8.7!
 * Fixed a problem with elevators on client side which could cause crashes in rare cases
 * The modular storage block and shield system are now a lot more efficient with regards to server->client network traffic by only sending the information to the client that is needed. In the case of the modular storage block that means that the entire inventory of the block is no longer sent to the client whenever the client has to update the block and the same goes for the shield. For the shield this has the additional benefit that it will no longer be possible to overflow network packages by making huge shields. This is a pretty involved change that could cause client desync problems if I did things wrong. I couldn't find any issues but if it suddenly looks as if you your modular storage no longer has items (should be only client side) then please let me know.
 * Fixed all RFTools block to properly sync when the chunk is loaded. That means that modular storage will immediatelly show the contents bar and not only after opening the inventory and the same for many other blocks.
