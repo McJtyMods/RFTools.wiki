@@ -1,3 +1,9 @@
+### 4.50:
+* Vazkii fixed the wrench model so it looks proper when holding it in hand
+* Fixed item model for the modular storage tablet
+* Fixed a problem with the modular storage tablet gui being broken (caused client side crash)
+* Fixed and sanitized the modular storage system. Both remote and local storage work fine now (remote storage was broken in 4.49)
+
 ### 4.49:
 * Important: this version needs McJtyLib 1.8.7!
 * Fixed a problem with elevators on client side which could cause crashes in rare cases
