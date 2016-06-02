@@ -1,3 +1,6 @@
+### 4.51:
+* Fixed an accidental hard dependency on The One Probe
+
 ### 4.50:
 * Vazkii fixed the wrench model so it looks proper when holding it in hand
 * Fixed item model for the modular storage tablet
