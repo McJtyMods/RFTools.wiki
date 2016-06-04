@@ -1,3 +1,6 @@
+### 4.23beta41:
+* Fixed a problem with latest forge.
+
 ### 4.23beta40:
 * Support for The One Probe (http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe)
 
