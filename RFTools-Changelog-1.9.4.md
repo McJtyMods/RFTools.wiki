@@ -1,3 +1,13 @@
+### 4.60:
+* RFTools has been ported to McJtyLib 1.9.0 which brings many cleanups and changes. So don't forget to upgrade to that version!
+* Some localization fixes and less chance of locale collisions with other mods
+* The coal generator can now optionally reactor to a redstone signal
+* Improved the spawner GUI. It will now also show the current level of mater (just like the WAILA or TOP tooltips do)
+* Improved server/client efficiency of the spawner. It will no longer force a block render update everytime that the amount of matter changes
+* The builder will now properly call the block harvest event so that other mods can correctly influence the drops
+* It is no longer possible to harvest builder support blocks with silk touch
+* Added a new config option to let the quarry replace with cobblestone instead of dirt
+
 ### 4.51:
 * Fixed an accidental hard dependency on The One Probe
 
