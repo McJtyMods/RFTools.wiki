@@ -1,0 +1,47 @@
+### 4.30beta42:
+* RFTools Dimensions has been ported to McJtyLib 1.9.0 which brings many cleanups and changes. So don't forget to upgrade to that version!
+* Possibly fixed a crashing problem with dimensions in case some mob spawns were invalid for whatever reason
+* Many localisation fixes
+
+### 4.23beta41:
+* Fixed a problem with latest forge.
+
+### 4.23beta40:
+* Support for The One Probe (http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe)
+
+### 4.23beta39:
+* (release removed)
+
+### 4.23beta38:
+* This version requires McJtyLib 1.8.4
+* Fixed a crash with liquid and material absorbers on servers
+* Fixed client side crash if double clicking the wrong thing in the list of dimlets (dimlet workbench)
+* Fixed the material absorber so it works on modded blocks and also tries to convert lit redstone to redstone ore
+* Dimlet parcels can now be found in chests as loot
+* Shift-clicking items in the dimlet workbench will now move items to the more expected location
+* Fixed crafting of digit dimlets (from other digit dimlets)
+* Fixed all item models (dimlets, dimlet parts, ...) to be normal sized again
+
+### 4.23beta37:
+* Fixes for latest RFTools screen API changes.
+
+### 4.23beta36:
+* RFTools dimensions were broken on servers (despite the fix in previous version). Oops
+
+### 4.23beta35:
+* Logging out a dimension while still inside it now works fine on servers too
+
+### 4.23beta34:
+* Added various new material dimlets like glowstone, purpur blocks, red sandstone and so on
+* Liquid and material absorbers now update the WAILA tooltip constantly
+* Biome absorbers work again in the dimlet workbench. You will have to recreate whatever biome absorber you already made
+* Upgraded forge and mappings plus fixes
+
+### 4.23beta33:
+* Added WAILA integration again (needs McJtyLib beta14)
+
+### 4.23beta32:
+* First port of RFTools Dimensions to 1.9
+* Loot in chests is still missing
+* New structure dimlets for ocean monuments, igloo's, desert temples, jungle temples, and swamp huts
+* Many structure dimlets now ignore biome requirements. i.e. ocean monuments can spawn everywhere. For village structure this is not the case
