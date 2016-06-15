@@ -1,3 +1,9 @@
+### 4.61:
+* Better machine relay textures. For some reason these were still using the old format
+* Favorite destinations are now remembered when you die
+* Fixed shield collision detection. You could (for example) not walk on a solid shield anymore
+* Fixed a crash when right clicking an inventory module on something that is not a tile entityAls the inventory plus module now supports item handlers. This was forgotten
+
 ### 4.60:
 * RFTools has been ported to McJtyLib 1.9.0 which brings many cleanups and changes. So don't forget to upgrade to that version!
 * Some localization fixes and less chance of locale collisions with other mods
