@@ -1,3 +1,8 @@
+### 4.62:
+* Added a few extra items to the living matter table for the spawner (like reeds). To get this to work you have to let RFTools regenerate its config file though.
+* TOP and WAILA tooltips for the spawner now round the matter numbers for a nicer display
+* New inventory checker logic block that can emit a redstone signal if an inventory has a certain number of an item in a slot. It can check for any item or a specific item. With or without exact meta value matching and with or without ore dictionary matching.
+
 ### 4.61:
 * Better machine relay textures. For some reason these were still using the old format
 * Favorite destinations are now remembered when you die
