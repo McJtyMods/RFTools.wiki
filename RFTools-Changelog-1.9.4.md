@@ -1,3 +1,13 @@
+### 4.64:
+* Fixed collision for logic blocks so they have proper collision detection and you no longer get hurt when walking into them
+* Added protection for the situation where you have the storage tablet open and somehow it gets removed from your hand
+* Bringing back achievements from the 1.7.10 version and also added several new ones. This also fixes a crash with the achievements page
+* Added a new sensor block that can detect blocks being placed, crops grown to a certain level as well as count all kinds of entities
+* Cleaned up the logic block code. Moving things around
+
+### 4.63:
+* Fixed a problem in the builder in quarry mode. It would cause issues with Extra Utilities but it could just as well have crashed with ores from other mods too
+
 ### 4.62:
 * Added a few extra items to the living matter table for the spawner (like reeds). To get this to work you have to let RFTools regenerate its config file though.
 * TOP and WAILA tooltips for the spawner now round the matter numbers for a nicer display
