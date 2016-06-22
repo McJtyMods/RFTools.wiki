@@ -1,3 +1,7 @@
+### 4.65:
+* For The One Probe the endergenic generator will now give better statistics
+* New solid top and bottom dome shapes for the builder (non solid versions already existed)
+
 ### 4.64:
 * Fixed collision for logic blocks so they have proper collision detection and you no longer get hurt when walking into them
 * Added protection for the situation where you have the storage tablet open and somehow it gets removed from your hand
