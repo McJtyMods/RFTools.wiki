@@ -1,3 +1,6 @@
+### 4.30beta43:
+* Dimensions were not consuming power. Oops!
+
 ### 4.30beta42:
 * RFTools Dimensions has been ported to McJtyLib 1.9.0 which brings many cleanups and changes. So don't forget to upgrade to that version!
 * Possibly fixed a crashing problem with dimensions in case some mob spawns were invalid for whatever reason
