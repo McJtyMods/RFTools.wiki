@@ -1,3 +1,9 @@
+### 4.66:
+* Added more debugging options for TOP display for the endergenic generator
+* Support for TOP for the sequencer and the ender monitor
+* Fixed a bug with the ender monitor block not working when it was placed vertically on top of the endergenic generator
+* Fixed an issue with the logic blocks sometimes trying to access properties on air. This could cause rare and non-reproducable client-side crashes
+
 ### 4.65:
 * For The One Probe the endergenic generator will now give better statistics
 * New solid top and bottom dome shapes for the builder (non solid versions already existed)
