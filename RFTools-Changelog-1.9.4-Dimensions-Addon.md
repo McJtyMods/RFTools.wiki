@@ -1,3 +1,9 @@
+### 4.30beta44:
+* The Dimension Editor is back (from 1.7.10)
+* Special dimlets are implemented again but they are currently not craftable in the workbench
+* Added the time absorber back from 1.7.10
+* Also time dimlets are now again supported
+
 ### 4.30beta43:
 * Dimensions were not consuming power. Oops!
 
