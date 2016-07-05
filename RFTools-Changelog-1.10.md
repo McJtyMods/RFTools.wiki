@@ -20,12 +20,13 @@
       * The list of items is much cleaner now and allows for single item interaction (selecting an item no longer selects the entire line)
       * The list of items shows correct item tooltips now in addition to some scanner specific help on how to request that item
       * Double click requests an item stack (like it did before), Shift double click requests a single item
+      *   * ![](http://i.imgur.com/YPOQCbt.png)
   * New crafting grid support for modular storage blocks, the storage tablet and the storage scanner:
       * This grid is a side window on the left
       * It can remember 6 recipes. these are stored in the tablet/modular storage block or in the storage scanner block (also when combined with a tablet)
       * It has four buttons to craft items (1, 4, 8 or stack). If you press such a button it will try to craft that many items given what is available in your inventory and also in the block that you are viewing.  If this is a storage scanner it will try to use items out of all routable (marked with the star) inventories
       * Hovering your mouse over such a button will highlight (in red) the items that are missing to do that crafting operation
-
+      * ![](http://i.imgur.com/8o1fyrJ.png)
 
 * Crafter changes:
   * The auto crafter now correctly works with getRemainingItems() which is the new vanilla way to handle containers or items that remain after crafting. By supporting this properly dupes (with Reliquary for example) and item deleting (with Chisel & Bits for example) have been fixed
