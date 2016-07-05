@@ -8,7 +8,6 @@
   * Only show RF/t in probe in extended mode (sneaking)
   * ![](http://i.imgur.com/EQuJLq7.png)
 
-
 * Storage changes:
   * The storage control module screen module can now also be combined with a storage tablet (put tablet + module in crafting grid) for remote access. For as long as the linked storage scanner is chunk loaded (or within range) you can access everything that is accessible from that scanner with that
   * Storage modules can be named in anvil (that was already possible). The storage scanner as well as the WAILA/TOP tooltips for modular storage blocks iwll now show that name so that you can find the right storage block more easily
