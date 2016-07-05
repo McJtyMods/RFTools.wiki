@@ -6,6 +6,7 @@
   * The storage control module now has an oredict option. Enabling that will allow you to insert (for example) different variants of copper through one slot
   * Screen modules can now show tooltips specific to the module. WAILA and TOP supports this for the storage control module so that you can see what item you are looking at
   * Only show RF/t in probe in extended mode (sneaking)
+  * ![](http://i.imgur.com/EQuJLq7.png)
 
 
 * Storage changes:
