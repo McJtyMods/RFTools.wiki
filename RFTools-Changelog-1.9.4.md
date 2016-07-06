@@ -1,3 +1,5 @@
+# Changelog for RFTools 1.9.4, 1.10 and 1.10.2
+
 ### 5.01:
 * Fixed a mapping issue with markDirty() in the TileEntity and markDirty() in the CraftingGridProvider. This could cause non-fatal crashes
 * Fixed a problem with crafting grid slots being misplaced in the modular storage if the font size is small
