@@ -1,3 +1,6 @@
+### 4.30beta45:
+* Fixed wrong usage of client-side I18n in getDisplayName for dimlets
+
 ### 4.30beta44:
 * The Dimension Editor is back (from 1.7.10)
 * Special dimlets are implemented again but they are currently not craftable in the workbench
