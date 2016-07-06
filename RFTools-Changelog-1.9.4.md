@@ -1,3 +1,8 @@
+### 5.01:
+* Fixed a mapping issue with markDirty() in the TileEntity and markDirty() in the CraftingGridProvider. This could cause non-fatal crashes
+* Fixed a problem with crafting grid slots being misplaced in the modular storage if the font size is small
+* Implemented a new storage terminal that can also use a storage control module to gain access to a linked storage scanner remotely
+
 ### 5.00:
 * Screen changes:
   * Made screen interaction (for storage + buttons) slightly faster
