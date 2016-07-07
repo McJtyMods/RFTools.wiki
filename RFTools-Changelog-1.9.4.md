@@ -1,5 +1,11 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.02:
+* Fixed depth buffer not being reset correctly with the inventory modules. This caused other screen modules (like buttons) to be visible through walls
+* Fixed JEI support for the tablet + storage scanner combination. All other JEI support integration was still ok though
+* New Dump screen module for mass dumping into a storage scanner
+* New level emitter to count items in your entire storage
+
 ### 5.01:
 * Fixed a mapping issue with markDirty() in the TileEntity and markDirty() in the CraftingGridProvider. This could cause non-fatal crashes
 * Fixed a problem with crafting grid slots being misplaced in the modular storage if the font size is small
