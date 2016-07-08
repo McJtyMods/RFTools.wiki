@@ -1,5 +1,10 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.03:
+* Many logic blocks show more state information in their TOP display
+* When sneaking the sequencer shows the grid larger and with the current bit selected
+* Fixed an issue with modular storage exposing the module slots to automation. Needs new McJtyLib 1.9.6
+
 ### 5.02:
 * Fixed depth buffer not being reset correctly with the inventory modules. This caused other screen modules (like buttons) to be visible through walls
 * Fixed JEI support for the tablet + storage scanner combination. All other JEI support integration was still ok though
