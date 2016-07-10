@@ -1,5 +1,14 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.04:
+* Protect the powercell from crashing when next to EnderIO capacitor (was actually also fixed in EnderIO, double fixing a bug!)
+* The powercell, coal generator, endergenic, and power relay now enforce the RF push behaviour by no longer allowing extraction of power. These blocks will push the power to whatever needs it
+* Inari made interactive screens usable in creative. i.e. you can use the storage control module, the elevator module, the button and the dump modules now
+* Some storage scanner improvements:
+  * Itemstacks are now grouped into bigger stacks. So all cobblestone (for example) will show up as a single stack with a big number
+  * There is no a <Starred> line in the scanner gui. Selecting this will show all items in all starred (routable) inventories at the same time
+  * When searching items the items that don't match the search will not be shown in the list
+
 ### 5.03:
 * Many logic blocks show more state information in their TOP display
 * When sneaking the sequencer shows the grid larger and with the current bit selected
