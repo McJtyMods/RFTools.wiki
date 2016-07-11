@@ -1,5 +1,11 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.05:
+* Fixed a problem with test-crafting in crafting grid also matching for non-exact items but still failing to craft
+* Fixed wrong colors in elevator tooltip
+* Made the button, dump, elevator, and storage control modules more userfriendly. When you forget to link them and then try to use them they will give a warning
+* Added creative screens that consume no power and don't need a screen controller
+
 ### 5.04:
 * Protect the powercell from crashing when next to EnderIO capacitor (was actually also fixed in EnderIO, double fixing a bug!)
 * The powercell, coal generator, endergenic, and power relay now enforce the RF push behaviour by no longer allowing extraction of power. These blocks will push the power to whatever needs it
