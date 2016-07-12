@@ -1,7 +1,7 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
 ### 5.06:
-* The Builder will no longer discard items when it has no suitable inventory on top or below it. Due to a bug in McJtyLib it would keep on working as a quarry and simply discard all quarried items. With the new McJtyLib the Builder will properly pause if there is no inventory on top or below (or if there is not enough room).
+* The Builder will no longer discard items when it has no suitable inventory on top or below it. Due to a bug in McJtyLib it would keep on working as a quarry and simply discard all quarried items. With the new McJtyLib the Builder will properly pause if there is no inventory on top or below (or if there is not enough room). **Requires McJtyLib 1.9.8**
 * Changed the default for autofocusSearch to false for modular storage. That means that (if you clear the rftools config) the search bar for modular storage will no longer be automatically selected
 * Changed the default for clearSearchOnOpen to true for modular storage. That means that the search bar will be cleared if you close and reopen the modular storage GUI
 * Important: Fundamentally changed how the GUI of the crafter works so that it works better with JEI integration. To edit a recipe you now have to double click. Single clicking the recipe list has no effect. Also changing settings on a recipe (including the 'Ext' and 'All' buttons) now require you to press 'Apply' before they are saved
