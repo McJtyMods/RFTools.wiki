@@ -1,3 +1,8 @@
+### 4.30beta46:
+* Blocks from the flatcoloredblocks mod are no longer generated randomly in rftools dimensions as they overflowed the pool because there are so many of them. It is still possible to manually create dimlets for them however
+* Fixed a bug where the dimlet parcel would stop working after a while
+* Liquid absorbers should now work fine on modded liquids. The JEI tooltips now shows the correct liquid and absorbing them works. Also the dimlet workbench can now create dimlets out of them. Note that existing liquid absorbers you have already created will remain broken. You will have to remake them
+
 ### 4.30beta45:
 * Fixed wrong usage of client-side I18n in getDisplayName for dimlets
 
