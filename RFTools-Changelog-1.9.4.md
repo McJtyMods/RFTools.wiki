@@ -1,5 +1,10 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.07:
+* Fixes for IToolHammer API. This should fix wrench issues with rftools blocks. Needs latest McJtyLib 1.9.9
+* Big optimization and cleanup of redstone handling. All logic blocks (timer, sequencer, logic gate, ...) as well as the liquid and RF monitor and the elevator now have much more optimal code to set redstone output. It will no longer trigger a client rerender
+* Fixed a problem with item duping with storage scanner and storage drawers. This bug was caused bye a wrong assumption on how itemhandler extraction works. The new code is more robust and safer in any case
+
 ### 5.06:
 * The Builder will no longer discard items when it has no suitable inventory on top or below it. Due to a bug in McJtyLib it would keep on working as a quarry and simply discard all quarried items. With the new McJtyLib the Builder will properly pause if there is no inventory on top or below (or if there is not enough room). **Requires McJtyLib 1.9.8**
 * Changed the default for autofocusSearch to false for modular storage. That means that (if you clear the rftools config) the search bar for modular storage will no longer be automatically selected
