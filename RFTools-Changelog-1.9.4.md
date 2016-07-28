@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.08:
+* Fixed another interaction problem with compacting storage drawers where it could happen that all items in the drawer was lost when trying to access it through the storage scanner and the crafting grid in that scanner
+
 ### 5.07:
 * Fixes for IToolHammer API. This should fix wrench issues with rftools blocks. Needs latest McJtyLib 1.9.9
 * Big optimization and cleanup of redstone handling. All logic blocks (timer, sequencer, logic gate, ...) as well as the liquid and RF monitor and the elevator now have much more optimal code to set redstone output. It will no longer trigger a client rerender
