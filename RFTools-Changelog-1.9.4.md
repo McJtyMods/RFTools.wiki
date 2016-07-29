@@ -1,5 +1,9 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.09:
+* The endergenic generator no longer causes a block rerender when a pearl flash (red/white) occurs
+* Added a new lag-free lossless redstone wire logic block
+
 ### 5.08:
 * Fixed another interaction problem with compacting storage drawers where it could happen that all items in the drawer was lost when trying to access it through the storage scanner and the crafting grid in that scanner
 
