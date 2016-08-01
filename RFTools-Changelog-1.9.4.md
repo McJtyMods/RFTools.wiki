@@ -1,5 +1,13 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.10:
+* Added protection for the matter transmitter crashing when a player disconnects while in the beam
+* Added safety for player bounding box being null. Shouldn't be possible but at BTM everything is possible
+* Fixed the space chamber card gui so that it shows better information and no longer crashes in some cases
+* Fixed a problem with (elevator) buttons on large screens sometimes not working if you click on the 'dummy' screen part (i.e. the top-left screen is the real screen and the rest are dummies)
+* Added diagnostics to the builder in case it finds a block that returns invalid itemstacks (null items). That way the quarry no longer crashes but dumps info on screen and in the log
+* Fixed a bug in the environmental controller with both the peaceful and the no teleport modules where they would fail to turn themselves off if the module was removed/deactivated
+
 ### 5.09:
 * The endergenic generator no longer causes a block rerender when a pearl flash (red/white) occurs
 * Added a new lag-free lossless redstone wire logic block
