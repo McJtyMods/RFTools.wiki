@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.11:
+* Fixed a critical bug in remote storage which could in some cases (for example when using the new crafter grid in the modular storage) cause items to be destroyed
+
 ### 5.10:
 * Added protection for the matter transmitter crashing when a player disconnects while in the beam
 * Added safety for player bounding box being null. Shouldn't be possible but at BTM everything is possible
