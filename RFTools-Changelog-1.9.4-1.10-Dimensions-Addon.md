@@ -1,3 +1,9 @@
+### 4.30beta47:
+* New Cheater dimlet to allow dimensions that don't consume power and are created automatically in the dimension builder
+* Fix against crashing dimlets (if you used a wrong dimlet key for createdimlet command)
+* Fixed a worldgen bug in rftools dimensions which caused lots of ugly chunk borders
+* In creative it will now be possible to cheat in any dimlet using the dimlet workbench. Use shift+double click in the list of dimlets
+
 ### 4.30beta46:
 * Blocks from the flatcoloredblocks mod are no longer generated randomly in rftools dimensions as they overflowed the pool because there are so many of them. It is still possible to manually create dimlets for them however
 * Fixed a bug where the dimlet parcel would stop working after a while
