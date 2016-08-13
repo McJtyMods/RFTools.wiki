@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.9.4, 1.10 and 1.10.2
 
+### 5.13:
+* Fixed a bug in the remote storage which didn't properly allow for remote insertion of items (via tablet) anymore.
+
 ### 5.12:
 * The sensor box didn't have a correct area for detecting players/mobs/entities. Specifically it only managed to detect entities one block before the sensor. This is now fixed and also optimized a bit
 * Storage Scanner changes:
