@@ -1,4 +1,8 @@
-# Changelog for RFTools 1.9.4, 1.10 and 1.10.2
+# Changelog for RFTools 1.10.2
+
+### 5.14:
+* The liquid monitor block now also supports the new fluid capabilities which makes it work again for the latest Deep Resonance
+* The fluid screen module also supports fluid capabilities now
 
 ### 5.13:
 * Fixed a bug in the remote storage which didn't properly allow for remote insertion of items (via tablet) anymore.
