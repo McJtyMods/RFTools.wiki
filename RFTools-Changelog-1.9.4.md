@@ -1,5 +1,13 @@
 # Changelog for RFTools 1.10.2
 
+### 5.15:
+* Fixed a bug in the redstone transmitter block that could cause errors when chunks were loaded/unloaded or game was saved/reloaded
+* The redstone mode button in the GUI of the crafter was not working
+* Small optimization with redstone gates. Only notify the neighbouring block that has to be notified
+* Fixed all item models to look much nicer now while holding them in your hand
+* Added a 'whooshMessage' config option so that you can disable this
+* Got updated Chinese translation from Ayasaki
+
 ### 5.14:
 * The liquid monitor block now also supports the new fluid capabilities which makes it work again for the latest Deep Resonance
 * The fluid screen module also supports fluid capabilities now
