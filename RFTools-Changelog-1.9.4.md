@@ -1,5 +1,12 @@
 # Changelog for RFTools 1.10.2
 
+### 5.16:
+* The gui of the current value of the counter was not correct (it didn't show up to date value)
+* It is now possible to set the contents of the item filter by sneak-right clicking it on an inventory
+* Added two hotkeys to cycle between charged porter destinations (default ( and ) )
+* Doubled the amount of destinations for the advanced charged porter (now at 8)
+* Added protection (with logging) to fluid and item detection (capabilities) so that passing 'null' to the side is safe now in all cases. It will report the offending block to the log. This will make sure that worlds don't break seemingly because of RFTools but actually caused by another mod handling capabilities wrong (yes, facing null is allowed for getCapability and hasCapability!)
+
 ### 5.15:
 * Fixed a bug in the redstone transmitter block that could cause errors when chunks were loaded/unloaded or game was saved/reloaded
 * The redstone mode button in the GUI of the crafter was not working
