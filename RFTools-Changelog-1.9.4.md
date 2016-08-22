@@ -1,5 +1,10 @@
 # Changelog for RFTools 1.10.2
 
+### 5.17:
+* The storage scanner will no longer recognize or try to work with itself or other storage scanners to prevent dupes and bugs with that
+* Fixed a problem with the storage scanner crafter if there were empty routable inventories. These would stop the scanner from searching in other inventories below that one (affected the crafting grid only)
+* Fixed a problem where replacing the syringe in the spawner would not clear the materials. That way you could bypass expensive materials (like netherstars)
+
 ### 5.16:
 * The gui of the current value of the counter was not correct (it didn't show up to date value)
 * It is now possible to set the contents of the item filter by sneak-right clicking it on an inventory
