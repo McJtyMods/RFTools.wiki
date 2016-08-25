@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.10.2
 
+### 5.19:
+* Rewrote the charged porter teleportation code. It no longer uses capabilities but instead a timer on the item itself. That should avoid all weird issues with teleportation cross dimension and is more robust in any case
+
 ### 5.18:
 * Fixed a possible CME when using the charged porter to teleport between dimensions. Finally!!!
 * Fixed an item deletion bug that could occur when trying to upgrade a storage module from within the crafting grid of a modular storage block
