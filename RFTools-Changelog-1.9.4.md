@@ -1,5 +1,11 @@
 # Changelog for RFTools 1.10.2
 
+### 5.18:
+* Fixed a possible CME when using the charged porter to teleport between dimensions. Finally!!!
+* Fixed an item deletion bug that could occur when trying to upgrade a storage module from within the crafting grid of a modular storage block
+* Fixed the shield from destroying blocks when it was turned on/off and those blocks were in the way
+* The elevator will no longer destroy blocks that are in the way of where the platform will go. However it will not form the platform block there which means that one block is lost there
+
 ### 5.17:
 * The storage scanner will no longer recognize or try to work with itself or other storage scanners to prevent dupes and bugs with that
 * Fixed a problem with the storage scanner crafter if there were empty routable inventories. These would stop the scanner from searching in other inventories below that one (affected the crafting grid only)
