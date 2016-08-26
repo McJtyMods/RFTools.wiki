@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.10.2
 
+### 5.20:
+* Cleaned up too much code yesterday and broke the environmental controller as well as the elevator by doing that
+
 ### 5.19:
 * Rewrote the charged porter teleportation code. It no longer uses capabilities but instead a timer on the item itself. That should avoid all weird issues with teleportation cross dimension and is more robust in any case
 
