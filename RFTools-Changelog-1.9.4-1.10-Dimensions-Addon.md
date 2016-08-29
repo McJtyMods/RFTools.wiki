@@ -1,3 +1,8 @@
+### 4.30beta48:
+* Reduced console spam when registering dimensions (put it all on a single line)
+* Fixed a bug where safedel would try to delete the dimension twice
+* Added clay dimlet
+
 ### 4.30beta47:
 * New Cheater dimlet to allow dimensions that don't consume power and are created automatically in the dimension builder
 * Fix against crashing dimlets (if you used a wrong dimlet key for createdimlet command)
