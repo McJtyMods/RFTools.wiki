@@ -1,5 +1,13 @@
 # Changelog for RFTools 1.10.2
 
+### 5.22:
+* Added more protection for disappearing players during teleportation
+* Fixed integers in screen modules being set correctly when first opened
+* Added a Storage Scanner API for RFTools Control
+
+### 5.21:
+* Another charged porter bugfix attempt
+
 ### 5.20:
 * Cleaned up too much code yesterday and broke the environmental controller as well as the elevator by doing that
 
