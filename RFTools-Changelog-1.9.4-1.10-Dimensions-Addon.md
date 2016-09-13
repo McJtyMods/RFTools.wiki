@@ -1,3 +1,8 @@
+### 4.30beta49:
+* Reimplemented the sky dimlets. It is not yet possible to create them in the workbench but they can get generated randomly and you can cheat them in
+* Reimplemented the weather dimlets
+* Fixed a problem where random worlds could cause crashes if a certain dimlet type was completely disabled
+
 ### 4.30beta48:
 * Reduced console spam when registering dimensions (put it all on a single line)
 * Fixed a bug where safedel would try to delete the dimension twice
