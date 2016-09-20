@@ -1,3 +1,6 @@
+### 4.30beta50:
+* A very important packet was registered on the wrong side. This caused the client to not know about the dimension which could cause various issues with various things
+
 ### 4.30beta49:
 * Reimplemented the sky dimlets. It is not yet possible to create them in the workbench but they can get generated randomly and you can cheat them in
 * Reimplemented the weather dimlets
