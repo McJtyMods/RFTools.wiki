@@ -1,5 +1,16 @@
 # Changelog for RFTools 1.10.2
 
+### 5.24:
+* Fixed a bug with elevator screen modules having a max y range of 64
+* Fixed crash when storage filter is removed from hotbar while gui is open
+* Fixed a problem with the max storage size not updating correctly when cycling between different storage modules on a tablet linked to a remote storage block
+* Fixed searching in the storage scanner so that 'RED' will highlight the inventories with redstone AND also actually find redstone in the list of items
+* Fixed a possible crash with the syringe
+* Small typo in manual
+
+### 5.23:
+* Support for Forge Units
+
 ### 5.22:
 * Added more protection for disappearing players during teleportation
 * Fixed integers in screen modules being set correctly when first opened
