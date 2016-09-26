@@ -123,8 +123,8 @@ RFTools comes with a limited security system designed to block people from using
 
 # Commands and Configuration
 
- * [[Commands|RFTools Commands]]: Commands you can do in the server/client console (1.7.10)
- * [[Commands|RFTools Commands 1.10.2]]: Commands you can do in the server/client console (1.10.2)
+ * [[Commands 1.7.10|RFTools Commands]]: Commands you can do in the server/client console (1.7.10)
+ * [[Commands 1.10.2|RFTools Commands 1.10.2]]: Commands you can do in the server/client console (1.10.2)
  * [[Builder Configuration|Builder Configuration]]: some information related to configuring the builder.
  * [[Adding a Dimlet|Adding a Dimlet]]: how to add your own custom material dimlet.
  * [[RFTools on Servers|RFTools Servers]]: tips and tricks on configuring RFTools on servers while allowing your players to make dimensions.
