@@ -1,3 +1,13 @@
+### 4.40
+* Fixed a problem where the dimlet workbench would show many duplicate dimlets
+* Dimlet parcel in off-hand no longer works (avoids problem with infinite dimlet parts)
+* Fixed a potential problem with dimlet parts sometimes having 0 stacksize
+* It is again possible to craft mob dimlets with the workbench
+* Fixed specialized biome controllers. Things like checkerboard and filtered should work again
+* Partially brought back 'bed protection'. It is not possible to set spawn yet but at least beds no longer explode by default
+* The special efficiency, mediocre efficiency and peaceful are craftable again
+* The dimlet workbench now shows in the tooltip when a dimlet is not yet craftable
+
 ### 4.30beta50:
 * A very important packet was registered on the wrong side. This caused the client to not know about the dimension which could cause various issues with various things
 
