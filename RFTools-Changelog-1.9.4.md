@@ -1,5 +1,10 @@
 # Changelog for RFTools 1.10.2
 
+### 5.25:
+* Removed a bunch of unneeded pushAttrib/popAttrib calls. This could cause render issues with Draconic Evolution
+* Added a server side test so that the teleporter probe cannot be used client-side only
+* Added a new simple powercell that can be crafted without prismarine and emeralds
+
 ### 5.24:
 * Fixed a bug with elevator screen modules having a max y range of 64
 * Fixed crash when storage filter is removed from hotbar while gui is open
