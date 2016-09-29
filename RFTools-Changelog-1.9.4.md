@@ -1,5 +1,11 @@
 # Changelog for RFTools 1.10.2
 
+### 5.26:
+* Fixed a bug that could cause the storage scanner to crash client-side if you were very fast
+* Changed the <Starred> line in the gui of the storage scanner to hopefully make it more clear that you can click that line too
+* By default storage scanner will now view all starred inventories. You can get the old behaviour back by setting hilightStarredOnGuiOpen to false
+* By default storage scanner will now request items directly into the players inventory instead of the output slot. This can be configured to act like before by setting requestStraightToInventory to false
+
 ### 5.25:
 * Removed a bunch of unneeded pushAttrib/popAttrib calls. This could cause render issues with Draconic Evolution
 * Added a server side test so that the teleporter probe cannot be used client-side only
