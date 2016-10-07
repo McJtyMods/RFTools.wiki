@@ -7,6 +7,8 @@
     * ![](http://i.imgur.com/Xx4W5tK.png)
 * New HUD display on top of builder showing what it is currently doing:
     * ![](http://i.imgur.com/JwaaFtQ.png)
+* To help with debugging the endergenic powergenerator you can also see a HUD above them if you hold your wrench:
+    * ![](http://i.imgur.com/9iLR7CG.png)
 * Various:
     * Fixed a bug with huge screens disappearing if you would look at the lower side of it (and the top wasn't visible)
 
