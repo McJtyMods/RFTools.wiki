@@ -9,8 +9,13 @@
     * ![](http://i.imgur.com/JwaaFtQ.png)
 * To help with debugging the endergenic powergenerator you can also see a HUD above them if you hold your wrench:
     * ![](http://i.imgur.com/9iLR7CG.png)
+* Builder improvements:
+    * The Builder has a new 'pump' card with which you can pump liquids into two separate tanks (one on top and one on the bottom). By doing that it can support up to pumping two liquids at once. The default pump card replaces with dirt to avoid block updates. There is also a clearing variant.
+    * The Builder now supports the standard item filter that is already supported by the crafter and the storage system. This works in combination with the void and quarry cards and allows you to restrict what the builder will work on:
+    * ![](http://i.imgur.com/8DCxeTO.png)
 * Various:
     * Fixed a bug with huge screens disappearing if you would look at the lower side of it (and the top wasn't visible)
+    * Old feature: sneak right click with a filter on an inventory will copy the contents of that inventory to the filter. That is still there. However, if you now sneak right click with a filter on any other block then that block will be added to the filter. Handy in case you want to add ores to the filter that you cannot pick up yet (no silk touch)
 
 
 ### 5.26:
