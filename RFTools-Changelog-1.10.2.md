@@ -2,7 +2,11 @@
 
 ### 5.50:
 * With the network monitor in your hand you can now see how much RF (or forge energy) is in nearby blocks:
-    * ![](http://i.imgur.com/lwF2yUg.png)
+    * ![](http://i.imgur.com/q8CwBLB.png)
+* Screens can how be fullbright in the dark:
+    * ![](http://i.imgur.com/Xx4W5tK.png)
+* New HUD display on top of builder showing what it is currently doing:
+    * ![](http://i.imgur.com/JwaaFtQ.png)
 * Various:
     * Fixed a bug with huge screens disappearing if you would look at the lower side of it (and the top wasn't visible)
 
