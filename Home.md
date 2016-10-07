@@ -1,4 +1,4 @@
-RFTools is a mod containing various tools that are related to RF (Redstone Flux) or technology in general. The blocks and items that are in the current version are usable and feature complete. This mod is for 1.7.10 and 1.9 and an incomplete beta exists for 1.8.9. Major features are: dimension builder, shield system, auto crafter, modular screen system, environmental controller, teleportation system, mob spawner, and many more.
+RFTools is a mod containing various tools that are related to RF (Redstone Flux) or technology in general. The blocks and items that are in the current version are usable and feature complete. This mod is for 1.10 and older versions exist for 1.9, 1.8.9 and 1.7.10. Major features are: dimension builder, shield system, auto crafter, modular screen system, environmental controller, teleportation system, mob spawner, and many more.
 
 ![](http://i.imgur.com/Y6ZrRwg.png)
 ![](http://i.imgur.com/YaAUPiL.png)
