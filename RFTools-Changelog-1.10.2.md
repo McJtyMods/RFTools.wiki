@@ -1,5 +1,12 @@
 # Changelog for RFTools 1.10.2
 
+### 5.50:
+* With the network monitor in your hand you can now see how much RF (or forge energy) is in nearby blocks:
+    * ![](http://i.imgur.com/lwF2yUg.png)
+* Various:
+    * Fixed a bug with huge screens disappearing if you would look at the lower side of it (and the top wasn't visible)
+
+
 ### 5.26:
 * Fixed a bug that could cause the storage scanner to crash client-side if you were very fast
 * Changed the <Starred> line in the gui of the storage scanner to hopefully make it more clear that you can click that line too
