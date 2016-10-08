@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.10.2
 
+### 5.51:
+* Fixed rendering issue (could corrupt your hand)
+
 ### 5.50:
 * With the network monitor in your hand you can now see how much RF (or forge energy) is in nearby blocks:
     * ![](http://i.imgur.com/q8CwBLB.png)
