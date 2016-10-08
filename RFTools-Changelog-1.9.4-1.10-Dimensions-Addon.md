@@ -1,4 +1,7 @@
-### 4.40
+### 4.41:
+* Fixed 'voidOnly' option for skyblock map makers
+
+### 4.40:
 * Fixed a problem where the dimlet workbench would show many duplicate dimlets
 * Dimlet parcel in off-hand no longer works (avoids problem with infinite dimlet parts)
 * Fixed a potential problem with dimlet parts sometimes having 0 stacksize
