@@ -1,5 +1,13 @@
 # Changelog for RFTools 1.10.2
 
+### 5.52:
+* Matter beamers will not consume the material if the spawner does not support it
+* Infusing the matter beamer will now mean reduced material consumption
+* The powercell and coal generator can now charge items with forge energy
+* The powercell can now directly receive forge energy
+* Charged porter and tablet now support being charged with forge energy
+* Fixed time calculation in the clock module which was slightly wrong due to a wrong interpretation of celestial angle
+
 ### 5.51:
 * Fixed rendering issue (could corrupt your hand)
 
