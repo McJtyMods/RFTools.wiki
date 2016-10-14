@@ -1,5 +1,10 @@
 # Changelog for RFTools 1.10.2
 
+### 5.53:
+* Silk touch quarry will now also work with the filter
+* Added the ability to remove inventories from the storage scanner
+* Fixed client side desync with WAILA tooltip for redstone transmitter/receiver. TOP was ok
+
 ### 5.52:
 * Matter beamers will not consume the material if the spawner does not support it
 * Infusing the matter beamer will now mean reduced material consumption
