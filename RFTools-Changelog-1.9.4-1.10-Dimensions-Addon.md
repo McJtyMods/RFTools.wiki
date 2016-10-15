@@ -1,3 +1,6 @@
+### 4.43:
+* Fixed many missing sky textures.
+
 ### 4.42:
 * Changed how blocks and fluids are written internally in the dimension information. Previously this used block ids (numeric) but that's not a good idea as these can change if the modpack changes. Now registry names are stored
 * Added some protection in case block ids do change so that worlds still load
