@@ -1,5 +1,14 @@
 # Changelog for RFTools 1.10.2
 
+### 5.54:
+* Fixed a serious duping bug in the builder in combination with the crafter on top
+* tansheron made logic gates work correctly when there is a bend in the redstone leading to any of their inputs (refers to McJty/RFTools#785)
+* The builder whitelist system was broken. Fixed it again so that the builder can again move most vanilla, rftools and enderio blocks. By default the mode is still whitelist which means that many blocks that might be movable will not be marked as such for safety reasons
+* Implemented a slightly safer way to move tile entities with the builder
+* Changed the color of power supporting blocks from red to yellow to distinguish it more from the hilighted block color (rf network monitor)
+* The builder with space card and copy mode would not consume items from the bottom chest. Only the top chest
+* Copy of blocks with the builder is now more correct and supports tile entities too if they are placed in the building chest
+
 ### 5.53:
 * Silk touch quarry will now also work with the filter
 * Added the ability to remove inventories from the storage scanner
