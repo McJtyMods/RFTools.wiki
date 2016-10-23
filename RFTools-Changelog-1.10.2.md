@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.10.2
 
+### 5.56:
+* Fixed a bug in the storage scanner counting system in combination with remote storage. It would not detect that the number had changed
+
 ### 5.55:
 * New config option to disallow invisible shields
 * Several Builder fixes and improvements:
