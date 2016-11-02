@@ -1,5 +1,12 @@
 # Changelog for RFTools 1.10.2
 
+### 5.58:
+* Fixed the item filter so that it no longer matches on 'null' stacks. That should fix the problem where the builder (with a filter card in it) was still voiding/replacing with dirty liquid source blocks
+* Fixed a problem with some unplacable blocks which the builder tried to place anyway. For seeds, cakes, and skulls (like wither skulls) the builder will now actually correctly attempt to place them.
+* Wuerfel21 Fixed confusing German translation error. Redstone Reciever and Transmitter had swapped translations
+* Coal blocks will now also work in the coal generator
+* Fixed a scrollbar issue when there are a lot of items in the modular storage, you are scrolled to the end and searching something that has few items
+
 ### 5.57:
 * Jonathan Cardoso Machado fixed Brazilian translation
 * Removed the distance limitation for the screen control module (when used in a screen). It was not supposed to have such a limitation
