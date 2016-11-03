@@ -1,3 +1,6 @@
+### 4.44:
+* Fixed a critical bug in rftools dimensions that came up with recent versions of JEI. Dimension information was missing. This should now be ok
+
 ### 4.43:
 * Fixed many missing sky textures.
 
