@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.10.2
 
+### 5.59:
+* Fixed the builder so it can pump up modded liquids again.
+
 ### 5.58:
 * Fixed the item filter so that it no longer matches on 'null' stacks. That should fix the problem where the builder (with a filter card in it) was still voiding/replacing with dirty liquid source blocks
 * Fixed a problem with some unplacable blocks which the builder tried to place anyway. For seeds, cakes, and skulls (like wither skulls) the builder will now actually correctly attempt to place them.
