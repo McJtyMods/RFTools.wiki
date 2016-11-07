@@ -1,3 +1,8 @@
+### 4.45:
+* Fixed the dimlet workbench so that it can be automated more easily (piping in dimlets for extraction)
+* The 'extract' button is now a toggle button so that you can enable auto extracting
+* Ported the energy extractor from 1.7.10 back
+
 ### 4.44:
 * Fixed a critical bug in rftools dimensions that came up with recent versions of JEI. Dimension information was missing. This should now be ok
 
