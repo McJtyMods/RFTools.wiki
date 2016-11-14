@@ -1,5 +1,13 @@
 # Changelog for RFTools 1.10.2
 
+### 5.60:
+* Tansheron added a new mode to the sensor to allow it to detect fluids. When in 'block' mode the sensor will no longer pick up fluids. Keep that in mind!
+* Kayila fixed the spawner so that it can now spawn functioning Ender Dragons.
+* KFGL changed syringe tooltip to show correct info when it has Zombie Pigman essence
+* Changed the sides of the power relay to 'L' (left), 'R' (right) and 'B' (back) to be less confusing
+* It is now possible to name elevators and these will be used in the elevator module. It is still possible to override that in the module for the first 8 levels
+* Added a new mechanic for looting with shields. Insert dimensional shards in the new slot to get the shield to do looting 3 (configurable). Be sure to enable 'player' damage type for this
+
 ### 5.59:
 * Fixed the builder so it can pump up modded liquids again.
 
