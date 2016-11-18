@@ -1,5 +1,11 @@
 # Changelog for RFTools 1.10.2
 
+### 5.61:
+* Fixed crash with placing new elevator blocks
+* Added some protection for invalid itemstacks to the storage scanner
+* The storage screen module now works over different dimensions
+* RFTools blocks protected by the block protector are now also protected from the wither's force to simply break through blocks. This should also protect these blocks from the enderdragon. Noe that this is not true for other blocks protected by the block protector. The block protector can still only protect blocks from harvesting and regular explosions. Not from the enderdragon or wither trying to break through.
+
 ### 5.60:
 * Tansheron added a new mode to the sensor to allow it to detect fluids. When in 'block' mode the sensor will no longer pick up fluids. Keep that in mind!
 * Kayila fixed the spawner so that it can now spawn functioning Ender Dragons.
