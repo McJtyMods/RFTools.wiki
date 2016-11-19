@@ -1,5 +1,8 @@
 # Changelog for RFTools 1.10.2
 
+### 5.62:
+* Fixed bug with the new block protector code
+
 ### 5.61:
 * Fixed crash with placing new elevator blocks
 * Added some protection for invalid itemstacks to the storage scanner
