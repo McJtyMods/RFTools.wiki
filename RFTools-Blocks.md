@@ -1,3 +1,6 @@
+**WARNING!** Most of this wiki is for the 1.7.10 version and is now very outdated. I recommend you check the in game manual for more up-to-date information.
+
+
 # General tips:
 
 * Almost all blocks in this mod can be rotated by using a wrench. Except for the Endergenic Generator which has another wrench functionality.
